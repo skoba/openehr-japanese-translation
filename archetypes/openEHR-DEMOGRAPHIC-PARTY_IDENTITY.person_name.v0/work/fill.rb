@@ -8,7 +8,7 @@ T = {
   ['description', '-', 'purpose'] => "ISO/TS 22220 規格に基づいて個人の氏名を表現するため。",
 
   # Used to represent the names by which a person is known. ISO 22220 allows more than one usage for a name. openEHR reference model allows a single usage for a person name (indicated by the LOCATABLE class name attribute. This attribute should not be confused with the person name). Besides, two different names for a single person cannot have the same usage. If it is necessary to represent two or more usages for the same name, two PARTY_IDENTITY (ies) for the same person name (differing in the name attribute and possibly in the elements time validity and identifier) must be created. In case a person has two names with the same usage (for example, two aliases), the system must use different values in each name attribute ('alias1', 'alias2' ..., for instance). In this case, the ISO 22220 list of values allowed for name usage cannot be used. The application should ensure that either full name or family name be present.
-  ['description', '-', 'use'] => "個人が用いている氏名を表現するために用いる。ISO 22220 では1つの氏名に複数の用途を持たせることができるが、openEHR参照モデルでは1つの氏名に1つの用途しか持たせることができない。用途は LOCATABLE クラスの name 属性で示す（この属性を個人の氏名そのものと混同してはならない）。また、同じ個人の異なる2つの氏名に同じ用途を持たせることもできない。同じ氏名に2つ以上の用途を持たせる必要がある場合は、その氏名に対して用途ごとに PARTY_IDENTITY を作成しなければならない（それぞれ name 属性が異なり、場合によっては使用期間や識別子の要素も異なる）。同じ用途の氏名を2つ持つ場合（例：2つの別名）、システムは name 属性にそれぞれ異なる値（例：「alias1」、「alias2」…）を用いなければならない。この場合、ISO 22220 が氏名の用途として定める値のリストは使用できない。アプリケーションは、フルネームまたは姓のいずれかが必ず存在するようにすべきである。",
+  ['description', '-', 'use'] => "個人の氏名を表現するために用いる。ISO 22220 では1つの氏名に複数の用途を持たせることができるが、openEHR参照モデルでは1つの氏名に1つの用途しか持たせることができない。用途は LOCATABLE クラスの name 属性で示す（この属性を個人の氏名そのものと混同してはならない）。また、同じ個人の異なる2つの氏名に同じ用途を持たせることもできない。同じ氏名に2つ以上の用途を持たせる必要がある場合は、その氏名に対して用途ごとに PARTY_IDENTITY を作成しなければならない（それぞれ name 属性が異なり、場合によっては使用期間や識別子の要素も異なる）。同じ用途の氏名を2つ持つ場合（例：2つの別名）、システムは name 属性にそれぞれ異なる値（例：「alias1」、「alias2」…）を用いなければならない。この場合、ISO 22220 が氏名の用途として定める値のリストは使用できない。アプリケーションは、フルネームまたは姓のいずれかが必ず存在するようにすべきである。",
 
   # demographic service | person name
   ['description', '-', 'keywords'] => "デモグラフィックサービス | 人名 | 氏名 | 患者氏名",
@@ -74,7 +74,7 @@ T = {
 
   # PARTY_IDENTITY > details/ITEM_TREE > items/ELEMENT
   # Preferred name
-  ['term', 'at0008', 'text'] => "本人が希望する氏名",
+  ['term', 'at0008', 'text'] => "本人が希望する氏名（ニックネームなど）",
 
   # PARTY_IDENTITY > details/ITEM_TREE > items/ELEMENT
   # Indicates that this is the name by which a person chooses to be identified.
@@ -110,7 +110,7 @@ T = {
 
   # PARTY_IDENTITY > details/ITEM_TREE > items/ELEMENT
   # The combination of identifier type, identifier issuer and identifier name that specify the link between this name and reporting or other unique identifier usage.
-  ['term', 'at0020', 'description'] => "識別子の種類、識別子の発行者、識別子の名称の組み合わせ。この氏名と、報告またはその他の一意の識別子の用途との結び付きを示す。",
+  ['term', 'at0020', 'description'] => "識別子の種類、識別子の発行者、識別子の名称の組み合わせ。この氏名と、届出またはその他の一意の識別子の用途との結び付きを示す。",
 
   # PARTY_IDENTITY > details/ITEM_TREE > items/CLUSTER > items/ELEMENT
   # Representation usage
@@ -129,10 +129,10 @@ T = {
   ['term', 'at0022', 'description'] => "ローカルでの表示のために、文字種や言語の文字集合の違いなど、別の表記方法を用いて表したケア対象者の氏名。",
 
   # Reporting name
-  ['term', 'at0023', 'text'] => "報告用の氏名",
+  ['term', 'at0023', 'text'] => "届出用の氏名",
 
   # The subject's name as it is to be used for reporting, when used with a specific identifier.
-  ['term', 'at0023', 'description'] => "特定の識別子とともに用いる場合に、報告に使用する対象者の氏名。",
+  ['term', 'at0023', 'description'] => "特定の識別子とともに用いる場合に、届出に使用する対象者の氏名。",
 
   # Newborn name
   ['term', 'at0024', 'text'] => "新生児の氏名",
@@ -156,7 +156,7 @@ T = {
   ['term', 'at0027', 'text'] => "法律上の氏名",
 
   # Registered name (Legal name).
-  ['term', 'at0027', 'description'] => "登録された氏名（法律上の氏名）。",
+  ['term', 'at0027', 'description'] => "法律上登録された氏名。",
 
   # Other name
   ['term', 'at0028', 'text'] => "その他の氏名",
@@ -204,24 +204,7 @@ T = {
 
 # note 列に残すメモ。迷った訳語には '要確認: ...' を付ける。
 NOTES = {
-  ['description', '-', 'use'] => "要確認: 「two PARTY_IDENTITY (ies)」は「用途ごとに PARTY_IDENTITY を作成」と意訳（他候補: 2つの PARTY_IDENTITY）。time validity / identifier は at0019 / at0020 を指すとみて「使用期間や識別子」とした。alias＝別名（他候補: 通称、エイリアス）",
-  ['description', '-', 'keywords'] => "要確認: demographic service＝デモグラフィックサービス（他候補: 患者基本情報サービス）。検索語として「氏名」「患者氏名」を追加",
-  ['term', 'at0000', 'text'] => "要確認: 人名（他候補: 氏名、個人の氏名）。at0001 Name＝氏名 と区別し、CLUSTER.structured_name の「構造化された人名」、MML4「人名表現形式」に合わせた",
-  ['term', 'at0001', 'text'] => "要確認: 氏名（他候補: 氏名の構成要素、Name のまま）。ITEM_TREE だが Tree のような汎用の内部ノード名ではないので訳した",
-  ['term', 'at0008', 'text'] => "要確認: 本人が希望する氏名（他候補: 通称、優先する氏名）。用語集の preferred name＝通称 は名の種類の例示。ここは「この氏名を本人が選んでいるか」の Boolean で、法律上の氏名にも true が付くため通称としなかった",
-  ['term', 'at0009', 'text'] => "要確認: 正確性とプライバシーに関する注意事項（他候補: 条件付き使用、正確性・プライバシー上の問題）。ISO/TS 22220 の Name conditional use flag に当たる",
-  ['term', 'at0019', 'text'] => "要確認: 使用期間（他候補: 用途の有効期間、用途の適用期間）。structured_name の「使用の有効期間」に近づけた",
-  ['term', 'at0020', 'text'] => "要確認: 用途の識別子（他候補: 使用識別子、用途に対応する識別子）。この氏名を用いる識別子（保険証番号など）を指す",
-  ['term', 'at0007', 'text'] => "要確認: 氏名の別表記（他候補: 氏名の代替表現）。漢字・カナ・ローマ字の併記に使う要素。CR 1013.36.1512 の Representation＝表記種別 に合わせ representation＝表記",
-  ['term', 'at0021', 'text'] => "要確認: 表記の種別（他候補: 表記の用途、表記形式）。description が「使用した表記形式の名称」なので usage を種別と訳した",
-  ['term', 'at0023', 'text'] => "要確認: 報告用の氏名（他候補: 届出用氏名）",
-  ['term', 'at0024', 'text'] => "要確認: 新生児の氏名（他候補: 新生児用の仮名）。未命名の新生児の識別用",
-  ['term', 'at0026', 'text'] => "要確認: 旧姓（他候補: 婚姻前の氏名）。description は姓に限らず「婚姻前に使用していた氏名」",
-  ['term', 'at0027', 'text'] => "要確認: 法律上の氏名（他候補: 戸籍名、本名、登録名）。国を限定しない表現とした",
-  ['term', 'at0023', 'description'] => "要確認: 単独の subject は「対象者」、subject of care は用語集どおり「ケア対象者」と訳し分けた（at0025 / at0028 / at0033 / at0036 も同じ）",
-  ['term', 'at0032', 'text'] => "要確認: 既知の誤記（他候補: 既知の綴り誤り、誤表記）。日本語の氏名では誤字・読み誤りも含む",
-  ['term', 'at0034', 'text'] => "要確認: 法律により関連付けが禁止された氏名（他候補: 法律により紐付けが禁止された氏名）",
-  ['term', 'at0036', 'text'] => "要確認: 仮の氏名（他候補: 一時的な氏名、仮名）",
+  # ['term', 'at0000', 'text'] => '要確認: ...',
 }.freeze
 
 src, dst = ARGV
