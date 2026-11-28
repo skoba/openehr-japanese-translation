@@ -37,3 +37,4 @@ diff	35	openEHR-EHR-OBSERVATION.body_weight.v2	体重（差分翻訳）	publishe
 diff	36	openEHR-EHR-OBSERVATION.blood_pressure.v2	血圧（差分翻訳）	published（ja あり）	—	at0007（構造ノード）
 A	37	openEHR-EHR-CLUSTER.symptom_sign.v2	症状・徴候	published 2.1.4	55	story.v1 のスロット。story の直後に着手。大物（約 14.5k 字）
 A	38	openEHR-EHR-CLUSTER.anatomical_location.v1	解剖学的部位	published 1.5.1	35	problem_diagnosis / symptom_sign / adverse_reaction_event / specimen / medication_order などの「構造化された身体部位表現」スロットに入る本体。スプリント B の adverse_reaction_event（#42）の直前に着手
+A	39	openEHR-DEMOGRAPHIC-PARTY_IDENTITY.person_name.v0	人名	in_development 0.0.1-alpha	27	患者氏名の表現（Issue #88、池田さんからの依頼、2026-11-28 追加）。DEMOGRAPHIC 側の PARTY_IDENTITY で開発中（v0）。CKM-mirror の 0.0.1-alpha を使用（CKM 本体の最新状態は未確認）。群は仮に A（デモグラフィック系）
