@@ -473,6 +473,18 @@
 | generic-based / product-based prescribing | 一般名による処方 / 製品名による処方 | medication_order.v3。薬剤オーダーの文脈で採用。 |
 | repeat/refill supply | 反復・リフィル供給 | medication_order.v3。要確認: 反復・リフィル供給（他候補: 繰り返しの供給）各国の再供給制度を含むため、国内のリフィル処方箋に限定しない。 |
 | phased dispensing | 段階的な調剤 | medication_order.v3。要確認: 段階的な調剤（他候補: 分割調剤）国内制度の分割調剤に限定しない。 |
+| Person name (concept) | 人名 | DEMOGRAPHIC-PARTY_IDENTITY.person_name.v0（0.0.1-alpha、Issue #88）。要確認（他候補: 氏名、個人の氏名）。at0001 Name＝氏名 と区別し、「構造化された人名」、MML4「人名表現形式」に合わせる |
+| full name | フルネーム | person_name.v0 at0010。MML4 fullname に合わせる |
+| preferred name (Boolean) | 本人が希望する氏名 | person_name.v0 at0008。要確認（他候補: 通称、優先する氏名）。structured_name の preferred name＝通称 は名の種類の例示。ここは「この氏名を本人が選んでいるか」を示すフラグで、法律上の氏名にも付くため通称としない |
+| usage interval / usage identifier | 使用期間 / 用途の識別子 | person_name.v0 at0019 / at0020。要確認（他候補: 用途の有効期間 / 使用識別子）。name usage＝氏名の用途 に従う |
+| alternative name representations / alternative representation / representation usage | 氏名の別表記 / 別表記 / 表記の種別 | person_name.v0 at0007 / at0022 / at0021。要確認（他候補: 氏名の代替表現 / 代替表現 / 表記の用途）。representation＝表記（CR 1013.36.1512 の「表記種別」に合わせる）。漢字・カナ・ローマ字の併記に使う |
+| issues of accuracy and privacy | 正確性とプライバシーに関する注意事項 | person_name.v0 at0009。要確認（他候補: 条件付き使用）。ISO/TS 22220 の Name conditional use flag |
+| name usage: reporting / newborn / professional or business / maiden / legal / other name | 氏名の用途：報告用の氏名 / 新生児の氏名 / 職業上または業務上の氏名 / 旧姓 / 法律上の氏名 / その他の氏名 | person_name.v0 at0023〜at0028。要確認（legal name の他候補: 戸籍名、本名。国を限定しない表現とした。maiden name は description では「婚姻前に使用していた氏名」） |
+| unreliable information / known misspelling / name not to be used / name linkage forbidden by law / special privacy/security requirements / temporary name | 信頼できない情報 / 既知の誤記 / 使用してはならない氏名 / 法律により関連付けが禁止された氏名 / プライバシー・セキュリティ上の特別な要件 / 仮の氏名 | person_name.v0 at0031〜at0036。要確認（他候補: 既知の綴り誤り、紐付けが禁止された氏名、一時的な氏名） |
+| subject (demographic) | 対象者 | person_name.v0。単独の subject。subject of care は「ケア対象者」のまま |
+| alias | 別名 | person_name.v0 use。要確認（他候補: 通称、エイリアス） |
+| demographic service | デモグラフィックサービス | person_name.v0 keywords。Demographic Information Model＝デモグラフィック情報モデル に合わせる |
+| local codesets / character set | ローカルなコードセット / 文字集合 | person_name.v0 at0007 / at0022 |
 
 ## アーキタイプ別の確定訳（概念名）
 
@@ -502,3 +514,4 @@
 | openEHR-EHR-EVALUATION.adverse_reaction_risk.v2 (2.0.2) | 有害反応リスク | Issue #41。校正済み（2026-09-25。括弧書きなしで確定。at0101 重症度、at0063 検証状態、at0117 反応が起きた直近の日時、at0133 反応が最初に起きた日時） |
 | openEHR-EHR-CLUSTER.adverse_reaction_event.v1 (1.0.2) | 有害反応イベント | Issue #42。校正済み（2026-10-13。at0014 comment 重症度分類、媒体による表現）。adverse_reaction_risk.v2 の「反応イベントの要約」SLOT に入る。at0001 特定の物質、at0002 確度、at0006 症状、at0010 反応の重症度、at0015 初回曝露日時、at0020 臨床的対応の説明、at0023 情報源 |
 | openEHR-EHR-INSTRUCTION.medication_order.v3 (3.2.1) | 薬剤オーダー | Issue #66。要確認（他候補：処方オーダー）。画面ラベル：at0070 薬剤名、at0009 用法・用量の記述、at0173 用法・用量の個別記述、at0012 オーダー開始日時、at0018 臨床的適応、at0167 コメント。 |
+| openEHR-DEMOGRAPHIC-PARTY_IDENTITY.person_name.v0 (0.0.1-alpha) | 人名 | Issue #88。未校正（2026-11-28 翻訳）。初の DEMOGRAPHIC 側 archetype。at0001 氏名、at0002 名、at0003 姓、at0004 敬称、at0005 接尾辞、at0007 氏名の別表記、at0008 本人が希望する氏名、at0010 フルネーム、at0019 使用期間、at0020 用途の識別子 |

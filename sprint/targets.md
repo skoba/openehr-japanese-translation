@@ -22,6 +22,7 @@
 | 10 | openEHR-EHR-CLUSTER.electronic_communication.v1 | 電子的な連絡先 | published | 14 | 電話・FAX・メール |
 | 11 | openEHR-EHR-CLUSTER.media_file.v1 | メディアファイル | published | 10 | 添付資料。service_request / person / lab / family_history のスロットにも入る |
 | 38 | openEHR-EHR-CLUSTER.anatomical_location.v1 | 解剖学的部位 | published 1.5.1 | 35 | problem_diagnosis / symptom_sign / adverse_reaction_event / specimen / medication_order などの「構造化された身体部位表現」スロットに入る本体。スプリント B の adverse_reaction_event（#42）の直前に着手（Issue #59、2026-09-21 追加） |
+| 39 | openEHR-DEMOGRAPHIC-PARTY_IDENTITY.person_name.v0 | 人名 | in_development 0.0.1-alpha | 27 | 患者氏名の表現（Issue #88、2026-11-28 追加）。DEMOGRAPHIC 側の PARTY_IDENTITY で開発中（v0）。CKM-mirror の 0.0.1-alpha を使用（CKM 本体の最新状態は未確認）。群は仮に A（デモグラフィック系） |
 
 ## B. 「既往歴及び家族歴」欄
 

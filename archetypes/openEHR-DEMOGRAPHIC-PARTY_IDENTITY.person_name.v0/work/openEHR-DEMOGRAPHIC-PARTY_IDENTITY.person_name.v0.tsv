@@ -1,0 +1,57 @@
+archetype	section	code	field	context	source	target	note
+openEHR-DEMOGRAPHIC-PARTY_IDENTITY.person_name.v0	description	-	purpose		Representation of a personal name, based on ISO/TS 22220 standard.		
+openEHR-DEMOGRAPHIC-PARTY_IDENTITY.person_name.v0	description	-	use		Used to represent the names by which a person is known. ISO 22220 allows more than one usage for a name. openEHR reference model allows a single usage for a person name (indicated by the LOCATABLE class name attribute. This attribute should not be confused with the person name). Besides, two different names for a single person cannot have the same usage. If it is necessary to represent two or more usages for the same name, two PARTY_IDENTITY (ies) for the same person name (differing in the name attribute and possibly in the elements time validity and identifier) must be created. In case a person has two names with the same usage (for example, two aliases), the system must use different values in each name attribute ('alias1', 'alias2' ..., for instance). In this case, the ISO 22220 list of values allowed for name usage cannot be used. The application should ensure that either full name or family name be present.		
+openEHR-DEMOGRAPHIC-PARTY_IDENTITY.person_name.v0	description	-	keywords		demographic service | person name		
+openEHR-DEMOGRAPHIC-PARTY_IDENTITY.person_name.v0	description	-	copyright		© openEHR Foundation		
+openEHR-DEMOGRAPHIC-PARTY_IDENTITY.person_name.v0	term	at0000	text	PARTY_IDENTITY	Person name		
+openEHR-DEMOGRAPHIC-PARTY_IDENTITY.person_name.v0	term	at0000	description	PARTY_IDENTITY	Person name details.		
+openEHR-DEMOGRAPHIC-PARTY_IDENTITY.person_name.v0	term	at0001	text	PARTY_IDENTITY > details/ITEM_TREE	Name		
+openEHR-DEMOGRAPHIC-PARTY_IDENTITY.person_name.v0	term	at0001	description	PARTY_IDENTITY > details/ITEM_TREE	Components of a person name.		
+openEHR-DEMOGRAPHIC-PARTY_IDENTITY.person_name.v0	term	at0002	text	PARTY_IDENTITY > details/ITEM_TREE > items/ELEMENT	Given name		
+openEHR-DEMOGRAPHIC-PARTY_IDENTITY.person_name.v0	term	at0002	description	PARTY_IDENTITY > details/ITEM_TREE > items/ELEMENT	The person's identifying name(s) within the family group or by which he/she is uniquely socially identified.		
+openEHR-DEMOGRAPHIC-PARTY_IDENTITY.person_name.v0	term	at0003	text	PARTY_IDENTITY > details/ITEM_TREE > items/ELEMENT	Family name		
+openEHR-DEMOGRAPHIC-PARTY_IDENTITY.person_name.v0	term	at0003	description	PARTY_IDENTITY > details/ITEM_TREE > items/ELEMENT	The part of a name a person usually has in common with some other members of his/her family, as distinguished from his/her given names.		
+openEHR-DEMOGRAPHIC-PARTY_IDENTITY.person_name.v0	term	at0004	text	PARTY_IDENTITY > details/ITEM_TREE > items/ELEMENT	Title		
+openEHR-DEMOGRAPHIC-PARTY_IDENTITY.person_name.v0	term	at0004	description	PARTY_IDENTITY > details/ITEM_TREE > items/ELEMENT	An honorific form of address commencing a name, used when addressing a person by name, whether by mail, by phone, or depending upon cultural situation in person.		
+openEHR-DEMOGRAPHIC-PARTY_IDENTITY.person_name.v0	term	at0005	text	PARTY_IDENTITY > details/ITEM_TREE > items/ELEMENT	Suffix		
+openEHR-DEMOGRAPHIC-PARTY_IDENTITY.person_name.v0	term	at0005	description	PARTY_IDENTITY > details/ITEM_TREE > items/ELEMENT	Additional term used following a person name.		
+openEHR-DEMOGRAPHIC-PARTY_IDENTITY.person_name.v0	term	at0007	text	PARTY_IDENTITY > details/ITEM_TREE > items/CLUSTER	Alternative name representations		
+openEHR-DEMOGRAPHIC-PARTY_IDENTITY.person_name.v0	term	at0007	description	PARTY_IDENTITY > details/ITEM_TREE > items/CLUSTER	Details of alternative representations such as local codesets or language variations.		
+openEHR-DEMOGRAPHIC-PARTY_IDENTITY.person_name.v0	term	at0008	text	PARTY_IDENTITY > details/ITEM_TREE > items/ELEMENT	Preferred name		
+openEHR-DEMOGRAPHIC-PARTY_IDENTITY.person_name.v0	term	at0008	description	PARTY_IDENTITY > details/ITEM_TREE > items/ELEMENT	Indicates that this is the name by which a person chooses to be identified.		
+openEHR-DEMOGRAPHIC-PARTY_IDENTITY.person_name.v0	term	at0009	text	PARTY_IDENTITY > details/ITEM_TREE > items/ELEMENT	Issues of accuracy and privacy		
+openEHR-DEMOGRAPHIC-PARTY_IDENTITY.person_name.v0	term	at0009	description	PARTY_IDENTITY > details/ITEM_TREE > items/ELEMENT	An indicator of specific conditions or rules that should be applied to the use of the person name.		
+openEHR-DEMOGRAPHIC-PARTY_IDENTITY.person_name.v0	term	at0010	text	PARTY_IDENTITY > details/ITEM_TREE > items/ELEMENT	Full Name		
+openEHR-DEMOGRAPHIC-PARTY_IDENTITY.person_name.v0	term	at0010	description	PARTY_IDENTITY > details/ITEM_TREE > items/ELEMENT	The person's full name as a concatenation of its name parts.		
+openEHR-DEMOGRAPHIC-PARTY_IDENTITY.person_name.v0	term	at0019	text	PARTY_IDENTITY > details/ITEM_TREE > items/ELEMENT	Usage interval		
+openEHR-DEMOGRAPHIC-PARTY_IDENTITY.person_name.v0	term	at0019	description	PARTY_IDENTITY > details/ITEM_TREE > items/ELEMENT	The period of time for which the name usage applies.		
+openEHR-DEMOGRAPHIC-PARTY_IDENTITY.person_name.v0	term	at0020	text	PARTY_IDENTITY > details/ITEM_TREE > items/ELEMENT	Usage identifier		
+openEHR-DEMOGRAPHIC-PARTY_IDENTITY.person_name.v0	term	at0020	description	PARTY_IDENTITY > details/ITEM_TREE > items/ELEMENT	The combination of identifier type, identifier issuer and identifier name that specify the link between this name and reporting or other unique identifier usage.		
+openEHR-DEMOGRAPHIC-PARTY_IDENTITY.person_name.v0	term	at0021	text	PARTY_IDENTITY > details/ITEM_TREE > items/CLUSTER > items/ELEMENT	Representation usage		
+openEHR-DEMOGRAPHIC-PARTY_IDENTITY.person_name.v0	term	at0021	description	PARTY_IDENTITY > details/ITEM_TREE > items/CLUSTER > items/ELEMENT	Name of the representational form used.		
+openEHR-DEMOGRAPHIC-PARTY_IDENTITY.person_name.v0	term	at0022	text	PARTY_IDENTITY > details/ITEM_TREE > items/CLUSTER > items/ELEMENT	Alternative representation		
+openEHR-DEMOGRAPHIC-PARTY_IDENTITY.person_name.v0	term	at0022	description	PARTY_IDENTITY > details/ITEM_TREE > items/CLUSTER > items/ELEMENT	Alternative Representation of this subject of care name using alternative styles of representation such as characters or language character set variations for local display.		
+openEHR-DEMOGRAPHIC-PARTY_IDENTITY.person_name.v0	term	at0023	text		Reporting name		
+openEHR-DEMOGRAPHIC-PARTY_IDENTITY.person_name.v0	term	at0023	description		The subject's name as it is to be used for reporting, when used with a specific identifier.		
+openEHR-DEMOGRAPHIC-PARTY_IDENTITY.person_name.v0	term	at0024	text		Newborn name		
+openEHR-DEMOGRAPHIC-PARTY_IDENTITY.person_name.v0	term	at0024	description		A type reserved for the identification of unnamed newborn babies.		
+openEHR-DEMOGRAPHIC-PARTY_IDENTITY.person_name.v0	term	at0025	text		Professional or business name		
+openEHR-DEMOGRAPHIC-PARTY_IDENTITY.person_name.v0	term	at0025	description		The name used by the subject for business or professional purposes.		
+openEHR-DEMOGRAPHIC-PARTY_IDENTITY.person_name.v0	term	at0026	text		Maiden name		
+openEHR-DEMOGRAPHIC-PARTY_IDENTITY.person_name.v0	term	at0026	description		The name used by the subject of care prior to marriage.		
+openEHR-DEMOGRAPHIC-PARTY_IDENTITY.person_name.v0	term	at0027	text		Legal name		
+openEHR-DEMOGRAPHIC-PARTY_IDENTITY.person_name.v0	term	at0027	description		Registered name (Legal name).		
+openEHR-DEMOGRAPHIC-PARTY_IDENTITY.person_name.v0	term	at0028	text		Other name		
+openEHR-DEMOGRAPHIC-PARTY_IDENTITY.person_name.v0	term	at0028	description		Any other name by which the subject is known, or has been known by in the past.		
+openEHR-DEMOGRAPHIC-PARTY_IDENTITY.person_name.v0	term	at0031	text		Unreliable information		
+openEHR-DEMOGRAPHIC-PARTY_IDENTITY.person_name.v0	term	at0031	description		The name recorded is a fictitious or partial name.		
+openEHR-DEMOGRAPHIC-PARTY_IDENTITY.person_name.v0	term	at0032	text		Known misspelling		
+openEHR-DEMOGRAPHIC-PARTY_IDENTITY.person_name.v0	term	at0032	description		This is a misspelling, but should be retained for potential future matching.		
+openEHR-DEMOGRAPHIC-PARTY_IDENTITY.person_name.v0	term	at0033	text		Name not to be used		
+openEHR-DEMOGRAPHIC-PARTY_IDENTITY.person_name.v0	term	at0033	description		This name should not be used when referring to this subject.		
+openEHR-DEMOGRAPHIC-PARTY_IDENTITY.person_name.v0	term	at0034	text		Name linkage forbidden by law		
+openEHR-DEMOGRAPHIC-PARTY_IDENTITY.person_name.v0	term	at0034	description		By Law, this name and all names prior to it in the name sequence are not to be displayed or indicated in any way when searching for or dealing with information and events associated with a name that is subsequent to this one in the name sequence.		
+openEHR-DEMOGRAPHIC-PARTY_IDENTITY.person_name.v0	term	at0035	text		Special privacy/security requirements		
+openEHR-DEMOGRAPHIC-PARTY_IDENTITY.person_name.v0	term	at0035	description		A name for which episodes are attached that should only be accessible to specified authorised persons.		
+openEHR-DEMOGRAPHIC-PARTY_IDENTITY.person_name.v0	term	at0036	text		Temporary name		
+openEHR-DEMOGRAPHIC-PARTY_IDENTITY.person_name.v0	term	at0036	description		A temporary name issued where the subject's name has not been determined.		
