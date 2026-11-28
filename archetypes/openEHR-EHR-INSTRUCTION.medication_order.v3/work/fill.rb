@@ -124,7 +124,7 @@ T = {
 
   # INSTRUCTION > activities/ACTIVITY > description/ITEM_TREE > items/ELEMENT
   # This narrative should normally subsume data captured in 'Dose amount', 'Dose timing' and any additional instructions for use. Where the medication dose directions are fully carried by the structured, computable dose directions, this element should carry the narrative equivalent, generally auto-generated. If it is not possible to represent the intended 'Dose direction' fully in computable form, partial representation is not recommended, and the directions should be only recorded in narrative form using this data element.
-  ['term', 'at0009', 'comment'] => "通常、この記述には「用量」「投与タイミング」と、使用に関する追加の指示をすべて含める。用量の指示が、構造化されコンピュータで処理できる指示ですべて表されている場合、このデータエレメントには同じ内容の文章を記録する。一般には、その文章は自動生成する。意図した「用量の指示」をすべてコンピュータで処理できる形に表せない場合、一部だけを表すことは推奨しない。このデータエレメントを用い、文章だけで指示を記録する。",
+  ['term', 'at0009', 'comment'] => "通常、この記述には「用量」「服用タイミング」と、使用に関する追加の指示をすべて含める。用量の指示が、構造化されコンピュータで処理できる指示ですべて表されている場合、このデータエレメントには同じ内容の文章を記録する。一般には、その文章は自動生成する。意図した「用量の指示」をすべてコンピュータで処理できる形に表せない場合、一部だけを表すことは推奨しない。このデータエレメントを用い、文章だけで指示を記録する。",
 
   # INSTRUCTION > activities/ACTIVITY > description/ITEM_TREE > items/CLUSTER > items/ELEMENT
   # Order start criterion
@@ -627,7 +627,7 @@ T = {
 
   # INSTRUCTION > activities/ACTIVITY > description/ITEM_TREE > items/ELEMENT
   # In some settings, it is common to split overall narrative directions into more specific segments of narrative. For example in hospital settings, it can be common to split the overall directions into 'Dose amount' and 'Dose timing', both as narrative text. These terms can be applied at template or run-time.
-  ['term', 'at0173', 'comment'] => "全体の指示を記した文章を、より具体的な部分に分けることが一般的な現場もある。例：病院では、全体の指示を「用量」と「投与タイミング」に分け、いずれも文章で記録することがある。これらの名称は、テンプレートまたは実行時に設定できる。",
+  ['term', 'at0173', 'comment'] => "全体の指示を記した文章を、より具体的な部分に分けることが一般的な現場もある。例：病院では、全体の指示を「用量」と「服用タイミング」に分け、いずれも文章で記録することがある。これらの名称は、テンプレートまたは実行時に設定できる。",
 
   # INSTRUCTION > activities/ACTIVITY > description/ITEM_TREE > items/ELEMENT
   # Dosage justification

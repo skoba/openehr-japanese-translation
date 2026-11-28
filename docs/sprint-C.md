@@ -10,7 +10,7 @@ jp_referral の「現在の処方」欄は、medication_order.v3 の最小構成
 INSTRUCTION.medication_order.v3
 ├─ at0143 薬剤詳細（SLOT）                         ← CLUSTER.medication.v2
 └─ at0177 構造化された用量・タイミングの指示（SLOT） ← CLUSTER.therapeutic_direction.v1
-      └─ at0176 Dosage（SLOT）                     ← CLUSTER.dosage.v2
+      └─ at0176 Dosage＝用法（SLOT）                ← CLUSTER.dosage.v2
             └─ at0037 Daily timing（SLOT）         ← CLUSTER.timing_daily.v1
 ```
 
@@ -57,13 +57,14 @@ CKM の版は 2026-11-28 に再取得（`scripts/fetch_ckm.sh C`）。2026-09-09
 | Direction sequence / Direction duration | 未登録 | 指示の順序 / 指示の期間 |
 | Indefinite / Indefinite - not to be discontinued | indefinite?＝無期限？（service_request） | 無期限 / 無期限（中止不可） |
 | Repetition timing / Number of administrations | Administrations completed＝完了した投与回数 | 反復のタイミング / 投与回数 |
+| Daily timing（dosage.v2 の SLOT） | 未登録 | 日内の服用タイミング（Timing - daily＝服用タイミング（日内）に合わせる） |
 | Review criterion | Order start criterion＝オーダー開始基準 | 見直し基準（他候補: 再評価基準） |
-| Dosage（dosage.v2 概念名） / Dose | dose amount＝用量 | Dosage と Dose の訳し分けが論点。targets は Dosage＝用量。案: Dosage＝用量指示、Dose＝用量（1 回量） |
+| Dosage（dosage.v2 概念名） / Dose | 用法 / 用量 | **2026-11-28 決定**: Dosage＝用法、Dose＝用量。therapeutic_direction の Dosage SLOT、dosage.v2 の Dosage sequence も「用法」。medication_order at0174 Dosage justification＝用量の根拠 は例外（用語集） |
 | Administration rate / Administration duration / Dose formula | administration＝投与 | 投与速度 / 投与時間 / 用量計算式 |
 | Alternate dose / Alternate amount | 未登録 | 代替用量 / 代替量（別の単位で表した同じ量。「換算用量」も候補） |
-| Timing - daily（timing_daily.v1 概念名） | timing＝タイミング、dose timing＝投与タイミング | targets は「服用タイミング（日内）」。内服に限らないので「投与タイミング（日内）」と揃えるかが論点 |
+| Timing - daily（timing_daily.v1 概念名） | 服用タイミング（日内） | **2026-11-28 決定**: 服用タイミング。「投与タイミング」は薬を渡した時点とも読めるので使わない。medication_order.v3 の「投与タイミング」2 か所も置換済み |
 | Frequency / Interval / Specific time / Specific event / Time offset | time interval＝時間間隔 | 頻度 / 間隔 / 特定の時刻 / 特定のイベント / 時間のずれ（「食後 30 分」の 30 分） |
-| As required / 'As required' criterion | 未登録 | 頓用 / 頓用の基準（PRN。「必要時」も候補） |
+| As required / 'As required' criterion | 頓用 | **2026-11-28 決定**: 頓用 / 頓用の基準（PRN と同じ） |
 | Exact timing critical? | 未登録 | 厳密なタイミングが必須（ラベルに「?」は付けない。infectious_disease_summary at0047 の扱いに合わせる） |
 | On / off cycle / On / Off / Repetitions | 未登録 | 投与・休薬サイクル / 投与期間 / 休薬期間 / 反復回数 |
 
