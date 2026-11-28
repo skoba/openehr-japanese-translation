@@ -60,7 +60,7 @@ targets.md の「用語の事前決定が要るもの」のうち B 群に関わ
 
 ## 状態（2026-11-28 クローズ）
 
-スプリント B は、保留の family_history.v2（#43）を除く 9 本すべてで翻訳・CKM アップロードまで完了した。Issue は #43 以外すべてクローズ済み。`status.tsv` は 9 本とも `uploaded`。
+スプリント B は、保留の family_history.v2（#43）を除く 9 本すべてで翻訳・CKM アップロードまで完了した。Issue は #43 以外すべてクローズ済み。`status.tsv` は、CKM に ja が入った 4 本（#46 / #47 / #48 / #44）が `accepted`、残り 5 本が `uploaded`。
 
 | 順 | Issue | Archetype | 校正 | CKM（2026-11-28 に REST API で確認） |
 |---|---|---|---|---|
@@ -75,7 +75,7 @@ targets.md の「用語の事前決定が要るもの」のうち B 群に関わ
 | 9 | #45 | infectious_disease_summary.v0 | 済み（2026-11-28。要確認 2 行は残る） | 0.0.1-alpha のまま。ja 未反映。2026-11-28 にアップロード、at0047 修正後に再アップロード |
 | 保留 | #43 | family_history.v2 | 未着手 | alpha 版への翻訳の扱いについて CKM（Discourse）の回答待ち（decisions-ja.md） |
 
-「こちらの ja が入っている」は、CKM から取得した ADL と `work/<id>.ja.tsv` を `tools/adl_i18n.rb diff` で照合し、訳文の差がなかったもの（copyright 行を除く）。CKM 側の版が上がっているので、次に触るときは新しい ADL で `make new` し直す（CLAUDE.md「リビジョン差分への追従」）。`accepted` への変更は人間が CKM で確認してから行う。
+「こちらの ja が入っている」は、CKM から取得した ADL と `work/<id>.ja.tsv` を `tools/adl_i18n.rb diff` で照合し、訳文の差がなかったもの（copyright 行を除く）。CKM 側の版が上がっているので、次に触るときは新しい ADL で `make new` し直す（CLAUDE.md「リビジョン差分への追従」）。この 4 本と、スプリント A の clinical_synopsis.v1 / symptom_sign.v2 の計 6 本を、2026-11-28 に小林の指示で `accepted` にした。
 
 ### スプリント B の後に残るもの
 
