@@ -396,13 +396,13 @@
 | regulatory bodies / clinical trial / specialist allergist or immunologist | 規制当局 / 臨床試験 / アレルギーや免疫学の専門医 | adverse_reaction_event.v1 use |
 | grading / media representation | 重症度分類 / 媒体による表現 | adverse_reaction_event.v1 at0014 comment。校正 2026-10-13 で「グレード分類」→「重症度分類」、「メディアによる表現」→「媒体による表現」に確定。anatomical_location.v1 の Multimedia representation＝マルチメディア表現とは別語 |
 | parent archetype / nested within (archetype) | 親archetype / 〜の中に入れ子にした | adverse_reaction_event.v1 use, at0001 comment |
-| Infectious disease summary (concept) | 感染症要約 | infectious_disease_summary.v0（0.0.1-alpha）。targets の訳語案。social_summary＝生活歴要約に揃えて「要約」（要確認。他候補: 感染症サマリー） |
-| immune status / description of immune status | 免疫状態 / 免疫状態の説明 | infectious_disease_summary.v0 at0003 / at0042。assertion は「判断」（要確認。他候補: 免疫の状態） |
+| Infectious disease summary (concept) | 感染症要約 | infectious_disease_summary.v0（0.0.1-alpha）。targets の訳語案。social_summary＝生活歴要約に揃えて「要約」。校正 2026-11-28 で確定（他候補: 感染症サマリー） |
+| immune status / description of immune status | 免疫状態 / 免疫状態の説明 | infectious_disease_summary.v0 at0003 / at0042。assertion は「判断」。校正 2026-11-28 で確定（他候補: 免疫の状態） |
 | confirmed immune / assumed immune / acute infection / chronic infection / carrier / not immune / non-responder | 免疫あり（確認済み） / 免疫あり（推定） / 急性感染 / 慢性感染 / キャリア / 免疫なし / 不応答者 | infectious_disease_summary.v0 at0003 comment の例示（要確認。他候補: 保菌者 / ワクチン不応答者） |
 | diagnostic evidence / immunisation history | 診断上の根拠 / 予防接種歴 | infectious_disease_summary.v0 at0003 comment。CLUSTER.diagnostic_evidence_summary / EVALUATION.immunisation_summary は英字のまま |
-| Evidence (slot) / No evidence | 根拠 / 根拠なし | infectious_disease_summary.v0 at0046 / at0050。adverse_reaction_risk.v2 の clinical evidence＝臨床的根拠に合わせる（要確認。他候補: 証拠、エビデンス） |
-| Previous infection? : confirmed / suspected / no evidence | 既往感染：確認済み / 疑い / 根拠なし | infectious_disease_summary.v0 at0047〜at0050。ラベルに「?」は付けない（要確認。他候補: 過去の感染、既感染） |
-| last clinically asserted, affirmed or confirmed | 臨床的に最後に表明、確認、または確定された | infectious_disease_summary.v0 at0021 description。他 archetype の Last updated（最後に更新された日付）とは原文が異なる |
+| Evidence (slot) / No evidence | 根拠 / 根拠なし | infectious_disease_summary.v0 at0046 / at0050。adverse_reaction_risk.v2 の clinical evidence＝臨床的根拠に合わせる。Evidence＝根拠 は校正 2026-11-28 で確定（他候補: 証拠、エビデンス）。at0050 根拠なし は要確認のまま |
+| Previous infection? : confirmed / suspected / no evidence | 感染の既往：確認済み / 疑い / 根拠なし | infectious_disease_summary.v0 at0047〜at0050。ラベルに「?」は付けない。校正 2026-11-28 で「既往感染」→「感染の既往」に確定（他候補: 過去の感染、既感染） |
+| last clinically asserted, affirmed or confirmed | 臨床的に最後に表明、確認、または確定された | infectious_disease_summary.v0 at0021 description。他 archetype の Last updated（最後に更新された日付）とは原文が異なる。校正 2026-11-28 で確定 |
 
 | Medication order | 薬剤オーダー | medication_order.v3 at0000。要確認: 薬剤オーダー（他候補: 処方オーダー）ワクチン・栄養製品・治療用品も含むため、処方より広い語を採用する。 |
 | Overall directions description | 用法・用量の記述 | medication_order.v3 at0009。要確認: 用法・用量の記述（他候補: 用法の全体記述）用量とタイミングを含む全体の指示を示す画面ラベルとする。 |
@@ -521,5 +521,5 @@
 | openEHR-EHR-EVALUATION.adverse_reaction_risk.v2 (2.0.2) | 有害反応リスク | Issue #41。校正済み（2026-09-25。括弧書きなしで確定。at0101 重症度、at0063 検証状態、at0117 反応が起きた直近の日時、at0133 反応が最初に起きた日時） |
 | openEHR-EHR-CLUSTER.adverse_reaction_event.v1 (1.0.2) | 有害反応イベント | Issue #42。校正済み（2026-10-13。at0014 comment 重症度分類、媒体による表現）。adverse_reaction_risk.v2 の「反応イベントの要約」SLOT に入る。at0001 特定の物質、at0002 確度、at0006 症状、at0010 反応の重症度、at0015 初回曝露日時、at0020 臨床的対応の説明、at0023 情報源 |
 | openEHR-EHR-INSTRUCTION.medication_order.v3 (3.2.1) | 薬剤オーダー | Issue #66。要確認（他候補：処方オーダー）。画面ラベル：at0070 薬剤名、at0009 用法・用量の記述、at0173 用法・用量の個別記述、at0012 オーダー開始日時、at0018 臨床的適応、at0167 コメント。 |
-| openEHR-EHR-EVALUATION.infectious_disease_summary.v0 (0.0.1-alpha) | 感染症要約 | Issue #45。DRAFT・en のみ。翻訳のみ行い CKM へのアップロードは別途判断（docs/sprint-B.md）。at0002 感染症、at0003 免疫状態、at0047 既往感染、at0046 根拠 |
+| openEHR-EHR-EVALUATION.infectious_disease_summary.v0 (0.0.1-alpha) | 感染症要約 | Issue #45。DRAFT・en のみ。校正済み（2026-11-28。at0047 既往感染→感染の既往。at0003 comment の例示と at0050 根拠なし は要確認のまま）。CKM へアップロード済み（2026-11-28、docs/decisions-ja.md。at0047 の変更は再アップロードが必要）。at0002 感染症、at0003 免疫状態、at0047 感染の既往、at0046 根拠 |
 | openEHR-DEMOGRAPHIC-PARTY_IDENTITY.person_name.v0 (0.0.1-alpha) | 人名 | Issue #88。校正済み（2026-11-28。at0008 本人が希望する氏名（ニックネームなど）、at0023 届出用の氏名）。初の DEMOGRAPHIC 側 archetype。at0001 氏名、at0002 名、at0003 姓、at0004 敬称、at0005 接尾辞、at0007 氏名の別表記、at0008 本人が希望する氏名（ニックネームなど）、at0010 フルネーム、at0019 使用期間、at0020 用途の識別子 |
