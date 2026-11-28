@@ -91,7 +91,7 @@ T = {
 
   # EVALUATION > data/ITEM_TREE > items/ELEMENT
   # Previous infection?
-  ['term', 'at0047', 'text'] => "既往感染",
+  ['term', 'at0047', 'text'] => "感染の既往",
 
   # EVALUATION > data/ITEM_TREE > items/ELEMENT
   # Has the subject been exposed through a previous infection to the same infectious disease?

@@ -21,7 +21,7 @@ openEHR-EHR-EVALUATION.infectious_disease_summary.v0	term	at0042	text	EVALUATION
 openEHR-EHR-EVALUATION.infectious_disease_summary.v0	term	at0042	description	EVALUATION > data/ITEM_TREE > items/ELEMENT	Narrative description about the assessment of immune status for the  infectious disease.	この感染症に対する免疫状態の評価についての叙述的な説明。	
 openEHR-EHR-EVALUATION.infectious_disease_summary.v0	term	at0046	text	EVALUATION > data/ITEM_TREE > items/CLUSTER	Evidence	根拠	
 openEHR-EHR-EVALUATION.infectious_disease_summary.v0	term	at0046	description	EVALUATION > data/ITEM_TREE > items/CLUSTER	Details about evidence that supports the assertion of an immune status.	免疫状態の判断を裏付ける根拠に関する詳細情報。	
-openEHR-EHR-EVALUATION.infectious_disease_summary.v0	term	at0047	text	EVALUATION > data/ITEM_TREE > items/ELEMENT	Previous infection?	既往感染	
+openEHR-EHR-EVALUATION.infectious_disease_summary.v0	term	at0047	text	EVALUATION > data/ITEM_TREE > items/ELEMENT	Previous infection?	感染の既往	
 openEHR-EHR-EVALUATION.infectious_disease_summary.v0	term	at0047	description	EVALUATION > data/ITEM_TREE > items/ELEMENT	Has the subject been exposed through a previous infection to the same infectious disease?	本人は、同じ感染症に過去に感染したことによって曝露しているか。	
 openEHR-EHR-EVALUATION.infectious_disease_summary.v0	term	at0048	text		Confirmed	確認済み	
 openEHR-EHR-EVALUATION.infectious_disease_summary.v0	term	at0048	description		Previous infection has been confirmed by history or findings.	過去の感染が、病歴または所見により確認されている。	
