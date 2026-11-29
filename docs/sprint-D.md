@@ -1,6 +1,6 @@
 # スプリント D（2026-10-13 開始）
 
-スプリント B（2026-09-20〜）は、保留の family_history.v2（#43）を除いて翻訳・校正・CKM アップロードまで完了した（2026-10-13 時点。infectious_disease_summary.v0 は PR #77 で校正待ち、前倒しの medication_order.v3 は PR #72 で校正待ち）。本書はスプリント D の計画。用語の決定は glossary-ja.md、用語以外の決定は docs/decisions-ja.md が正本で、本書は着手順と段取りだけを書く。
+スプリント B（2026-09-20〜）は、保留の family_history.v2（#43）を除いて翻訳・校正・CKM アップロードまで完了した（2026-11-28 にクローズ。状態の一覧は docs/sprint-B.md。前倒しの medication_order.v3 は未校正のままアップロードしており、校正が残る）。本書はスプリント D の計画。用語の決定は glossary-ja.md、用語以外の決定は docs/decisions-ja.md が正本で、本書は着手順と段取りだけを書く。
 
 ## 目的
 
@@ -55,7 +55,7 @@ targets.md「用語の事前決定が要るもの」のうち D 群に関わる�
 
 ## 状態
 
-- 校正待ち: PR #72 medication_order.v3（要確認 24 件）、PR #77 infectious_disease_summary.v0（要確認 7 件。CKM アップロードは別途判断）。
+- 校正待ち: medication_order.v3（要確認 24 件。PR #72 はマージ済みで、2026-11-28 に未校正のまま CKM へアップロード。校正で訳を変えたら再アップロード）。infectious_disease_summary.v0 は校正・アップロード済み（PR #77 / #91、要確認 2 件が残る）。
 - 保留: family_history.v2（#43、alpha 版への翻訳の扱いについて CKM 側の回答待ち）、service_request.v1 の 1.1.3 差分（#51 の `make update` と CKM 公開待ち）。
 - C 群の残り（#67〜#70）は構造化用法をテンプレートに足す段階で着手（PR #71）。
 - E 群（pulse / respiration / pulse_oximetry）は 12 月公開の基本セット向け。D 群の後。

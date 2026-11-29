@@ -58,8 +58,28 @@ targets.md の「用語の事前決定が要るもの」のうち B 群に関わ
 | Medication safety / Exceptional safety override? / Safety override 系 | 未登録 | 薬剤安全性 / 例外的な安全性オーバーライド / 安全性オーバーライド・オーバーライドした安全性警告・オーバーライドの理由（要確認。override はオーバーライドで統一） |
 | Substitution direction / Permitted / Not permitted / Non-substitution reason | 未登録 | 代替の指示 / 許可 / 不許可 / 代替不可の理由（要確認。処方箋の「後発医薬品への変更不可」に寄せるなら「変更可／変更不可」。bioequivalent＝生物学的同等） |
 
-## 状態
+## 状態（2026-11-28 クローズ）
 
-- CKM 再アップロード待ち（#39 で訳文が変わったもの。status.tsv は PR #40 で `review` に戻す）: problem_diagnosis.v1、problem_qualifier.v2、referral_details.v0。
-- INSTRUCTION.service_request.v1 の 1.1.3 は 2026-09-20 時点で未公開（REASSESS_DRAFT 1.1.2）。公開後に差分翻訳。
-- family_history.v2 と infectious_disease_summary.v0 は alpha／DRAFT。着手・アップロードの判断は decisions-ja.md に記録する。
+スプリント B は、保留の family_history.v2（#43）を除く 9 本すべてで翻訳・CKM アップロードまで完了した。Issue は #43 以外すべてクローズ済み。`status.tsv` は、CKM に ja が入った 4 本（#46 / #47 / #48 / #44）が `accepted`、残り 5 本が `uploaded`。
+
+| 順 | Issue | Archetype | 校正 | CKM（2026-11-28 に REST API で確認） |
+|---|---|---|---|---|
+| 1 | #46 | body_temperature.v2 | 済み（2026-09-22） | 2.1.11 にこちらの ja が入っている |
+| 2 | #47 | body_weight.v2 | 済み（2026-09-23） | 2.1.13-alpha にこちらの ja が入っている |
+| 3 | #48 | blood_pressure.v2 | 済み（2026-09-23） | 2.0.17-alpha にこちらの ja が入っている |
+| 4 | #44 | social_summary.v1 | 済み（2026-09-25） | 1.1.2-alpha にこちらの ja が入っている |
+| 5 | #41 | adverse_reaction_risk.v2 | 済み（2026-09-25） | 2.0.2 のまま。ja 未反映 |
+| 6 | #59 | anatomical_location.v1 | 済み（2026-09-23） | 1.5.1 のまま。ja 未反映 |
+| 7 | #42 | adverse_reaction_event.v1 | 済み（2026-10-13） | 1.0.2 のまま。ja 未反映 |
+| 8 | #66 | medication_order.v3 | **未校正（要確認 24 行）**。2026-11-28 にアップロード | 3.2.1 のまま。ja 未反映 |
+| 9 | #45 | infectious_disease_summary.v0 | 済み（2026-11-28。要確認 2 行は残る） | 0.0.1-alpha のまま。ja 未反映。2026-11-28 にアップロード、at0047 修正後に再アップロード |
+| 保留 | #43 | family_history.v2 | 未着手 | alpha 版への翻訳の扱いについて CKM（Discourse）の回答待ち（decisions-ja.md） |
+
+「こちらの ja が入っている」は、CKM から取得した ADL と `work/<id>.ja.tsv` を `tools/adl_i18n.rb diff` で照合し、訳文の差がなかったもの（copyright 行を除く）。CKM 側の版が上がっているので、次に触るときは新しい ADL で `make new` し直す（CLAUDE.md「リビジョン差分への追従」）。この 4 本と、スプリント A の clinical_synopsis.v1 / symptom_sign.v2 の計 6 本を、2026-11-28 に小林の指示で `accepted` にした。
+
+### スプリント B の後に残るもの
+
+- medication_order.v3 の校正（要確認 24 行）。訳を変えたら CKM に再アップロードする。
+- infectious_disease_summary.v0 の要確認 2 行（at0003 comment の例示、at0050 根拠なし）。
+- family_history.v2（#43）は保留のまま。
+- スプリント A の持ち越し: COMPOSITION.request.v1 は CKM の 1.1.4 に ja が入っているが、2026-09-20 の校正（transfer of care＝診療の引き継ぎ ほか 6 行）より前の訳のまま。INSTRUCTION.service_request.v1 は 1.1.3 の公開待ち（#51）。
