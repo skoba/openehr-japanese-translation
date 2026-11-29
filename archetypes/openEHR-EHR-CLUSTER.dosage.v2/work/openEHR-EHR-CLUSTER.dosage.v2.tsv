@@ -1,0 +1,32 @@
+archetype	section	code	field	context	source	target	note
+openEHR-EHR-CLUSTER.dosage.v2	description	-	purpose		To record the combination of a medication amount and the administration timing within a single day, as part of a medication order or medication management or for other appropriate therapeutic/prescribable items.		
+openEHR-EHR-CLUSTER.dosage.v2	description	-	use		Use to record the combination of a medication amount and the administration timing for a single day, as part of a medication order or medication management or for other appropriate therapeutic/prescribable items. \nThe timing pattern for a single day can be as simple as a single administration time, or multiple administration times with varying levels of complexity.\n\nTiming details which are not within a single day, for example, weekly or monthly timings, are carried in the CLUSTER 'Timing - non-daily' archetype carried within the CLUSTER 'Therapeutic direction' archetype.\n\nIn the context of a therapeutic INSTRUCTION, this archetype may be inserted into the 'Structured dose and timing directions' SLOT in the 'Therapeutic direction' CLUSTER to record the dose and timing details of the pattern of single intended administrations of a therapeutic item. \n\nIn the context of an ACTION archetype insert this archetype directly into the 'Amount' SLOT to record the dose and timing of the actual administration of a therapeutic item.\n\nSpecific administration start/stop times should be specified within a contained CLUSTER 'Timing - daily' archetype.		
+openEHR-EHR-CLUSTER.dosage.v2	description	-	keywords		medication | order | prescribe | therapy | substance | drug | therapeutic | therapeutic good | pharmaceutical | product | posology | treatment | fluid | nutrition | timing | administration | dose		
+openEHR-EHR-CLUSTER.dosage.v2	description	-	copyright		© openEHR Foundation		
+openEHR-EHR-CLUSTER.dosage.v2	term	at0000	text	CLUSTER	Dosage		
+openEHR-EHR-CLUSTER.dosage.v2	term	at0000	description	CLUSTER	The combination of a medication amount and administration timing for a single day, in the context of a medication order or medication management.		
+openEHR-EHR-CLUSTER.dosage.v2	term	at0000	comment	CLUSTER	For example: '2 tablets at 6pm' or '20 mg three times per day'. Please note: this cluster allows multiple occurrences to enable representation of a complete set of dose patterns for a single dose direction.		
+openEHR-EHR-CLUSTER.dosage.v2	term	at0037	text	CLUSTER > items/CLUSTER	Daily timing		
+openEHR-EHR-CLUSTER.dosage.v2	term	at0037	description	CLUSTER > items/CLUSTER	Structured details about the timing pattern for a single day.		
+openEHR-EHR-CLUSTER.dosage.v2	term	at0037	comment	CLUSTER > items/CLUSTER	For example: 'in the morning', 'at 0600, 1400, 2100'.		
+openEHR-EHR-CLUSTER.dosage.v2	term	at0102	text	CLUSTER > items/ELEMENT	Administration duration		
+openEHR-EHR-CLUSTER.dosage.v2	term	at0102	description	CLUSTER > items/ELEMENT	The period of time over which a single dose of the medication or vaccine should be administered.		
+openEHR-EHR-CLUSTER.dosage.v2	term	at0102	comment	CLUSTER > items/ELEMENT	For example: 'Administer over 10 minutes'.		
+openEHR-EHR-CLUSTER.dosage.v2	term	at0134	text	CLUSTER > items/ELEMENT	Administration rate		
+openEHR-EHR-CLUSTER.dosage.v2	term	at0134	description	CLUSTER > items/ELEMENT	The rate at which the medication, such as an infusion, is to be administered.		
+openEHR-EHR-CLUSTER.dosage.v2	term	at0134	comment	CLUSTER > items/ELEMENT	For example: '200 ml/h'. Use the text data type to record non- or semi-quantifiable instructions.		
+openEHR-EHR-CLUSTER.dosage.v2	term	at0135	text	CLUSTER > items/ELEMENT	Dose formula		
+openEHR-EHR-CLUSTER.dosage.v2	term	at0135	description	CLUSTER > items/ELEMENT	The formula used to calculate the dose amount or administration rate where this is dependent on some other factor, such as body weight or surface area.		
+openEHR-EHR-CLUSTER.dosage.v2	term	at0135	comment	CLUSTER > items/ELEMENT	For example: '10 mg/kg/day'. The result of this formula would normally be held in Dose or Administration rate/duration. Where clinical measurements such as body weight is used in the dose calculation, a LINK attribute should used to specify which particular measurement has been used.		
+openEHR-EHR-CLUSTER.dosage.v2	term	at0144	text	CLUSTER > items/ELEMENT	Dose		
+openEHR-EHR-CLUSTER.dosage.v2	term	at0144	description	CLUSTER > items/ELEMENT	The amount of medication administered at one time.		
+openEHR-EHR-CLUSTER.dosage.v2	term	at0144	comment	CLUSTER > items/ELEMENT	For example: 1 mg, 1.5 ml, 0.125 g; or 1-2 ml, 12.5-20.5 mg.		
+openEHR-EHR-CLUSTER.dosage.v2	term	at0164	text	CLUSTER > items/ELEMENT	Dosage sequence		
+openEHR-EHR-CLUSTER.dosage.v2	term	at0164	description	CLUSTER > items/ELEMENT	The intended position of this dosage within the overall sequence of dosages.		
+openEHR-EHR-CLUSTER.dosage.v2	term	at0164	comment	CLUSTER > items/ELEMENT	For example: '1', '2', '3'. \nWhere multiple dosages are expressed, the 'Pattern sequence' makes the order in which they should be executed explicit. For example: (1) 1 tab in the morning, (2) 2 tab at 2pm, (3) 1 tab at night.		
+openEHR-EHR-CLUSTER.dosage.v2	term	at0176	text	CLUSTER > items/ELEMENT	Alternate dose		
+openEHR-EHR-CLUSTER.dosage.v2	term	at0176	description	CLUSTER > items/ELEMENT	An alternate representation of the amount of medication administered at one time.		
+openEHR-EHR-CLUSTER.dosage.v2	term	at0176	comment	CLUSTER > items/ELEMENT	For example, can be used to represent a unit-dose based value such as 'tabs', when the Dose amount is expressed as an SI unit such as 'mg', or where it is required to express the total volume of an infusion as well as the amount of the active ingredient.		
+openEHR-EHR-CLUSTER.dosage.v2	term	at0178	text	CLUSTER > items/ELEMENT	Dose description		
+openEHR-EHR-CLUSTER.dosage.v2	term	at0178	description	CLUSTER > items/ELEMENT	Text description of the dose.		
+openEHR-EHR-CLUSTER.dosage.v2	term	at0178	comment	CLUSTER > items/ELEMENT	For example: \"Apply ointment to affected area until it glistens\". This element is intended to allow implementers to use the structures for increasing/tapering dosages without necessarily specifying the doses in a structured way.		
