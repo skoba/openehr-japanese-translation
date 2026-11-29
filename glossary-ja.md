@@ -530,6 +530,13 @@
 | framework and design guidance | 枠組みと設計上の指針 | SECTION.soap.v0 purpose / use。SECTION 系の定型句（枠組みの例）に合わせる |
 | history of present illness / relevant medical history / review of system | 現病歴 / 関連する既往歴 / 系統別レビュー | SECTION.soap.v0 at0001。要確認: 系統別レビュー（他候補: システムレビュー、ROS） |
 | goals of therapy | 治療目標 | SECTION.soap.v0 at0004 |
+| Dosage (concept) / Dosage sequence | 用法 / 用法の順序 | dosage.v2（2.0.3）at0000 / at0164。Dosage＝用法（2026-11-28 決定） |
+| Dose (element) / Dose description / Dose formula | 用量 / 用量の説明 / 用量計算式 | dosage.v2 at0144 / at0178 / at0135。Dose＝用量（2026-11-28 決定） |
+| Alternate dose | 換算用量 | dosage.v2 at0176。要確認（他候補: 代替用量）。Alternate amount＝換算量 に合わせる |
+| Administration rate / Administration duration | 投与速度 / 投与時間 | dosage.v2 at0134 / at0102。要確認: 投与時間（他候補: 投与所要時間）。1 回量を投与するのにかける時間 |
+| Daily timing (slot) | 日内の服用タイミング | dosage.v2 at0037。要確認（他候補: 服用タイミング（日内））。Timing - daily＝服用タイミング（日内）を入れる SLOT |
+| medication management / unit-dose | 薬剤管理 / 投与単位 | dosage.v2 |
+| increasing/tapering dosages | 漸増・漸減の用法 | dosage.v2 at0178 comment。reducing dose＝漸減 に合わせる |
 
 ## アーキタイプ別の確定訳（概念名）
 
@@ -566,3 +573,4 @@
 | openEHR-EHR-OBSERVATION.progress_note.v1 (1.1.2) | 経過記録 | Issue #96（対象 #40、2026-11-29 追加）。at0004 経過記録。要確認 3 行は未校正 |
 | openEHR-EHR-COMPOSITION.progress_note.v0 (0.0.1-alpha) | 経過記録 | Issue #98（対象 #41、2026-11-29 追加）。DRAFT。要確認 2 行は未校正 |
 | openEHR-EHR-SECTION.soap.v0 (0.0.1-alpha) | SOAP 見出し | Issue #99（対象 #42、2026-11-29 追加）。DRAFT。at0001 主観的情報（S）、at0002 客観的情報（O）、at0003 評価（A）、at0004 計画（P）。要確認 5 行は未校正 |
+| openEHR-EHR-CLUSTER.dosage.v2 (2.0.3) | 用法 | Issue #69。therapeutic_direction.v1 の「用法」SLOT に入る。at0164 用法の順序、at0144 用量、at0176 換算用量、at0178 用量の説明、at0135 用量計算式、at0134 投与速度、at0102 投与時間、at0037 日内の服用タイミング。要確認 6 行は未校正 |

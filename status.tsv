@@ -30,3 +30,4 @@ openEHR-EHR-CLUSTER.therapeutic_direction.v1	review	1.4.2		2026-11-29
 openEHR-EHR-OBSERVATION.progress_note.v1	review	1.1.2		2026-11-29
 openEHR-EHR-COMPOSITION.progress_note.v0	review	0.0.1-alpha		2026-11-29
 openEHR-EHR-SECTION.soap.v0	review	0.0.1-alpha		2026-11-29
+openEHR-EHR-CLUSTER.dosage.v2	review	2.0.3		2026-11-29
