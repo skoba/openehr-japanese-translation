@@ -524,6 +524,12 @@
 | Progress Note (COMPOSITION concept) | 経過記録 | COMPOSITION.progress_note.v0（0.0.1-alpha）。要確認: OBSERVATION.progress_note.v1 と同じ訳（他候補: 経過記録文書） |
 | healthcare episode / one-off face-to-face meeting in a clinic | 一連の診療 / 外来での 1 回限りの対面診察 | COMPOSITION.progress_note.v0 use。要確認（他候補: 診療エピソード）。episode of care＝ケアエピソード とは別の文脈訳 |
 | nursing shift / liaison between healthcare providers | 看護の勤務帯 / 医療従事者間の連絡 | COMPOSITION.progress_note.v0 use |
+| SOAP headings (concept) | SOAP 見出し | SECTION.soap.v0（0.0.1-alpha）。要確認（他候補: SOAP 形式の見出し）。ad hoc heading＝仮見出し に合わせる |
+| Subjective (S) / Objective (O) / Assessment (A) / Plan (P) | 主観的情報（S） / 客観的情報（O） / 評価（A） / 計画（P） | SECTION.soap.v0 at0001〜at0004。要確認: 評価（他候補: アセスメント） |
+| problem-oriented clinical notes | 問題指向型の診療記録 | SECTION.soap.v0。要確認（他候補: 問題志向型診療記録、POMR） |
+| framework and design guidance | 枠組みと設計上の指針 | SECTION.soap.v0 purpose / use。SECTION 系の定型句（枠組みの例）に合わせる |
+| history of present illness / relevant medical history / review of system | 現病歴 / 関連する既往歴 / 系統別レビュー | SECTION.soap.v0 at0001。要確認: 系統別レビュー（他候補: システムレビュー、ROS） |
+| goals of therapy | 治療目標 | SECTION.soap.v0 at0004 |
 
 ## アーキタイプ別の確定訳（概念名）
 
@@ -559,3 +565,4 @@
 | openEHR-EHR-CLUSTER.therapeutic_direction.v1 (1.4.2) | 治療指示 | Issue #68。medication_order.v3 の「構造化された用量・タイミングの指示」SLOT に入る。at0057 指示の順序、at0066 指示の期間、at0172 投与回数、at0176 用法、at0090 反復のタイミング、at0177 見直し基準、at0178 オーダー開始日時、at0179 オーダー終了日時、at0156 追加の詳細情報。要確認 6 行は未校正 |
 | openEHR-EHR-OBSERVATION.progress_note.v1 (1.1.2) | 経過記録 | Issue #96（対象 #40、2026-11-29 追加）。at0004 経過記録。要確認 3 行は未校正 |
 | openEHR-EHR-COMPOSITION.progress_note.v0 (0.0.1-alpha) | 経過記録 | Issue #98（対象 #41、2026-11-29 追加）。DRAFT。要確認 2 行は未校正 |
+| openEHR-EHR-SECTION.soap.v0 (0.0.1-alpha) | SOAP 見出し | Issue #99（対象 #42、2026-11-29 追加）。DRAFT。at0001 主観的情報（S）、at0002 客観的情報（O）、at0003 評価（A）、at0004 計画（P）。要確認 5 行は未校正 |
