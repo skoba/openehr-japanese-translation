@@ -537,6 +537,13 @@
 | Daily timing (slot) | 日内の服用タイミング | dosage.v2 at0037。要確認（他候補: 服用タイミング（日内））。Timing - daily＝服用タイミング（日内）を入れる SLOT |
 | medication management / unit-dose | 薬剤管理 / 投与単位 | dosage.v2 |
 | increasing/tapering dosages | 漸増・漸減の用法 | dosage.v2 at0178 comment。reducing dose＝漸減 に合わせる |
+| Frequency / Interval / Specific time (timing) | 頻度 / 間隔 / 特定の時刻 | timing_daily.v1（1.0.2）at0003 / at0014 / at0004 |
+| Specific event / Event name / Time offset | 特定のイベント / イベント名 / 時間のずれ | timing_daily.v1 at0039 / at0026 / at0040。要確認: 時間のずれ（他候補: 時間オフセット） |
+| Exact timing critical? | 厳密なタイミングが必須 | timing_daily.v1 at0023。要確認（他候補: 時刻厳守）。ラベルに「?」は付けない |
+| As required / 'As required' criterion | 頓用 / 頓用の基準 | timing_daily.v1 at0024 / at0025。as required＝頓用（2026-11-28 決定） |
+| Timing description | 服用タイミングの説明 | timing_daily.v1 at0027。要確認（他候補: タイミングの説明） |
+| On / off cycle / On / Off / Repetitions | 実施・休止サイクル / 実施時間 / 休止時間 / 反復回数 | timing_daily.v1 at0035〜at0038。要確認（他候補: 投与・休薬サイクル）。例がアイスパックで薬剤に限らない |
+| therapeutic or diagnostic activity | 治療や診断のための行為 | timing_daily.v1。薬剤の投与に限らない |
 
 ## アーキタイプ別の確定訳（概念名）
 
@@ -574,3 +581,4 @@
 | openEHR-EHR-COMPOSITION.progress_note.v0 (0.0.1-alpha) | 経過記録 | Issue #98（対象 #41、2026-11-29 追加）。DRAFT。要確認 2 行は未校正 |
 | openEHR-EHR-SECTION.soap.v0 (0.0.1-alpha) | SOAP 見出し | Issue #99（対象 #42、2026-11-29 追加）。DRAFT。at0001 主観的情報（S）、at0002 客観的情報（O）、at0003 評価（A）、at0004 計画（P）。要確認 5 行は未校正 |
 | openEHR-EHR-CLUSTER.dosage.v2 (2.0.3) | 用法 | Issue #69。therapeutic_direction.v1 の「用法」SLOT に入る。at0164 用法の順序、at0144 用量、at0176 換算用量、at0178 用量の説明、at0135 用量計算式、at0134 投与速度、at0102 投与時間、at0037 日内の服用タイミング。要確認 6 行は未校正 |
+| openEHR-EHR-CLUSTER.timing_daily.v1 (1.0.2) | 服用タイミング（日内） | Issue #70。dosage.v2 の「日内の服用タイミング」SLOT に入る。at0003 頻度、at0014 間隔、at0004 特定の時刻、at0039 特定のイベント、at0026 イベント名、at0040 時間のずれ、at0023 厳密なタイミングが必須、at0024 頓用、at0025 頓用の基準、at0027 服用タイミングの説明、at0035 実施・休止サイクル。要確認 7 行は未校正 |
