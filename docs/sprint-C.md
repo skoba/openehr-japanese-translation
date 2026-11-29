@@ -24,6 +24,7 @@ CKM の版は 2026-11-28 に再取得（`scripts/fetch_ckm.sh C`）。2026-09-09
 | 2 | #68 | openEHR-EHR-CLUSTER.therapeutic_direction.v1 | published 1.4.2 | 12 | 約 3.2k 字（34 行） | medication_order の「構造化された用量・タイミングの指示」SLOT。dosage / timing を束ねる |
 | 3 | #69 | openEHR-EHR-CLUSTER.dosage.v2 | published 2.0.3 | 9 | 約 3.9k 字（31 行） | #68 の Dosage SLOT。#68 の直後に |
 | 4 | #70 | openEHR-EHR-CLUSTER.timing_daily.v1 | published 1.0.2 | 15 | 約 3.1k 字（45 行） | #69 の Daily timing SLOT。「1 日 3 回毎食後」などの用法 |
+| 追加 | #96 | openEHR-EHR-OBSERVATION.progress_note.v1 | published 1.1.2 | 7 | 約 2.3k 字（13 行） | 経過記録。2026-11-29 に対象へ追加（targets #40）。処方系の 4 本とは独立なので、追加と同時に翻訳した |
 
 4 本とも小さいので、校正が追いつく範囲で続けて PR を出してよい（1 archetype = 1 PR は変えない）。
 
@@ -73,6 +74,7 @@ CKM の版は 2026-11-28 に再取得（`scripts/fetch_ckm.sh C`）。2026-09-09
 
 - 翻訳済み・校正待ち（`review`）: #67 medication.v2（2026-11-29、要確認 12 行）。
 - 翻訳済み・校正待ち（`review`）: #68 therapeutic_direction.v1（2026-11-29、要確認 6 行）。
+- 翻訳済み・校正待ち（`review`）: #96 progress_note.v1（2026-11-29、要確認 3 行）。
 - 着手待ち: #69〜#70。
 - 校正待ち: medication_order.v3（要確認 24 行）。C 群の 4 本と合わせてまとめて校正する。
 - 並行: スプリント D（docs/sprint-D.md、#78〜#86）は 9 本とも未着手。C の 4 本を訳し終えてから着手する。
