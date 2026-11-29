@@ -72,7 +72,8 @@ CKM の版は 2026-11-28 に再取得（`scripts/fetch_ckm.sh C`）。2026-09-09
 ## 状態
 
 - 翻訳済み・校正待ち（`review`）: #67 medication.v2（2026-11-29、要確認 12 行）。
-- 着手待ち: #68〜#70（順 2 から続けて訳す）。
+- 翻訳済み・校正待ち（`review`）: #68 therapeutic_direction.v1（2026-11-29、要確認 6 行）。
+- 着手待ち: #69〜#70。
 - 校正待ち: medication_order.v3（要確認 24 行）。C 群の 4 本と合わせてまとめて校正する。
 - 並行: スプリント D（docs/sprint-D.md、#78〜#86）は 9 本とも未着手。C の 4 本を訳し終えてから着手する。
 - 保留: family_history.v2（#43）、service_request.v1 の 1.1.3 差分（#51。2026-11-28 時点で CKM は REASSESS_DRAFT、trunk は 1.1.3-alpha、最新公開版は 1.1.2 のまま）。

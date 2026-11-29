@@ -507,6 +507,15 @@
 | administrable form / product form | 投与時の剤形 / 製品の剤形 | medication.v2 at0071 comment |
 | medicines catalogue / medication terminology / pharmacy stock-control | 医薬品カタログ / 薬剤用語集 / 薬局の在庫管理 | medication.v2 |
 | infusion / infusion fluid / mixed pack / preparation | 輸液 / 輸液 / 混合包装 / 調製剤 | medication.v2。medication_order.v3 の preparation＝製剤 とは文脈が異なる（at0138 は調製したもの） |
+| Therapeutic direction (concept) / direction | 治療指示 / 指示 | therapeutic_direction.v1（1.4.2）。要確認: 治療指示（他候補: 用法指示）。dosage directions＝用法の指示 |
+| Direction sequence / Direction duration | 指示の順序 / 指示の期間 | therapeutic_direction.v1 at0057 / at0066 |
+| Indefinite / Indefinite - not to be discontinued | 無期限 / 無期限（中止不可） | therapeutic_direction.v1 at0067 / at0068。service_request の indefinite?＝無期限？ に合わせる |
+| Repetition timing | 反復のタイミング | therapeutic_direction.v1 at0090。要確認（他候補: 繰り返しのタイミング）。1 日を超える繰り返し |
+| Number of administrations | 投与回数 | therapeutic_direction.v1 at0172。Administrations completed＝完了した投与回数 に合わせる |
+| Dosage (slot) | 用法 | therapeutic_direction.v1 at0176。1 日分の用量と服用タイミングの組み合わせ。Dosage＝用法（2026-11-28 決定） |
+| Review criterion | 見直し基準 | therapeutic_direction.v1 at0177。要確認（他候補: 再評価基準） |
+| dosing event / loading dose / bolus | 投与イベント / 負荷用量 / ボーラス | therapeutic_direction.v1 use |
+| IV medication / fluid order / transfusion / dialysis | 静注薬 / 輸液のオーダー / 輸血 / 透析 | therapeutic_direction.v1 use |
 
 ## アーキタイプ別の確定訳（概念名）
 
@@ -539,3 +548,4 @@
 | openEHR-EHR-EVALUATION.infectious_disease_summary.v0 (0.0.1-alpha) | 感染症要約 | Issue #45。DRAFT・en のみ。校正済み（2026-11-28。at0047 既往感染→感染の既往。at0003 comment の例示と at0050 根拠なし は要確認のまま）。CKM へアップロード済み（2026-11-28、docs/decisions-ja.md。at0047 の変更も同日に再アップロード済み）。at0002 感染症、at0003 免疫状態、at0047 感染の既往、at0046 根拠 |
 | openEHR-DEMOGRAPHIC-PARTY_IDENTITY.person_name.v0 (0.0.1-alpha) | 人名 | Issue #88。校正済み（2026-11-28。at0008 本人が希望する氏名（ニックネームなど）、at0023 届出用の氏名）。初の DEMOGRAPHIC 側 archetype。at0001 氏名、at0002 名、at0003 姓、at0004 敬称、at0005 接尾辞、at0007 氏名の別表記、at0008 本人が希望する氏名（ニックネームなど）、at0010 フルネーム、at0019 使用期間、at0020 用途の識別子 |
 | openEHR-EHR-CLUSTER.medication.v2 (2.0.6) | 薬剤詳細 | Issue #67。medication_order.v3 / ACTION.medication の「薬剤詳細」SLOT に入る。at0132 名称、at0071 剤形、at0142 区分、at0115 含量（濃度）、at0152 含量（製剤単位）、at0139 量、at0148 換算量、at0127 役割、at0133 説明、at0138 構成成分、at0141 構造化された詳細情報、at0150 ロット番号、at0151 製造業者、at0003 有効期限。要確認 12 行は未校正 |
+| openEHR-EHR-CLUSTER.therapeutic_direction.v1 (1.4.2) | 治療指示 | Issue #68。medication_order.v3 の「構造化された用量・タイミングの指示」SLOT に入る。at0057 指示の順序、at0066 指示の期間、at0172 投与回数、at0176 用法、at0090 反復のタイミング、at0177 見直し基準、at0178 オーダー開始日時、at0179 オーダー終了日時、at0156 追加の詳細情報。要確認 6 行は未校正 |
