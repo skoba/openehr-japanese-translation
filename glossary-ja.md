@@ -519,7 +519,7 @@
 | Progress note (concept / element) | 経過記録 | OBSERVATION.progress_note.v1（1.1.2）at0000 / at0004。要確認: 経過記録（他候補: プログレスノート） |
 | manually synthesise | 人の手でまとめる | progress_note.v1 purpose / use。要確認（他候補: 手作業で要約する） |
 | nursing notes at the end of a shift / daily notes | 勤務交代時の看護記録 / 日々の記録 | progress_note.v1 use。要確認（他候補: 勤務終了時の看護記録） |
-| meta observation / legacy systems | メタ的な観察 / 旧システム | progress_note.v1 use |
+| legacy systems | 旧システム | progress_note.v1 use |
 | health-related events | 健康に関する出来事 | progress_note.v1。CLUSTER.health_event の health event＝健康イベント とは別（叙述の対象としての出来事） |
 
 ## アーキタイプ別の確定訳（概念名）

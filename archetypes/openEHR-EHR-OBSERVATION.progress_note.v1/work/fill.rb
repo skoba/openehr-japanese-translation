@@ -12,7 +12,7 @@ T = {
   # This unstructured description may include the subject's health status and findings, that are current at the time of recording. Most commonly this description is likely to be related to nursing notes at the end of a shift, or the daily notes from healthcare providers such as a physician or a physiotherapist. In practice, Progress note is a meta observation that will complement the existing structured clinical record, allowing for expression of subtle, subjective or interpretive information about the patient that might not otherwise be obvious through structured data alone, providing balance and context to the EHR record. In many situations, this archetype will be combined alongside other more structured archetypes within a single COMPOSITION.
   # 
   # This archetype may also be used if there are no structured archetypes available, or to record progress notes imported from legacy systems.
-  ['description', '-', 'use'] => "その時点の健康に関する出来事や活動について、医療従事者の視点から、人の手でまとめた叙述的な説明を記録するために用いる。\n \nこの非構造化の説明には、記録時点でのケア対象者の健康状態や所見を含めてよい。最も多いのは、勤務交代時の看護記録や、医師や理学療法士などの医療従事者による日々の記録と考えられる。実際には、経過記録は既存の構造化された臨床記録を補うメタ的な観察である。構造化データだけでは読み取りにくい、患者に関する微妙な情報、主観的な情報、解釈を含む情報を表現でき、EHR の記録に均衡と文脈を与える。多くの場合、本archetypeは 1 つの COMPOSITION の中で、より構造化された他の archetypeと組み合わせて用いる。\n\n本archetypeは、利用できる構造化された archetypeがない場合や、旧システムから取り込んだ経過記録を記録する場合にも用いてよい。",
+  ['description', '-', 'use'] => "その時点の健康に関する出来事や活動について、医療従事者の視点から、人の手でまとめた叙述的な説明を記録するために用いる。\n \nこの非構造化の説明には、記録時点でのケア対象者の健康状態や所見を含めてよい。最も多いのは、勤務交代時の看護記録や、医師や理学療法士などの医療従事者による日々の記録と考えられる。実際には、経過記録は既存の構造化された臨床記録を補うメタ観察である。構造化データだけでは読み取りにくい、患者に関する微妙な情報、主観的な情報、解釈を含む情報を表現でき、EHR の記録に均衡と文脈を与える。多くの場合、本archetypeは 1 つの COMPOSITION の中で、より構造化された他の archetypeと組み合わせて用いる。\n\n本archetypeは、利用できる構造化された archetypeがない場合や、旧システムから取り込んだ経過記録を記録する場合にも用いてよい。",
 
   # Not to be used to record specific structured or semi-structured health information. For example, detailed information about problems/diagnoses, test results and vital signs, examination findings and patient story/history should be recorded using the specific relevant archetypes EVALUATION or OBSERVATION archetypes.
   # 
@@ -92,7 +92,7 @@ NOTES = {
   # ['term', 'at0000', 'text'] => '要確認: ...',
   ['term', 'at0000', 'text'] => "要確認: 経過記録（他候補: プログレスノート、経過記載）国内の診療録で通用する語を採用。keywords に「プログレスノート」を追加した。",
   ['description', '-', 'purpose'] => "要確認: 人の手でまとめた（他候補: 手作業で要約した）manually synthesise。自動生成ではなく医療従事者が書くことを指す。",
-  ['description', '-', 'use'] => "要確認: 勤務交代時の看護記録（他候補: 勤務終了時の看護記録）nursing notes at the end of a shift。メタ的な観察（他候補: メタ観察）meta observation。",
+  ['description', '-', 'use'] => "要確認: 勤務交代時の看護記録（他候補: 勤務終了時の看護記録）nursing notes at the end of a shift。meta observation＝メタ観察 は用語集どおり。",
 }.freeze
 
 src, dst = ARGV
