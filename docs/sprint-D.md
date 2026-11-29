@@ -57,5 +57,5 @@ targets.md「用語の事前決定が要るもの」のうち D 群に関わる�
 
 - 校正待ち: medication_order.v3（要確認 24 件。PR #72 はマージ済みで、2026-11-28 に未校正のまま CKM へアップロード。校正で訳を変えたら再アップロード）。infectious_disease_summary.v0 は校正・アップロード済み（PR #77 / #91、要確認 2 件が残る）。
 - 保留: family_history.v2（#43、alpha 版への翻訳の扱いについて CKM 側の回答待ち）、service_request.v1 の 1.1.3 差分（#51 の `make update` と CKM 公開待ち）。
-- C 群の残り（#67〜#70）は構造化用法をテンプレートに足す段階で着手（PR #71）。
+- C 群の残り（#67〜#70）は 2026-11-28 にスプリント C として開始（docs/sprint-C.md）。
 - E 群（pulse / respiration / pulse_oximetry）は 12 月公開の基本セット向け。D 群の後。

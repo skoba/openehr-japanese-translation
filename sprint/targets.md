@@ -1,7 +1,7 @@
 # スプリント対象と優先順位
 
 出典：Claude プロジェクト「NPO openEHR Japan」の優先リスト v1（2026-09-09、openEHR/CKM-mirror 2026-09-03 時点の集計）。
-済み：紹介状群 4 本（request / reason_for_encounter / referral_details / service_request 1.1.2。1.1.3 公開時に差分）と A 群 12 本（#1〜#11、#37）。2026-09-20 に 16 本すべて校正済み（PR #39）。B 群の計画は docs/sprint-B.md（Issue #41〜#48）。B 群は 2026-11-28 にクローズ（family_history.v2 は保留。infectious_disease_summary.v0 と前倒しの medication_order.v3 も CKM へアップロード済み。medication_order.v3 は校正が残る）。D 群の計画は docs/sprint-D.md（Issue #78〜#86）。
+済み：紹介状群 4 本（request / reason_for_encounter / referral_details / service_request 1.1.2。1.1.3 公開時に差分）と A 群 12 本（#1〜#11、#37）。2026-09-20 に 16 本すべて校正済み（PR #39）。B 群の計画は docs/sprint-B.md（Issue #41〜#48）。B 群は 2026-11-28 にクローズ（family_history.v2 は保留。infectious_disease_summary.v0 と前倒しの medication_order.v3 も CKM へアップロード済み。medication_order.v3 は校正が残る）。D 群の計画は docs/sprint-D.md（Issue #78〜#86）。C 群の残り 4 本（#18〜#21、Issue #67〜#70）は 2026-11-28 に開始、計画は docs/sprint-C.md。
 
 優先順位：A・B・C（jp_referral 骨格に今必要）→ D（11 月 JAMI チュートリアルのデモ帳票）→ E（12 月公開の基本セット）。スロット依存の CLUSTER は親と同じ段で扱う。
 
@@ -41,7 +41,7 @@
 | 17 | openEHR-EHR-INSTRUCTION.medication_order.v3 | 薬剤オーダー | published 3.2.1 | 57 | 最大（約 18k 字）。JP-CLINS MedicationRequest 対応 |
 | 18 | openEHR-EHR-CLUSTER.medication.v2 | 薬剤詳細 | published | 25 | 17 のスロット |
 | 19 | openEHR-EHR-CLUSTER.therapeutic_direction.v1 | 治療指示 | published | 12 | 17 のスロット。dosage / timing を束ねる |
-| 20 | openEHR-EHR-CLUSTER.dosage.v2 | 用量 | published | 9 | 19 のスロット |
+| 20 | openEHR-EHR-CLUSTER.dosage.v2 | 用法 | published | 9 | 19 のスロット |
 | 21 | openEHR-EHR-CLUSTER.timing_daily.v1 | 服用タイミング（日内） | published | 15 | 20 のスロット。「1日3回毎食後」などの用法 |
 
 ## D. 検査結果報告書と JAMI チュートリアルのデモ帳票

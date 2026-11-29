@@ -18,7 +18,7 @@ B	16	openEHR-EHR-EVALUATION.infectious_disease_summary.v0	感染症要約	in_dev
 C	17	openEHR-EHR-INSTRUCTION.medication_order.v3	薬剤オーダー	published 3.2.1	57	最大（約 18k 字）。JP-CLINS MedicationRequest 対応
 C	18	openEHR-EHR-CLUSTER.medication.v2	薬剤詳細	published	25	17 のスロット
 C	19	openEHR-EHR-CLUSTER.therapeutic_direction.v1	治療指示	published	12	17 のスロット。dosage / timing を束ねる
-C	20	openEHR-EHR-CLUSTER.dosage.v2	用量	published	9	19 のスロット
+C	20	openEHR-EHR-CLUSTER.dosage.v2	用法	published	9	19 のスロット
 C	21	openEHR-EHR-CLUSTER.timing_daily.v1	服用タイミング（日内）	published	15	20 のスロット。「1日3回毎食後」などの用法
 D	22	openEHR-EHR-OBSERVATION.laboratory_test_result.v1	臨床検査結果	published 1.2.8	41	紹介状の検査結果欄＋LabResultReport デモ
 D	23	openEHR-EHR-CLUSTER.laboratory_test_analyte.v1	検査項目結果	published	23	22 のスロット

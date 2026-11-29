@@ -471,7 +471,10 @@
 | bioequivalent | 生物学的同等 | medication_order.v3。指定訳を採用。 |
 | triple therapy for peptic ulcer | 消化性潰瘍の三剤併用療法 | medication_order.v3。指定訳を採用。 |
 | override | オーバーライド | medication_order.v3。指定訳を採用。 |
-| dose amount / dose timing / dose direction | 用量 / 投与タイミング / 用量の指示 | medication_order.v3。薬剤オーダーの文脈で採用。 |
+| dose amount / dose timing / dose direction | 用量 / 服用タイミング / 用量の指示 | medication_order.v3。2026-11-28 決定で「投与タイミング」→「服用タイミング」（at0009 / at0173 comment の 2 か所を置換）。「投与タイミング」は薬を渡した時点とも読めるため、患者側から見た「服用」を採る |
+| Dosage / Dose | 用法 / 用量 | 2026-11-28 決定（スプリント C、dosage.v2 の概念名は「用法」）。Dosage は用量とタイミングを合わせた指示、Dose は 1 回の量。例外: medication_order.v3 at0174 Dosage justification＝用量の根拠（description が用量・投与速度の計算根拠を指すため） |
+| Timing - daily (concept) / timing (medication) | 服用タイミング（日内） / 服用タイミング | 2026-11-28 決定（スプリント C、timing_daily.v1）。投与タイミングは使わない。服薬に限らない一般語の timing は「タイミング」のまま |
+| as required / PRN | 頓用 | 2026-11-28 決定（スプリント C、timing_daily.v1 at0024）。「必要時」は使わない |
 | timing | タイミング | medication_order.v3。指定訳を採用。 |
 | preparation strength / strength / form (medication) | 製剤の含量 / 含量 / 剤形 | medication_order.v3。薬剤オーダーの文脈で採用。 |
 | preparation details | 製剤の詳細 | medication_order.v3。薬剤オーダーの文脈で採用。 |
