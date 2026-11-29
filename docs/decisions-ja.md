@@ -16,7 +16,7 @@
 - EVALUATION.family_history.v2（2.0.5-alpha、審査中）は、alpha 版への翻訳の扱いについて CKM 側（Discourse）の回答が出るまで着手しない。
 - INSTRUCTION.service_request.v1 は 1.1.3 公開後に差分翻訳する（2026-09-20 時点で未公開、REASSESS_DRAFT 1.1.2）。 2026-09-20 に 1.1.2 ベースの訳を CKM にアップロードしようとしたところ、current branch が審査中の次版で at0144/45/47 削除・at0154〜58 追加・use 全面改訂の警告が出たため Commit せず中止。公開後に `make update`（Issue #51）で版上げして再訳する。
 - スプリント B（2026-09-20〜）の着手順は docs/sprint-B.md。差分翻訳 3 本 → social_summary → adverse_reaction_risk → anatomical_location（#38、Issue #59）→ adverse_reaction_event → medication_order（#17、Issue #66。C 群から前倒し）→ infectious_disease_summary（v0）。family_history.v2 は保留のまま。
-- スプリント C（2026-11-28〜）の着手順は docs/sprint-C.md。medication.v2（#67）→ therapeutic_direction.v1（#68）→ dosage.v2（#69）→ timing_daily.v1（#70）。先に medication_order.v3 の校正（要確認 24 行）を済ませて用語を確定する。
+- スプリント C（2026-11-28〜）の着手順は docs/sprint-C.md。medication.v2（#67）→ therapeutic_direction.v1（#68）→ dosage.v2（#69）→ timing_daily.v1（#70）。校正は 4 本を訳し切ってから medication_order.v3（要確認 24 行）と合わせてまとめて行う（2026-11-29 決定。細かい差異のたびに校正しない）。
 - スプリント D（2026-10-13〜）の着手順は docs/sprint-D.md。11 月の JAMI チュートリアルのデモ帳票向けに、encounter → problem_list → report → report-result → height → body_mass_index → laboratory_test_result → laboratory_test_analyte → specimen（Issue #78〜#86）。検査 3 本は用語の事前決定を済ませてから。
 - jp_referral の「現在の処方」は INSTRUCTION.medication_order.v3 を最小構成（Medication item、Overall directions description、Specific directions description、Order start date/time、Clinical indication、Comment の 6 ノード）で使う。構造化用法（#18〜#21）は後から任意ノードとして足す（2026-09-25）。
 
@@ -50,3 +50,5 @@
 - 2026-11-28：EVALUATION.infectious_disease_summary.v0（DRAFT 0.0.1-alpha、Issue #45）を CKM へアップロード（1013.1.1918）。「CKM へ上げるかは別途判断」（docs/sprint-B.md）としていたが、CKM での最終コミットが 2019 年で改版リスクは低いと判断した。work/*.ja.tsv の要確認 7 行は未校正のままアップロードしており、校正で訳を変えた場合は再アップロードが必要。
 - 2026-11-28：スプリント B をクローズ（保留の family_history.v2 を除く 9 本を CKM へアップロード済み。状態の一覧と残作業は docs/sprint-B.md）。同日 CKM の REST API で照合し、clinical_synopsis.v1（1.0.6）、symptom_sign.v2（2.1.5）、body_temperature.v2（2.1.11）、body_weight.v2（2.1.13-alpha）、blood_pressure.v2（2.0.17-alpha）、social_summary.v1（1.1.2-alpha）にこちらの ja が入っていることを確認。request.v1（1.1.4）の ja は 2026-09-20 の校正より前の訳のまま。それ以外の `uploaded` は ja 未反映。こちらの ja が入っていた 6 本は、小林の指示で同日 `accepted` にした（request.v1 は `uploaded` のまま）。
 - 2026-11-28：スプリント C 開始（docs/sprint-C.md、Issue #67〜#70）。C 群 5 本の CKM 版を再取得、変更なし。INSTRUCTION.service_request.v1 は同日時点でも 1.1.3 未公開（REASSESS_DRAFT、trunk 1.1.3-alpha、最新公開版 1.1.2、最終更新 2026-07-15）で保留のまま。COMPOSITION.request.v1 は 1.1.4 が公開済みで編集中ではない。
+- 2026-11-29：スプリント C の進め方を変更。medication_order.v3 の校正を待たずに #67〜#70 を続けて訳し、校正と CKM アップロードは 5 本まとめて後で行う（小林の指示。細かい差異が出るたびに校正しているときりがないため）。同日 CLUSTER.medication.v2（2.0.6、Issue #67）を翻訳。
+- 2026-11-29：OBSERVATION.progress_note.v1（1.1.2、7 コード）を対象 #40 として追加（Issue #96、小林の指示）。D 群より早く進んでいるスプリント C に含め、同日翻訳。

@@ -495,6 +495,32 @@
 | alias | 別名 | person_name.v0 use。校正 2026-11-28 で確定（他候補: 通称、エイリアス） |
 | demographic service | デモグラフィックサービス | person_name.v0 keywords。Demographic Information Model＝デモグラフィック情報モデル に合わせる |
 | local codesets / character set | ローカルなコードセット / 文字集合 | person_name.v0 at0007 / at0022 |
+| Medication details (concept) / medication component | 薬剤詳細 / 薬剤の構成成分 | medication.v2（2.0.6）。概念名は medication_order.v3 at0143 の SLOT 名と同じ。a medication or component of a medication＝薬剤またはその構成成分 |
+| Constituent / Ingredient | 構成成分 / 成分 | medication.v2 at0138 / at0146。要確認: 構成成分（他候補: 構成物質、成分）。medication_order.v3 at0143 description の「構成物質」は校正時に揃える |
+| Role: Therapeutic / Adjuvant / Excipient | 役割：有効成分 / 補助剤 / 賦形剤 | medication.v2 at0080 / at0083 / at0084。要確認: 有効成分（他候補: 治療成分）、補助剤（他候補: アジュバント）、賦形剤（他候補: 添加剤） |
+| Strength (concentration) / Strength (presentation) / Strength numerator / denominator | 含量（濃度） / 含量（製剤単位） / 含量の分子 / 含量の分母 | medication.v2 at0115 / at0152 / at0153 / at0157。要確認: 括弧書きの訳（他候補: 濃度、含量（比）） |
+| Amount / Alternate amount | 量 / 換算量 | medication.v2 at0139 / at0148。要確認: 換算量（他候補: 代替量）。同じ量を別の単位で表した値 |
+| Category (medication): Ad-hoc mixture / Single-ingredient product / Multi-ingredient product / Combination product / Ingredient | 区分：用時調製の混合物 / 単一成分製剤 / 複数成分製剤 / 組み合わせ製品 / 成分 | medication.v2 at0142 の値。要確認: 用時調製の混合物、複数成分製剤（他候補: 配合剤）、組み合わせ製品（他候補: コンビネーション製品）。「配合剤」は組み合わせ製品には使わない |
+| ad-hoc mixture / extemporaneous | 用時調製の混合物 / 用時調製 | medication.v2。薬剤の調製の文脈に限る。記録の ad hoc の定型（その場で知り得た情報）とは別 |
+| Batch ID / Manufacturer / Expiry (medication) | ロット番号 / 製造業者 / 有効期限 | medication.v2 at0150 / at0151 / at0003。要確認: ロット番号（他候補: バッチ ID、製造番号） |
+| Structured details (slot) | 構造化された詳細情報 | medication.v2 at0141。Details (slot)＝詳細情報 に従う |
+| administrable form / product form | 投与時の剤形 / 製品の剤形 | medication.v2 at0071 comment |
+| medicines catalogue / medication terminology / pharmacy stock-control | 医薬品カタログ / 薬剤用語集 / 薬局の在庫管理 | medication.v2 |
+| infusion / infusion fluid / mixed pack / preparation | 輸液 / 輸液 / 混合包装 / 調製剤 | medication.v2。medication_order.v3 の preparation＝製剤 とは文脈が異なる（at0138 は調製したもの） |
+| Therapeutic direction (concept) / direction | 治療指示 / 指示 | therapeutic_direction.v1（1.4.2）。要確認: 治療指示（他候補: 用法指示）。dosage directions＝用法の指示 |
+| Direction sequence / Direction duration | 指示の順序 / 指示の期間 | therapeutic_direction.v1 at0057 / at0066 |
+| Indefinite / Indefinite - not to be discontinued | 無期限 / 無期限（中止不可） | therapeutic_direction.v1 at0067 / at0068。service_request の indefinite?＝無期限？ に合わせる |
+| Repetition timing | 反復のタイミング | therapeutic_direction.v1 at0090。要確認（他候補: 繰り返しのタイミング）。1 日を超える繰り返し |
+| Number of administrations | 投与回数 | therapeutic_direction.v1 at0172。Administrations completed＝完了した投与回数 に合わせる |
+| Dosage (slot) | 用法 | therapeutic_direction.v1 at0176。1 日分の用量と服用タイミングの組み合わせ。Dosage＝用法（2026-11-28 決定） |
+| Review criterion | 見直し基準 | therapeutic_direction.v1 at0177。要確認（他候補: 再評価基準） |
+| dosing event / loading dose / bolus | 投与イベント / 負荷用量 / ボーラス | therapeutic_direction.v1 use |
+| IV medication / fluid order / transfusion / dialysis | 静注薬 / 輸液のオーダー / 輸血 / 透析 | therapeutic_direction.v1 use |
+| Progress note (concept / element) | 経過記録 | OBSERVATION.progress_note.v1（1.1.2）at0000 / at0004。要確認: 経過記録（他候補: プログレスノート） |
+| manually synthesise | 人の手でまとめる | progress_note.v1 purpose / use。要確認（他候補: 手作業で要約する） |
+| nursing notes at the end of a shift / daily notes | 勤務交代時の看護記録 / 日々の記録 | progress_note.v1 use。要確認（他候補: 勤務終了時の看護記録） |
+| legacy systems | 旧システム | progress_note.v1 use |
+| health-related events | 健康に関する出来事 | progress_note.v1。CLUSTER.health_event の health event＝健康イベント とは別（叙述の対象としての出来事） |
 
 ## アーキタイプ別の確定訳（概念名）
 
@@ -526,3 +552,6 @@
 | openEHR-EHR-INSTRUCTION.medication_order.v3 (3.2.1) | 薬剤オーダー | Issue #66。要確認（他候補：処方オーダー）。画面ラベル：at0070 薬剤名、at0009 用法・用量の記述、at0173 用法・用量の個別記述、at0012 オーダー開始日時、at0018 臨床的適応、at0167 コメント。 |
 | openEHR-EHR-EVALUATION.infectious_disease_summary.v0 (0.0.1-alpha) | 感染症要約 | Issue #45。DRAFT・en のみ。校正済み（2026-11-28。at0047 既往感染→感染の既往。at0003 comment の例示と at0050 根拠なし は要確認のまま）。CKM へアップロード済み（2026-11-28、docs/decisions-ja.md。at0047 の変更も同日に再アップロード済み）。at0002 感染症、at0003 免疫状態、at0047 感染の既往、at0046 根拠 |
 | openEHR-DEMOGRAPHIC-PARTY_IDENTITY.person_name.v0 (0.0.1-alpha) | 人名 | Issue #88。校正済み（2026-11-28。at0008 本人が希望する氏名（ニックネームなど）、at0023 届出用の氏名）。初の DEMOGRAPHIC 側 archetype。at0001 氏名、at0002 名、at0003 姓、at0004 敬称、at0005 接尾辞、at0007 氏名の別表記、at0008 本人が希望する氏名（ニックネームなど）、at0010 フルネーム、at0019 使用期間、at0020 用途の識別子 |
+| openEHR-EHR-CLUSTER.medication.v2 (2.0.6) | 薬剤詳細 | Issue #67。medication_order.v3 / ACTION.medication の「薬剤詳細」SLOT に入る。at0132 名称、at0071 剤形、at0142 区分、at0115 含量（濃度）、at0152 含量（製剤単位）、at0139 量、at0148 換算量、at0127 役割、at0133 説明、at0138 構成成分、at0141 構造化された詳細情報、at0150 ロット番号、at0151 製造業者、at0003 有効期限。要確認 12 行は未校正 |
+| openEHR-EHR-CLUSTER.therapeutic_direction.v1 (1.4.2) | 治療指示 | Issue #68。medication_order.v3 の「構造化された用量・タイミングの指示」SLOT に入る。at0057 指示の順序、at0066 指示の期間、at0172 投与回数、at0176 用法、at0090 反復のタイミング、at0177 見直し基準、at0178 オーダー開始日時、at0179 オーダー終了日時、at0156 追加の詳細情報。要確認 6 行は未校正 |
+| openEHR-EHR-OBSERVATION.progress_note.v1 (1.1.2) | 経過記録 | Issue #96（対象 #40、2026-11-29 追加）。at0004 経過記録。要確認 3 行は未校正 |

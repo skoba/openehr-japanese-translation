@@ -24,13 +24,15 @@ CKM の版は 2026-11-28 に再取得（`scripts/fetch_ckm.sh C`）。2026-09-09
 | 2 | #68 | openEHR-EHR-CLUSTER.therapeutic_direction.v1 | published 1.4.2 | 12 | 約 3.2k 字（34 行） | medication_order の「構造化された用量・タイミングの指示」SLOT。dosage / timing を束ねる |
 | 3 | #69 | openEHR-EHR-CLUSTER.dosage.v2 | published 2.0.3 | 9 | 約 3.9k 字（31 行） | #68 の Dosage SLOT。#68 の直後に |
 | 4 | #70 | openEHR-EHR-CLUSTER.timing_daily.v1 | published 1.0.2 | 15 | 約 3.1k 字（45 行） | #69 の Daily timing SLOT。「1 日 3 回毎食後」などの用法 |
+| 追加 | #96 | openEHR-EHR-OBSERVATION.progress_note.v1 | published 1.1.2 | 7 | 約 2.3k 字（13 行） | 経過記録。2026-11-29 に対象へ追加（targets #40）。処方系の 4 本とは独立なので、追加と同時に翻訳した |
 
 4 本とも小さいので、校正が追いつく範囲で続けて PR を出してよい（1 archetype = 1 PR は変えない）。
 
 ## 着手の前提
 
-- **medication_order.v3 の校正を先に済ませる。** 4 本は medication_order.v3 の用語（薬剤詳細、用量、投与タイミング、含量、剤形、投与経路 など）をそのまま引き継ぐが、medication_order.v3 は要確認 24 行が未校正のまま（docs/sprint-B.md）。先に校正して用語集を確定させないと、4 本にも同じ手直しが波及する。
-- 校正で medication_order.v3 の訳が変わったら CKM に再アップロードする（`uploaded` 済み）。
+- **校正は後でまとめて行う（2026-11-29 決定）。** 当初は medication_order.v3 の校正（要確認 24 行）を先に済ませる予定だったが、細かい差異が出るたびに校正していてはきりがないので、4 本を先に訳し切り、medication_order.v3 と合わせて 5 本をまとめて校正する。
+- それまで 4 本は medication_order.v3 の現行の訳（薬剤詳細、用量、服用タイミング、含量、剤形、投与経路 など）と用語集に従う。訳し分けに迷った語、medication_order.v3 と揃っていない語は TSV の note 列に `要確認:` で残し、校正時に 5 本へ一括で波及させる。
+- 校正で訳が変わったら、`uploaded` 済みの medication_order.v3 は CKM に再アップロードする。4 本の CKM アップロードも校正後にまとめて行う。
 
 ## 進め方（スプリント A・B・D で固まった手順）
 
@@ -70,6 +72,10 @@ CKM の版は 2026-11-28 に再取得（`scripts/fetch_ckm.sh C`）。2026-09-09
 
 ## 状態
 
-- 着手待ち: #67〜#70（medication_order.v3 の校正後に順 1 から）。
-- 並行: スプリント D（docs/sprint-D.md、#78〜#86）は 9 本とも未着手。C と D のどちらを先に進めるかは決めていない。
+- 翻訳済み・校正待ち（`review`）: #67 medication.v2（2026-11-29、要確認 12 行）。
+- 翻訳済み・校正待ち（`review`）: #68 therapeutic_direction.v1（2026-11-29、要確認 6 行）。
+- 翻訳済み・校正待ち（`review`）: #96 progress_note.v1（2026-11-29、要確認 3 行）。
+- 着手待ち: #69〜#70。
+- 校正待ち: medication_order.v3（要確認 24 行）。C 群の 4 本と合わせてまとめて校正する。
+- 並行: スプリント D（docs/sprint-D.md、#78〜#86）は 9 本とも未着手。C の 4 本を訳し終えてから着手する。
 - 保留: family_history.v2（#43）、service_request.v1 の 1.1.3 差分（#51。2026-11-28 時点で CKM は REASSESS_DRAFT、trunk は 1.1.3-alpha、最新公開版は 1.1.2 のまま）。
