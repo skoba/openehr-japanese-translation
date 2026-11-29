@@ -52,3 +52,4 @@
 - 2026-11-28：スプリント C 開始（docs/sprint-C.md、Issue #67〜#70）。C 群 5 本の CKM 版を再取得、変更なし。INSTRUCTION.service_request.v1 は同日時点でも 1.1.3 未公開（REASSESS_DRAFT、trunk 1.1.3-alpha、最新公開版 1.1.2、最終更新 2026-07-15）で保留のまま。COMPOSITION.request.v1 は 1.1.4 が公開済みで編集中ではない。
 - 2026-11-29：スプリント C の進め方を変更。medication_order.v3 の校正を待たずに #67〜#70 を続けて訳し、校正と CKM アップロードは 5 本まとめて後で行う（小林の指示。細かい差異が出るたびに校正しているときりがないため）。同日 CLUSTER.medication.v2（2.0.6、Issue #67）を翻訳。
 - 2026-11-29：OBSERVATION.progress_note.v1（1.1.2、7 コード）を対象 #40 として追加（Issue #96、小林の指示）。D 群より早く進んでいるスプリント C に含め、同日翻訳。
+- 2026-11-29：COMPOSITION.progress_note.v0 と SECTION.soap.v0（どちらも DRAFT 0.0.1-alpha）を対象 #41 / #42 として追加（Issue #98 / #99、小林の指示）。スプリント C に含め、同日翻訳。v0 のため改版時は `make new` し直す。

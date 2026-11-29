@@ -521,6 +521,9 @@
 | nursing notes at the end of a shift / daily notes | 勤務交代時の看護記録 / 日々の記録 | progress_note.v1 use。要確認（他候補: 勤務終了時の看護記録） |
 | legacy systems | 旧システム | progress_note.v1 use |
 | health-related events | 健康に関する出来事 | progress_note.v1。CLUSTER.health_event の health event＝健康イベント とは別（叙述の対象としての出来事） |
+| Progress Note (COMPOSITION concept) | 経過記録 | COMPOSITION.progress_note.v0（0.0.1-alpha）。要確認: OBSERVATION.progress_note.v1 と同じ訳（他候補: 経過記録文書） |
+| healthcare episode / one-off face-to-face meeting in a clinic | 一連の診療 / 外来での 1 回限りの対面診察 | COMPOSITION.progress_note.v0 use。要確認（他候補: 診療エピソード）。episode of care＝ケアエピソード とは別の文脈訳 |
+| nursing shift / liaison between healthcare providers | 看護の勤務帯 / 医療従事者間の連絡 | COMPOSITION.progress_note.v0 use |
 
 ## アーキタイプ別の確定訳（概念名）
 
@@ -555,3 +558,4 @@
 | openEHR-EHR-CLUSTER.medication.v2 (2.0.6) | 薬剤詳細 | Issue #67。medication_order.v3 / ACTION.medication の「薬剤詳細」SLOT に入る。at0132 名称、at0071 剤形、at0142 区分、at0115 含量（濃度）、at0152 含量（製剤単位）、at0139 量、at0148 換算量、at0127 役割、at0133 説明、at0138 構成成分、at0141 構造化された詳細情報、at0150 ロット番号、at0151 製造業者、at0003 有効期限。要確認 12 行は未校正 |
 | openEHR-EHR-CLUSTER.therapeutic_direction.v1 (1.4.2) | 治療指示 | Issue #68。medication_order.v3 の「構造化された用量・タイミングの指示」SLOT に入る。at0057 指示の順序、at0066 指示の期間、at0172 投与回数、at0176 用法、at0090 反復のタイミング、at0177 見直し基準、at0178 オーダー開始日時、at0179 オーダー終了日時、at0156 追加の詳細情報。要確認 6 行は未校正 |
 | openEHR-EHR-OBSERVATION.progress_note.v1 (1.1.2) | 経過記録 | Issue #96（対象 #40、2026-11-29 追加）。at0004 経過記録。要確認 3 行は未校正 |
+| openEHR-EHR-COMPOSITION.progress_note.v0 (0.0.1-alpha) | 経過記録 | Issue #98（対象 #41、2026-11-29 追加）。DRAFT。要確認 2 行は未校正 |
