@@ -31,6 +31,7 @@ PREFILL = lambda do |field, src|
   return src if src == 'Tree' || src == '@ internal @' || src == 'Extension'
   return src if field == 'copyright'
   return src if field == 'source' # provenance key (openEHR/FHIR/DAM), copied verbatim like other CKM languages
+  return src if %w[hl7v2_mapping fhir_mapping].include?(field) # mapping keys (OBX.5, Observation.code), copied verbatim
   nil
 end
 unescape = ->(s) { s.to_s.gsub('\n', "\n") }

@@ -1,0 +1,72 @@
+archetype	section	code	field	context	source	target	note
+openEHR-EHR-CLUSTER.laboratory_test_analyte.v1	description	-	purpose		To record a single value laboratory analyte result, commonly found in clinical pathology testing such as medical biochemistry, haematology, immunology and transfusion medicine.		
+openEHR-EHR-CLUSTER.laboratory_test_analyte.v1	description	-	use		Use to record a single value laboratory analyte result, commonly found in clinical pathology testing such as medical biochemistry, haematology, immunology and transfusion medicine. These results may also appear in anatomical pathology reports as ‘ancillary tests', for example flow cytometry.\n\nOne or more instances of this archetype may be nested within the 'Test result' SLOT in the OBSERVATION.laboratory_test_result. \n\nIn some circumstances this archetype may be carried within a CLUSTER.laboratory_test_panel archetype, together with other analytes which are normally tested and/or reported as part of a battery, panel or profile. \n\nThis archetype may be used within the setting of more complex laboratory/pathology reporting such as anatomical pathology reports where quantitative results such as cytometric flow studies are often reported alongside conventional macroscopic and microscopic reporting.		
+openEHR-EHR-CLUSTER.laboratory_test_analyte.v1	description	-	misuse		Not to be used to record structured details about anatomical pathology macroscopic/microscopic findings.\n\nNot to be used to record detailed structured results for microbiological culture findings.		
+openEHR-EHR-CLUSTER.laboratory_test_analyte.v1	description	-	keywords		laboratory | pathology | analyte | constituent | result		
+openEHR-EHR-CLUSTER.laboratory_test_analyte.v1	description	-	copyright		© openEHR Foundation		
+openEHR-EHR-CLUSTER.laboratory_test_analyte.v1	term	at0000	text	CLUSTER	Laboratory analyte result		
+openEHR-EHR-CLUSTER.laboratory_test_analyte.v1	term	at0000	description	CLUSTER	The result of a laboratory test for a single analyte value.		
+openEHR-EHR-CLUSTER.laboratory_test_analyte.v1	term	at0001	text	CLUSTER > items/ELEMENT	Analyte result		
+openEHR-EHR-CLUSTER.laboratory_test_analyte.v1	term	at0001	description	CLUSTER > items/ELEMENT	The value of the analyte result.		
+openEHR-EHR-CLUSTER.laboratory_test_analyte.v1	term	at0001	comment	CLUSTER > items/ELEMENT	For example '7.3 mmol/l', 'Raised'. The 'Any' data type will need to be constrained to an appropriate data type in a specialisation, a template or at run-time to reflect the actual analyte result. The Quantity data type has reference model attributes that include flags for normal/abnormal, reference ranges and approximations - see https://specifications.openehr.org/releases/RM/latest/data_types.html#_dv_quantity_class for more details.		
+openEHR-EHR-CLUSTER.laboratory_test_analyte.v1	term	at0001	hl7v2_mapping	CLUSTER > items/ELEMENT	OBX.2, OBX.5, OBX.6, OBX.7, OBX.8		
+openEHR-EHR-CLUSTER.laboratory_test_analyte.v1	term	at0001	fhir_mapping	CLUSTER > items/ELEMENT	Observation.value[x]		
+openEHR-EHR-CLUSTER.laboratory_test_analyte.v1	term	at0003	text	CLUSTER > items/ELEMENT	Comment		
+openEHR-EHR-CLUSTER.laboratory_test_analyte.v1	term	at0003	description	CLUSTER > items/ELEMENT	Additional narrative about the analyte result, not captured in other fields.		
+openEHR-EHR-CLUSTER.laboratory_test_analyte.v1	term	at0003	hl7v2_mapping	CLUSTER > items/ELEMENT	NTE.3		
+openEHR-EHR-CLUSTER.laboratory_test_analyte.v1	term	at0003	fhir_mapping	CLUSTER > items/ELEMENT	Observation.note		
+openEHR-EHR-CLUSTER.laboratory_test_analyte.v1	term	at0004	text	CLUSTER > items/ELEMENT	Reference range guidance		
+openEHR-EHR-CLUSTER.laboratory_test_analyte.v1	term	at0004	description	CLUSTER > items/ELEMENT	Additional advice on the applicability of the reference range to this result or may carry text or coded textual guidance as to whether the result is within the normal range.		
+openEHR-EHR-CLUSTER.laboratory_test_analyte.v1	term	at0004	comment	CLUSTER > items/ELEMENT	For example, 'within normal limits for age and sex'.		
+openEHR-EHR-CLUSTER.laboratory_test_analyte.v1	term	at0005	text	CLUSTER > items/ELEMENT	Result status		
+openEHR-EHR-CLUSTER.laboratory_test_analyte.v1	term	at0005	description	CLUSTER > items/ELEMENT	The status of the analyte result value.		
+openEHR-EHR-CLUSTER.laboratory_test_analyte.v1	term	at0005	comment	CLUSTER > items/ELEMENT	The values have been specifically chosen to match those in the HL7 FHIR Diagnostic report, historically derived from HL7v2 practice. Other local codes/terms can be used via the Text 'choice'.\n\nThis element allows multiple occurrences to support use cases where more than one type of status need to be implemented.		
+openEHR-EHR-CLUSTER.laboratory_test_analyte.v1	term	at0005	hl7v2_mapping	CLUSTER > items/ELEMENT	OBX.11		
+openEHR-EHR-CLUSTER.laboratory_test_analyte.v1	term	at0005	fhir_mapping	CLUSTER > items/ELEMENT	Observation.status		
+openEHR-EHR-CLUSTER.laboratory_test_analyte.v1	term	at0006	text	CLUSTER > items/ELEMENT	Result status time		
+openEHR-EHR-CLUSTER.laboratory_test_analyte.v1	term	at0006	description	CLUSTER > items/ELEMENT	The date and time that the analyte result was issued for the recorded ‘Result status’.		
+openEHR-EHR-CLUSTER.laboratory_test_analyte.v1	term	at0006	hl7v2_mapping	CLUSTER > items/ELEMENT	OBX.19		
+openEHR-EHR-CLUSTER.laboratory_test_analyte.v1	term	at0006	fhir_mapping	CLUSTER > items/ELEMENT	Observation.issued		
+openEHR-EHR-CLUSTER.laboratory_test_analyte.v1	term	at0014	text	CLUSTER > items/CLUSTER	Analyte result detail		
+openEHR-EHR-CLUSTER.laboratory_test_analyte.v1	term	at0014	description	CLUSTER > items/CLUSTER	Further detail regarding an individual result.		
+openEHR-EHR-CLUSTER.laboratory_test_analyte.v1	term	at0015	text		Registered		
+openEHR-EHR-CLUSTER.laboratory_test_analyte.v1	term	at0015	description		The existence of the test is registered in the Laboratory Information System, but there is nothing yet available.		
+openEHR-EHR-CLUSTER.laboratory_test_analyte.v1	term	at0016	text		Partial		
+openEHR-EHR-CLUSTER.laboratory_test_analyte.v1	term	at0016	description		This is a partial (e.g. initial, interim or preliminary) Test Result: data in the Test Result may be incomplete or unverified.		
+openEHR-EHR-CLUSTER.laboratory_test_analyte.v1	term	at0017	text		Preliminary		
+openEHR-EHR-CLUSTER.laboratory_test_analyte.v1	term	at0017	description		Verified early results are available, but not all results are final. This is a sub-category of 'Partial'.		
+openEHR-EHR-CLUSTER.laboratory_test_analyte.v1	term	at0018	text		Final		
+openEHR-EHR-CLUSTER.laboratory_test_analyte.v1	term	at0018	description		The Test result is complete and verified by an authorised person.		
+openEHR-EHR-CLUSTER.laboratory_test_analyte.v1	term	at0019	text		Corrected		
+openEHR-EHR-CLUSTER.laboratory_test_analyte.v1	term	at0019	description		The result has been modified subsequent to being Final, and is complete and verified by an authorised person. This is a sub-category of 'Amended'.		
+openEHR-EHR-CLUSTER.laboratory_test_analyte.v1	term	at0020	text		Amended		
+openEHR-EHR-CLUSTER.laboratory_test_analyte.v1	term	at0020	description		The result has been modified subsequent to being Final, and is complete and verified by an authorised person, and result data has been changed.		
+openEHR-EHR-CLUSTER.laboratory_test_analyte.v1	term	at0021	text		Appended		
+openEHR-EHR-CLUSTER.laboratory_test_analyte.v1	term	at0021	description		Subsequent to being final, the report has been modified by adding new content. The existing content is unchanged. This is a sub-category of 'Amended'.		
+openEHR-EHR-CLUSTER.laboratory_test_analyte.v1	term	at0022	text		Entered in error		
+openEHR-EHR-CLUSTER.laboratory_test_analyte.v1	term	at0022	description		The Test Result has been withdrawn following previous Final release.		
+openEHR-EHR-CLUSTER.laboratory_test_analyte.v1	term	at0023	text		Cancelled		
+openEHR-EHR-CLUSTER.laboratory_test_analyte.v1	term	at0023	description		The result is unavailable because the test was not started or not completed (also sometimes called 'aborted').		
+openEHR-EHR-CLUSTER.laboratory_test_analyte.v1	term	at0024	text	CLUSTER > items/ELEMENT	Analyte name		
+openEHR-EHR-CLUSTER.laboratory_test_analyte.v1	term	at0024	description	CLUSTER > items/ELEMENT	The name of the analyte result.		
+openEHR-EHR-CLUSTER.laboratory_test_analyte.v1	term	at0024	comment	CLUSTER > items/ELEMENT	The value for this element is normally supplied in a specialisation, in a template or at run-time to reflect the actual analyte. For example: 'Serum sodium', 'Haemoglobin'. Coding with an external terminology is strongly recommended, such as LOINC, NPU, SNOMED CT, or local lab terminologies.		
+openEHR-EHR-CLUSTER.laboratory_test_analyte.v1	term	at0024	hl7v2_mapping	CLUSTER > items/ELEMENT	OBX.3		
+openEHR-EHR-CLUSTER.laboratory_test_analyte.v1	term	at0024	fhir_mapping	CLUSTER > items/ELEMENT	Observation.code		
+openEHR-EHR-CLUSTER.laboratory_test_analyte.v1	term	at0025	text	CLUSTER > items/ELEMENT	Validation time		
+openEHR-EHR-CLUSTER.laboratory_test_analyte.v1	term	at0025	description	CLUSTER > items/ELEMENT	The date and time that the analyte result was validated in the laboratory by a healthcare practitioner.		
+openEHR-EHR-CLUSTER.laboratory_test_analyte.v1	term	at0025	comment	CLUSTER > items/ELEMENT	In many jurisdictions the 'Result status' is assumed to include medical validation i.e. a 'final' result will be assumed to be medically validated, but in others this will be recorded and reported separately using this data element.		
+openEHR-EHR-CLUSTER.laboratory_test_analyte.v1	term	at0026	text	CLUSTER > items/ELEMENT	Specimen		
+openEHR-EHR-CLUSTER.laboratory_test_analyte.v1	term	at0026	description	CLUSTER > items/ELEMENT	Identification of the specimen used for the analyte result.		
+openEHR-EHR-CLUSTER.laboratory_test_analyte.v1	term	at0026	comment	CLUSTER > items/ELEMENT	In some situations, a single Laboratory test result archetype will contain multiple Specimen archetypes and multiple Analyte result archetypes. In these situations, this 'Specimen' data element is needed to be able to connect the results with the correct specimens.		
+openEHR-EHR-CLUSTER.laboratory_test_analyte.v1	term	at0027	text	CLUSTER > items/ELEMENT	Analyte result sequence		
+openEHR-EHR-CLUSTER.laboratory_test_analyte.v1	term	at0027	description	CLUSTER > items/ELEMENT	The intended position of this analyte result within the overall sequence of analyte results.		
+openEHR-EHR-CLUSTER.laboratory_test_analyte.v1	term	at0027	comment	CLUSTER > items/ELEMENT	For example: '1' '2', '3'. Where multiple analyte results are reported, the 'Analyte result sequence' makes the order in which they were reported explicit.		
+openEHR-EHR-CLUSTER.laboratory_test_analyte.v1	term	at0028	text	CLUSTER > items/ELEMENT	Test method		
+openEHR-EHR-CLUSTER.laboratory_test_analyte.v1	term	at0028	description	CLUSTER > items/ELEMENT	Description about the method used to perform the test on this analyte only.		
+openEHR-EHR-CLUSTER.laboratory_test_analyte.v1	term	at0028	comment	CLUSTER > items/ELEMENT	If the test method applies to an entire panel, the test method can be captured using the 'Test method' data element within the OBSERVATION.laboratory_test_result		
+openEHR-EHR-CLUSTER.laboratory_test_analyte.v1	term	at0031	text	CLUSTER > items/ELEMENT	Analysis performed time		
+openEHR-EHR-CLUSTER.laboratory_test_analyte.v1	term	at0031	description	CLUSTER > items/ELEMENT	The date and time when the analyte result was performed in the laboratory by a healthcare practitioner.		
+openEHR-EHR-CLUSTER.laboratory_test_analyte.v1	term	at0031	comment	CLUSTER > items/ELEMENT	Represents the actual analysis timestamp, independent of when the result is recorded or reported.		
+openEHR-EHR-CLUSTER.laboratory_test_analyte.v1	term	at0032	text	CLUSTER > items/ELEMENT	Accredited		
+openEHR-EHR-CLUSTER.laboratory_test_analyte.v1	term	at0032	description	CLUSTER > items/ELEMENT	Indicates whether the analytical method used for this analyte is accredited.		
+openEHR-EHR-CLUSTER.laboratory_test_analyte.v1	term	at0032	comment	CLUSTER > items/ELEMENT	Supports quality assurance and regulatory compliance by specifying whether the laboratory analysis was performed under an accredited method.		

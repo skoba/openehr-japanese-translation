@@ -574,6 +574,21 @@
 | responsible pathologist | 担当の病理医 | laboratory_test_result.v1 at0040 / at0115。要確認（他候補: 担当の臨床検査医、検査責任者） |
 | Sampling conditions / Specimen quality / Specimen identifier (CLUSTER.specimen) | 採取条件 / 検体の品質 / 検体識別子 | laboratory_test_result.v1 が参照する CLUSTER.specimen.v1 のノード名の仮訳。#80 の翻訳時に確定 |
 | sample haemolysed / prolonged use of tourniquet / fasting | 検体の溶血 / 駆血帯の長時間使用 / 空腹時 | laboratory_test_result.v1 use / at0113 comment |
+| Laboratory analyte result (concept) / Analyte result (element) | 検査項目結果 / 検査項目の結果 | laboratory_test_analyte.v1（1.2.3）at0000 / at0001。要確認（他候補: 結果値）。概念名と区別するため element は「の」を入れる |
+| Analyte name | 検査項目名 | laboratory_test_analyte.v1 at0024 |
+| reference range / normal range | 基準範囲 / 正常範囲 | laboratory_test_analyte.v1。sprint-D の事前決定（JCCLS の「基準範囲」） |
+| Reference range guidance | 基準範囲に関する補足 | laboratory_test_analyte.v1 at0004。要確認（他候補: 基準範囲のガイダンス） |
+| Result status / Result status time | 結果状態 / 結果状態の日時 | laboratory_test_analyte.v1 at0005 / at0006。要確認（他候補: 結果の状態）。値は検査全体の状態と同じ |
+| Analyte result detail (slot) | 検査項目結果の詳細情報 | laboratory_test_analyte.v1 at0014。Details (slot)＝詳細情報 に従う。laboratory_test_result.v1 at0017 comment からも参照 |
+| Validation time / medical validation | 検証日時 / 医学的検証 | laboratory_test_analyte.v1 at0025。要確認（他候補: 承認日時）。verified も「検証」 |
+| Analyte result sequence | 検査項目結果の順序 | laboratory_test_analyte.v1 at0027。要確認（他候補: 表示順） |
+| Analysis performed time | 分析実施日時 | laboratory_test_analyte.v1 at0031。要確認（他候補: 測定日時） |
+| Accredited | 認定の有無 | laboratory_test_analyte.v1 at0032。要確認（他候補: 認定済み）。Boolean のラベル |
+| clinical pathology testing / medical biochemistry / transfusion medicine | 臨床病理検査 / 医学生化学 / 輸血医学 | laboratory_test_analyte.v1 purpose / use。要確認: 臨床病理検査（他候補: 検体検査） |
+| ancillary test / flow cytometry / profile | 補助検査 / フローサイトメトリー / プロファイル | laboratory_test_analyte.v1 use。要確認: 補助検査（他候補: 付随検査） |
+| macroscopic / microscopic findings / microbiological culture | 肉眼所見 / 顕微鏡所見 / 微生物培養 | laboratory_test_analyte.v1 use / misuse |
+| jurisdiction | 国や地域 | laboratory_test_analyte.v1 at0025 comment。要確認（他候補: 法域） |
+| hl7v2_mapping / fhir_mapping (term fields) | （原文どおり） | 訳さない。source と同じく tools が原文をそのまま ja に写す（2026-12-05） |
 
 ## アーキタイプ別の確定訳（概念名）
 
@@ -613,3 +628,4 @@
 | openEHR-EHR-CLUSTER.dosage.v2 (2.0.3) | 用法 | Issue #69。therapeutic_direction.v1 の「用法」SLOT に入る。at0164 用法の順序、at0144 用量、at0176 換算用量、at0178 用量の説明、at0135 用量計算式、at0134 投与速度、at0102 投与時間、at0037 日内の服用タイミング。要確認 6 行は未校正 |
 | openEHR-EHR-CLUSTER.timing_daily.v1 (1.0.2) | 服用タイミング（日内） | Issue #70。dosage.v2 の「日内の服用タイミング」SLOT に入る。at0003 頻度、at0014 間隔、at0004 特定の時刻、at0039 特定のイベント、at0026 イベント名、at0040 時間のずれ、at0023 厳密なタイミングが必須、at0024 頓用、at0025 頓用の基準、at0027 服用タイミングの説明、at0035 実施・休止サイクル。要確認 7 行は未校正 |
 | openEHR-EHR-OBSERVATION.laboratory_test_result.v1 (1.2.8) | 臨床検査結果 | Issue #78。at0005 検査名、at0065 検体の詳細情報、at0097 検査結果、at0073 検査全体の状態、at0075 検査全体の状態の日時、at0077 診断サービス区分、at0057 結論、at0098 検査診断、at0122 構造化された検査診断、at0100 提供された臨床情報、at0118 マルチメディア表現、at0113 交絡因子、at0017 受領検査室、at0094 検査依頼の詳細情報、at0110 検査実施の詳細情報、at0111 臨床現場即時検査（POCT）、at0121 検査方法。要確認 25 行は未校正 |
+| openEHR-EHR-CLUSTER.laboratory_test_analyte.v1 (1.2.3) | 検査項目結果 | Issue #79。laboratory_test_result.v1 の「検査結果」SLOT に入る。at0024 検査項目名、at0001 検査項目の結果、at0004 基準範囲に関する補足、at0005 結果状態、at0006 結果状態の日時、at0025 検証日時、at0026 検体、at0027 検査項目結果の順序、at0028 検査方法、at0031 分析実施日時、at0032 認定の有無、at0014 検査項目結果の詳細情報、at0003 コメント。要確認 12 行は未校正 |
