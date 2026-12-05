@@ -495,6 +495,100 @@
 | alias | 別名 | person_name.v0 use。校正 2026-11-28 で確定（他候補: 通称、エイリアス） |
 | demographic service | デモグラフィックサービス | person_name.v0 keywords。Demographic Information Model＝デモグラフィック情報モデル に合わせる |
 | local codesets / character set | ローカルなコードセット / 文字集合 | person_name.v0 at0007 / at0022 |
+| Medication details (concept) / medication component | 薬剤詳細 / 薬剤の構成成分 | medication.v2（2.0.6）。概念名は medication_order.v3 at0143 の SLOT 名と同じ。a medication or component of a medication＝薬剤またはその構成成分 |
+| Constituent / Ingredient | 構成成分 / 成分 | medication.v2 at0138 / at0146。要確認: 構成成分（他候補: 構成物質、成分）。medication_order.v3 at0143 description の「構成物質」は校正時に揃える |
+| Role: Therapeutic / Adjuvant / Excipient | 役割：有効成分 / 補助剤 / 賦形剤 | medication.v2 at0080 / at0083 / at0084。要確認: 有効成分（他候補: 治療成分）、補助剤（他候補: アジュバント）、賦形剤（他候補: 添加剤） |
+| Strength (concentration) / Strength (presentation) / Strength numerator / denominator | 含量（濃度） / 含量（製剤単位） / 含量の分子 / 含量の分母 | medication.v2 at0115 / at0152 / at0153 / at0157。要確認: 括弧書きの訳（他候補: 濃度、含量（比）） |
+| Amount / Alternate amount | 量 / 換算量 | medication.v2 at0139 / at0148。要確認: 換算量（他候補: 代替量）。同じ量を別の単位で表した値 |
+| Category (medication): Ad-hoc mixture / Single-ingredient product / Multi-ingredient product / Combination product / Ingredient | 区分：用時調製の混合物 / 単一成分製剤 / 複数成分製剤 / 組み合わせ製品 / 成分 | medication.v2 at0142 の値。要確認: 用時調製の混合物、複数成分製剤（他候補: 配合剤）、組み合わせ製品（他候補: コンビネーション製品）。「配合剤」は組み合わせ製品には使わない |
+| ad-hoc mixture / extemporaneous | 用時調製の混合物 / 用時調製 | medication.v2。薬剤の調製の文脈に限る。記録の ad hoc の定型（その場で知り得た情報）とは別 |
+| Batch ID / Manufacturer / Expiry (medication) | ロット番号 / 製造業者 / 有効期限 | medication.v2 at0150 / at0151 / at0003。要確認: ロット番号（他候補: バッチ ID、製造番号） |
+| Structured details (slot) | 構造化された詳細情報 | medication.v2 at0141。Details (slot)＝詳細情報 に従う |
+| administrable form / product form | 投与時の剤形 / 製品の剤形 | medication.v2 at0071 comment |
+| medicines catalogue / medication terminology / pharmacy stock-control | 医薬品カタログ / 薬剤用語集 / 薬局の在庫管理 | medication.v2 |
+| infusion / infusion fluid / mixed pack / preparation | 輸液 / 輸液 / 混合包装 / 調製剤 | medication.v2。medication_order.v3 の preparation＝製剤 とは文脈が異なる（at0138 は調製したもの） |
+| Therapeutic direction (concept) / direction | 治療指示 / 指示 | therapeutic_direction.v1（1.4.2）。要確認: 治療指示（他候補: 用法指示）。dosage directions＝用法の指示 |
+| Direction sequence / Direction duration | 指示の順序 / 指示の期間 | therapeutic_direction.v1 at0057 / at0066 |
+| Indefinite / Indefinite - not to be discontinued | 無期限 / 無期限（中止不可） | therapeutic_direction.v1 at0067 / at0068。service_request の indefinite?＝無期限？ に合わせる |
+| Repetition timing | 反復のタイミング | therapeutic_direction.v1 at0090。要確認（他候補: 繰り返しのタイミング）。1 日を超える繰り返し |
+| Number of administrations | 投与回数 | therapeutic_direction.v1 at0172。Administrations completed＝完了した投与回数 に合わせる |
+| Dosage (slot) | 用法 | therapeutic_direction.v1 at0176。1 日分の用量と服用タイミングの組み合わせ。Dosage＝用法（2026-11-28 決定） |
+| Review criterion | 見直し基準 | therapeutic_direction.v1 at0177。要確認（他候補: 再評価基準） |
+| dosing event / loading dose / bolus | 投与イベント / 負荷用量 / ボーラス | therapeutic_direction.v1 use |
+| IV medication / fluid order / transfusion / dialysis | 静注薬 / 輸液のオーダー / 輸血 / 透析 | therapeutic_direction.v1 use |
+| Progress note (concept / element) | 経過記録 | OBSERVATION.progress_note.v1（1.1.2）at0000 / at0004。要確認: 経過記録（他候補: プログレスノート） |
+| manually synthesise | 人の手でまとめる | progress_note.v1 purpose / use。要確認（他候補: 手作業で要約する） |
+| nursing notes at the end of a shift / daily notes | 勤務交代時の看護記録 / 日々の記録 | progress_note.v1 use。要確認（他候補: 勤務終了時の看護記録） |
+| legacy systems | 旧システム | progress_note.v1 use |
+| health-related events | 健康に関する出来事 | progress_note.v1。CLUSTER.health_event の health event＝健康イベント とは別（叙述の対象としての出来事） |
+| Progress Note (COMPOSITION concept) | 経過記録 | COMPOSITION.progress_note.v0（0.0.1-alpha）。要確認: OBSERVATION.progress_note.v1 と同じ訳（他候補: 経過記録文書） |
+| healthcare episode / one-off face-to-face meeting in a clinic | 一連の診療 / 外来での 1 回限りの対面診察 | COMPOSITION.progress_note.v0 use。要確認（他候補: 診療エピソード）。episode of care＝ケアエピソード とは別の文脈訳 |
+| nursing shift / liaison between healthcare providers | 看護の勤務帯 / 医療従事者間の連絡 | COMPOSITION.progress_note.v0 use |
+| SOAP headings (concept) | SOAP 見出し | SECTION.soap.v0（0.0.1-alpha）。要確認（他候補: SOAP 形式の見出し）。ad hoc heading＝仮見出し に合わせる |
+| Subjective (S) / Objective (O) / Assessment (A) / Plan (P) | 主観的情報（S） / 客観的情報（O） / 評価（A） / 計画（P） | SECTION.soap.v0 at0001〜at0004。要確認: 評価（他候補: アセスメント） |
+| problem-oriented clinical notes | 問題指向型の診療記録 | SECTION.soap.v0。要確認（他候補: 問題志向型診療記録、POMR） |
+| framework and design guidance | 枠組みと設計上の指針 | SECTION.soap.v0 purpose / use。SECTION 系の定型句（枠組みの例）に合わせる |
+| history of present illness / relevant medical history / review of system | 現病歴 / 関連する既往歴 / 系統別レビュー | SECTION.soap.v0 at0001。要確認: 系統別レビュー（他候補: システムレビュー、ROS） |
+| goals of therapy | 治療目標 | SECTION.soap.v0 at0004 |
+| Dosage (concept) / Dosage sequence | 用法 / 用法の順序 | dosage.v2（2.0.3）at0000 / at0164。Dosage＝用法（2026-11-28 決定） |
+| Dose (element) / Dose description / Dose formula | 用量 / 用量の説明 / 用量計算式 | dosage.v2 at0144 / at0178 / at0135。Dose＝用量（2026-11-28 決定） |
+| Alternate dose | 換算用量 | dosage.v2 at0176。要確認（他候補: 代替用量）。Alternate amount＝換算量 に合わせる |
+| Administration rate / Administration duration | 投与速度 / 投与時間 | dosage.v2 at0134 / at0102。要確認: 投与時間（他候補: 投与所要時間）。1 回量を投与するのにかける時間 |
+| Daily timing (slot) | 日内の服用タイミング | dosage.v2 at0037。要確認（他候補: 服用タイミング（日内））。Timing - daily＝服用タイミング（日内）を入れる SLOT |
+| medication management / unit-dose | 薬剤管理 / 投与単位 | dosage.v2 |
+| increasing/tapering dosages | 漸増・漸減の用法 | dosage.v2 at0178 comment。reducing dose＝漸減 に合わせる |
+| Frequency / Interval / Specific time (timing) | 頻度 / 間隔 / 特定の時刻 | timing_daily.v1（1.0.2）at0003 / at0014 / at0004 |
+| Specific event / Event name / Time offset | 特定のイベント / イベント名 / 時間のずれ | timing_daily.v1 at0039 / at0026 / at0040。要確認: 時間のずれ（他候補: 時間オフセット） |
+| Exact timing critical? | 厳密なタイミングが必須 | timing_daily.v1 at0023。要確認（他候補: 時刻厳守）。ラベルに「?」は付けない |
+| As required / 'As required' criterion | 頓用 / 頓用の基準 | timing_daily.v1 at0024 / at0025。as required＝頓用（2026-11-28 決定） |
+| Timing description | 服用タイミングの説明 | timing_daily.v1 at0027。要確認（他候補: タイミングの説明） |
+| On / off cycle / On / Off / Repetitions | 実施・休止サイクル / 実施時間 / 休止時間 / 反復回数 | timing_daily.v1 at0035〜at0038。要確認（他候補: 投与・休薬サイクル）。例がアイスパックで薬剤に限らない |
+| therapeutic or diagnostic activity | 治療や診断のための行為 | timing_daily.v1。薬剤の投与に限らない |
+| Laboratory test result (concept) / laboratory test | 臨床検査結果 / 臨床検査 | laboratory_test_result.v1（1.2.8）at0000。既存行 laboratory test result＝臨床検査結果 に従う。本文の test / investigation は「検査」 |
+| laboratory | 検査室 | laboratory_test_result.v1。要確認（他候補: 検査施設、検査機関）。院内の検査部門と外部の検査会社の両方を含む |
+| specimen | 検体 | sprint-D の事前決定。「標本」は使わない。CLUSTER.specimen.v1（#80）の概念名 |
+| analyte / analyte result | 検査項目 / 検査項目結果 | laboratory_test_result.v1。要確認（他候補: 分析対象物質、分析物）。sprint-D の事前決定案。「分析物」は使わない |
+| panel / group / battery (of analytes) | パネル / グループ / バッテリー | laboratory_test_result.v1 at0005 / at0097 comment。要確認（他候補: 検査セット、検査群） |
+| Test name | 検査名 | laboratory_test_result.v1 at0005 |
+| Receiving laboratory | 受領検査室 | laboratory_test_result.v1 at0017。要確認（他候補: 受付検査室、受託検査機関）。Receiver＝受領者 に合わせる |
+| Overall test status / Overall test status timestamp | 検査全体の状態 / 検査全体の状態の日時 | laboratory_test_result.v1 at0073 / at0075。要確認（他候補: 検査結果の状態、結果状態） |
+| overall test status: registered / partial / preliminary / final / amended / corrected / appended / cancelled / entered in error | 登録済み / 部分的 / 暫定 / 最終 / 修正済み / 訂正済み / 追記済み / 中止 / 誤入力 | laboratory_test_result.v1 at0107 / at0037 / at0120 / at0038 / at0040 / at0115 / at0119 / at0074 / at0116。要確認。FHIR DiagnosticReport.status に対応。Preliminary は診断状況では「予備的」だが、検査報告では「暫定」 |
+| Diagnostic service category | 診断サービス区分 | laboratory_test_result.v1 at0077。要確認（他候補: 検査部門区分、検査分野）。category＝区分 |
+| Conclusion | 結論 | laboratory_test_result.v1 at0057。要確認（他候補: 総合所見、所見の要約） |
+| Test diagnosis / Structured test diagnosis | 検査診断 / 構造化された検査診断 | laboratory_test_result.v1 at0098 / at0122。要確認（他候補: 検査による診断） |
+| Clinical information provided | 提供された臨床情報 | laboratory_test_result.v1 at0100 |
+| Specimen detail (slot) | 検体の詳細情報 | laboratory_test_result.v1 at0065。Details (slot)＝詳細情報 に従う |
+| Test result (slot) | 検査結果 | laboratory_test_result.v1 at0097。要確認（他候補: 検査項目結果）。概念名「臨床検査結果」の中の SLOT |
+| Test request details / Original test requested name | 検査依頼の詳細情報 / 依頼時の検査名 | laboratory_test_result.v1 at0094 / at0106。要確認: 依頼時の検査名（他候補: 当初依頼された検査名） |
+| Requester order identifier / Receiver order identifier | 依頼者オーダー識別子 / 受領者オーダー識別子 | laboratory_test_result.v1 at0062 / at0063。service_request.v1 と同じ |
+| Laboratory internal identifier | 検査室内部識別子 | laboratory_test_result.v1 at0068。要確認（他候補: 検査室内識別子） |
+| Testing details (slot) / Test method | 検査実施の詳細情報 / 検査方法 | laboratory_test_result.v1 at0110 / at0121。要確認（他候補: 検査の詳細情報 / 測定法） |
+| Point-of-care test / point of care | 臨床現場即時検査（POCT） / 診療現場 | laboratory_test_result.v1 at0111。要確認（他候補: POCT、ポイントオブケア検査） |
+| Structured confounding factors (slot) | 構造化された交絡因子 | laboratory_test_result.v1 at0114。confounding factors＝交絡因子 に従う |
+| Laboratory Information System (LIS) | 検査情報システム（LIS） | laboratory_test_result.v1 |
+| reflex test | リフレックス検査 | laboratory_test_result.v1 use。要確認（他候補: 反射検査、追加自動検査） |
+| synoptic report | シノプティックレポート | laboratory_test_result.v1 misuse。要確認（他候補: 定型項目による報告書） |
+| autopsy / forensic report | 剖検報告書 / 法医学報告書 | laboratory_test_result.v1 misuse |
+| biochemistry / haematology / immunology / microbiology / anatomical pathology / transfusion services | 生化学 / 血液学 / 免疫学 / 微生物学 / 解剖病理学 / 輸血部門 | laboratory_test_result.v1 use。要確認: 解剖病理学（他候補: 病理診断、病理学）。pathological diagnosis＝病理診断 とは別 |
+| full blood count / microscopy / immunohistochemistry / electron microscopy | 全血球計算 / 光学顕微鏡検査 / 免疫組織化学 / 電子顕微鏡検査 | laboratory_test_result.v1 use |
+| responsible pathologist | 担当の病理医 | laboratory_test_result.v1 at0040 / at0115。要確認（他候補: 担当の臨床検査医、検査責任者） |
+| Sampling conditions / Specimen quality / Specimen identifier (CLUSTER.specimen) | 採取条件 / 検体の品質 / 検体識別子 | laboratory_test_result.v1 が参照する CLUSTER.specimen.v1 のノード名の仮訳。#80 の翻訳時に確定 |
+| sample haemolysed / prolonged use of tourniquet / fasting | 検体の溶血 / 駆血帯の長時間使用 / 空腹時 | laboratory_test_result.v1 use / at0113 comment |
+| Laboratory analyte result (concept) / Analyte result (element) | 検査項目結果 / 検査項目の結果 | laboratory_test_analyte.v1（1.2.3）at0000 / at0001。要確認（他候補: 結果値）。概念名と区別するため element は「の」を入れる |
+| Analyte name | 検査項目名 | laboratory_test_analyte.v1 at0024 |
+| reference range / normal range | 基準範囲 / 正常範囲 | laboratory_test_analyte.v1。sprint-D の事前決定（JCCLS の「基準範囲」） |
+| Reference range guidance | 基準範囲に関する補足 | laboratory_test_analyte.v1 at0004。要確認（他候補: 基準範囲のガイダンス） |
+| Result status / Result status time | 結果状態 / 結果状態の日時 | laboratory_test_analyte.v1 at0005 / at0006。要確認（他候補: 結果の状態）。値は検査全体の状態と同じ |
+| Analyte result detail (slot) | 検査項目結果の詳細情報 | laboratory_test_analyte.v1 at0014。Details (slot)＝詳細情報 に従う。laboratory_test_result.v1 at0017 comment からも参照 |
+| Validation time / medical validation | 検証日時 / 医学的検証 | laboratory_test_analyte.v1 at0025。要確認（他候補: 承認日時）。verified も「検証」 |
+| Analyte result sequence | 検査項目結果の順序 | laboratory_test_analyte.v1 at0027。要確認（他候補: 表示順） |
+| Analysis performed time | 分析実施日時 | laboratory_test_analyte.v1 at0031。要確認（他候補: 測定日時） |
+| Accredited | 認定の有無 | laboratory_test_analyte.v1 at0032。要確認（他候補: 認定済み）。Boolean のラベル |
+| clinical pathology testing / medical biochemistry / transfusion medicine | 臨床病理検査 / 医学生化学 / 輸血医学 | laboratory_test_analyte.v1 purpose / use。要確認: 臨床病理検査（他候補: 検体検査） |
+| ancillary test / flow cytometry / profile | 補助検査 / フローサイトメトリー / プロファイル | laboratory_test_analyte.v1 use。要確認: 補助検査（他候補: 付随検査） |
+| macroscopic / microscopic findings / microbiological culture | 肉眼所見 / 顕微鏡所見 / 微生物培養 | laboratory_test_analyte.v1 use / misuse |
+| jurisdiction | 国や地域 | laboratory_test_analyte.v1 at0025 comment。要確認（他候補: 法域） |
+| hl7v2_mapping / fhir_mapping (term fields) | （原文どおり） | 訳さない。source と同じく tools が原文をそのまま ja に写す（2026-12-05） |
 
 ## アーキタイプ別の確定訳（概念名）
 
@@ -526,3 +620,12 @@
 | openEHR-EHR-INSTRUCTION.medication_order.v3 (3.2.1) | 薬剤オーダー | Issue #66。要確認（他候補：処方オーダー）。画面ラベル：at0070 薬剤名、at0009 用法・用量の記述、at0173 用法・用量の個別記述、at0012 オーダー開始日時、at0018 臨床的適応、at0167 コメント。 |
 | openEHR-EHR-EVALUATION.infectious_disease_summary.v0 (0.0.1-alpha) | 感染症要約 | Issue #45。DRAFT・en のみ。校正済み（2026-11-28。at0047 既往感染→感染の既往。at0003 comment の例示と at0050 根拠なし は要確認のまま）。CKM へアップロード済み（2026-11-28、docs/decisions-ja.md。at0047 の変更も同日に再アップロード済み）。at0002 感染症、at0003 免疫状態、at0047 感染の既往、at0046 根拠 |
 | openEHR-DEMOGRAPHIC-PARTY_IDENTITY.person_name.v0 (0.0.1-alpha) | 人名 | Issue #88。校正済み（2026-11-28。at0008 本人が希望する氏名（ニックネームなど）、at0023 届出用の氏名）。初の DEMOGRAPHIC 側 archetype。at0001 氏名、at0002 名、at0003 姓、at0004 敬称、at0005 接尾辞、at0007 氏名の別表記、at0008 本人が希望する氏名（ニックネームなど）、at0010 フルネーム、at0019 使用期間、at0020 用途の識別子 |
+| openEHR-EHR-CLUSTER.medication.v2 (2.0.6) | 薬剤詳細 | Issue #67。medication_order.v3 / ACTION.medication の「薬剤詳細」SLOT に入る。at0132 名称、at0071 剤形、at0142 区分、at0115 含量（濃度）、at0152 含量（製剤単位）、at0139 量、at0148 換算量、at0127 役割、at0133 説明、at0138 構成成分、at0141 構造化された詳細情報、at0150 ロット番号、at0151 製造業者、at0003 有効期限。要確認 12 行は未校正 |
+| openEHR-EHR-CLUSTER.therapeutic_direction.v1 (1.4.2) | 治療指示 | Issue #68。medication_order.v3 の「構造化された用量・タイミングの指示」SLOT に入る。at0057 指示の順序、at0066 指示の期間、at0172 投与回数、at0176 用法、at0090 反復のタイミング、at0177 見直し基準、at0178 オーダー開始日時、at0179 オーダー終了日時、at0156 追加の詳細情報。要確認 6 行は未校正 |
+| openEHR-EHR-OBSERVATION.progress_note.v1 (1.1.2) | 経過記録 | Issue #96（対象 #40、2026-11-29 追加）。at0004 経過記録。要確認 3 行は未校正 |
+| openEHR-EHR-COMPOSITION.progress_note.v0 (0.0.1-alpha) | 経過記録 | Issue #98（対象 #41、2026-11-29 追加）。DRAFT。要確認 2 行は未校正 |
+| openEHR-EHR-SECTION.soap.v0 (0.0.1-alpha) | SOAP 見出し | Issue #99（対象 #42、2026-11-29 追加）。DRAFT。at0001 主観的情報（S）、at0002 客観的情報（O）、at0003 評価（A）、at0004 計画（P）。要確認 5 行は未校正 |
+| openEHR-EHR-CLUSTER.dosage.v2 (2.0.3) | 用法 | Issue #69。therapeutic_direction.v1 の「用法」SLOT に入る。at0164 用法の順序、at0144 用量、at0176 換算用量、at0178 用量の説明、at0135 用量計算式、at0134 投与速度、at0102 投与時間、at0037 日内の服用タイミング。要確認 6 行は未校正 |
+| openEHR-EHR-CLUSTER.timing_daily.v1 (1.0.2) | 服用タイミング（日内） | Issue #70。dosage.v2 の「日内の服用タイミング」SLOT に入る。at0003 頻度、at0014 間隔、at0004 特定の時刻、at0039 特定のイベント、at0026 イベント名、at0040 時間のずれ、at0023 厳密なタイミングが必須、at0024 頓用、at0025 頓用の基準、at0027 服用タイミングの説明、at0035 実施・休止サイクル。要確認 7 行は未校正 |
+| openEHR-EHR-OBSERVATION.laboratory_test_result.v1 (1.2.8) | 臨床検査結果 | Issue #78。at0005 検査名、at0065 検体の詳細情報、at0097 検査結果、at0073 検査全体の状態、at0075 検査全体の状態の日時、at0077 診断サービス区分、at0057 結論、at0098 検査診断、at0122 構造化された検査診断、at0100 提供された臨床情報、at0118 マルチメディア表現、at0113 交絡因子、at0017 受領検査室、at0094 検査依頼の詳細情報、at0110 検査実施の詳細情報、at0111 臨床現場即時検査（POCT）、at0121 検査方法。要確認 25 行は未校正 |
+| openEHR-EHR-CLUSTER.laboratory_test_analyte.v1 (1.2.3) | 検査項目結果 | Issue #79。laboratory_test_result.v1 の「検査結果」SLOT に入る。at0024 検査項目名、at0001 検査項目の結果、at0004 基準範囲に関する補足、at0005 結果状態、at0006 結果状態の日時、at0025 検証日時、at0026 検体、at0027 検査項目結果の順序、at0028 検査方法、at0031 分析実施日時、at0032 認定の有無、at0014 検査項目結果の詳細情報、at0003 コメント。要確認 12 行は未校正 |
