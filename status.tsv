@@ -25,3 +25,13 @@ openEHR-EHR-CLUSTER.adverse_reaction_event.v1	uploaded	1.0.2	https://ckm.openehr
 openEHR-EHR-INSTRUCTION.medication_order.v3	uploaded	3.2.1	https://ckm.openehr.org/ckm/archetypes/1013.1.5946	2026-11-28
 openEHR-EHR-EVALUATION.infectious_disease_summary.v0	uploaded	0.0.1-alpha	https://ckm.openehr.org/ckm/archetypes/1013.1.1918	2026-11-28
 openEHR-DEMOGRAPHIC-PARTY_IDENTITY.person_name.v0	uploaded	0.0.1-alpha	https://ckm.openehr.org/ckm/archetypes/1013.1.477	2026-11-28
+openEHR-EHR-CLUSTER.medication.v2	review	2.0.6		2026-11-29
+openEHR-EHR-CLUSTER.therapeutic_direction.v1	review	1.4.2		2026-11-29
+openEHR-EHR-OBSERVATION.progress_note.v1	review	1.1.2		2026-11-29
+openEHR-EHR-COMPOSITION.progress_note.v0	review	0.0.1-alpha		2026-11-29
+openEHR-EHR-SECTION.soap.v0	review	0.0.1-alpha		2026-11-29
+openEHR-EHR-CLUSTER.dosage.v2	review	2.0.3		2026-11-29
+openEHR-EHR-CLUSTER.timing_daily.v1	review	1.0.2		2026-11-29
+openEHR-EHR-OBSERVATION.laboratory_test_result.v1	review	1.2.8		2026-12-05
+openEHR-EHR-CLUSTER.laboratory_test_analyte.v1	review	1.2.3		2026-12-05
+openEHR-EHR-CLUSTER.specimen.v1	review	1.1.3		2026-12-05

@@ -1,0 +1,125 @@
+archetype	section	code	field	context	source	target	note
+openEHR-EHR-CLUSTER.specimen.v1	description	-	purpose		To record details about a physical sample collected from, or related to, an individual for the purpose of investigation, examination or analysis.		
+openEHR-EHR-CLUSTER.specimen.v1	description	-	use		Use to record details about a physical sample collected from, or related to, an individual for the purpose of investigation, examination or analysis.\n\nThis archetype has been specifically designed to be used in the following use cases:\n- within INSTRUCTION.service_request or another laboratory-related INSTRUCTION archetype to describe a specimen that is to be collected, or to describe a specimen that accompanies a laboratory service request; \n- within a laboratory-related ACTION archetype to describe specimen collection or a specimen that has been collected; or\n- within OBSERVATION.laboratory_test_result or other laboratory reporting OBSERVATION archetypes to describe the specimen being reported.\nIn addition this archetype can also be nested within other ENTRY or CLUSTER archetypes, where clinically appropriate.\n\nThe level of detail in this archetype is likely to exceed that currently collected in most laboratories. It has deliberately been designed to cater for a simple, single specimen collection; simultaneous collection of multiple specimens with a single request; and complex situations where it is required to record minute detail about the preparation and subdivision of a single specimen.\n\nThe exact semantics of several elements of this archetype may change based on the context provided by the parent archetype in which it is nested. For example, the 'Collection method' element in the context of an INSTRUCTION archetype is the requested collection method, while the same element in the context of an ACTION archetype in the 'completed' state is the actual collection method.\n\nOther complementary archetypes will carry the detail about 'Specimen container', 'Specimen preparation', and 'Specimen transport'.\n\nThis archetype has been designed to be used with the Specimen container archetype in two main ways: \n- 'Specimen container' nested within 'Specimen' (for example when a venous blood specimen is divided between two vials, or a whole large intestine is divided into three buckets); or\n- 'Specimen' nested within 'Specimen container' (for example when a bucket of formalin contains a section of large intestine and a rectum, or a jar contains five individually marked moles).\n\nPlease note: The term 'collection' used in this archetype always refers to the activity of obtaining a specimen from an individual. It is not intended to represent the transport of the specimen from the individual to the testing laboratory.		
+openEHR-EHR-CLUSTER.specimen.v1	description	-	misuse		Not intended to be used for recording information about specimens that are not related to a specific individual. For example routine water samples from a waterworks, or spot samples from food production facilities.		
+openEHR-EHR-CLUSTER.specimen.v1	description	-	keywords		specimen | laboratory | sample | collection | sampling | biopsy | tissue | cytology | microbiology | pathology | histopathology | histology | lab | fluid | smear | blood | exudate | serum | plasma | urine | saliva | secretion | synovial | lymph | feces | faeces | fæces | ascites | expectorate | swab | breast milk | pus | drain fluid | bone marrow | culture | scraping | aspirate | phlebotomy | test | cerebrospinal fluid | pleural fluid | resection | excision		
+openEHR-EHR-CLUSTER.specimen.v1	description	-	copyright		© openEHR Foundation		
+openEHR-EHR-CLUSTER.specimen.v1	term	at0000	text	CLUSTER	Specimen		
+openEHR-EHR-CLUSTER.specimen.v1	term	at0000	description	CLUSTER	A physical sample collected from, or related to, an individual for the purpose of investigation, examination or analysis.		
+openEHR-EHR-CLUSTER.specimen.v1	term	at0000	comment	CLUSTER	For example: Tissue or body fluid.		
+openEHR-EHR-CLUSTER.specimen.v1	term	at0001	text	CLUSTER > items/ELEMENT	Laboratory specimen identifier		
+openEHR-EHR-CLUSTER.specimen.v1	term	at0001	description	CLUSTER > items/ELEMENT	A unique identifier of the specimen, normally assigned by the laboratory.		
+openEHR-EHR-CLUSTER.specimen.v1	term	at0001	comment	CLUSTER > items/ELEMENT	Sometimes called the Accession Identifier. Specimen containers, for example vacuum vials or tissue cassettes, have their own identitiers which may be recorded in the 'Container identifier' element in the 'Specimen container' archetype.		
+openEHR-EHR-CLUSTER.specimen.v1	term	at0001	fhir_mapping	CLUSTER > items/ELEMENT	Specimen.accessionIdentifier		
+openEHR-EHR-CLUSTER.specimen.v1	term	at0003	text	CLUSTER > items/ELEMENT	Parent specimen identifier		
+openEHR-EHR-CLUSTER.specimen.v1	term	at0003	description	CLUSTER > items/ELEMENT	Unique identifier of the parent specimen, where the specimen is split into sub-samples.		
+openEHR-EHR-CLUSTER.specimen.v1	term	at0003	comment	CLUSTER > items/ELEMENT	For example: A specific histology slide specimen can have a specific paraffin wax block as its parent specimen.		
+openEHR-EHR-CLUSTER.specimen.v1	term	at0005	text	CLUSTER > items/ELEMENT	Hazard warning		
+openEHR-EHR-CLUSTER.specimen.v1	term	at0005	description	CLUSTER > items/ELEMENT	Identified health risk or biohazard to the collector or laboratory staff due to exposure to, or contact with, the specimen.		
+openEHR-EHR-CLUSTER.specimen.v1	term	at0005	comment	CLUSTER > items/ELEMENT	For example: 'Hepatitis B'; \"nerve agent'. Coding of the 'Hazard warning' with a terminology is preferred, where possible.		
+openEHR-EHR-CLUSTER.specimen.v1	term	at0007	text	CLUSTER > items/ELEMENT	Collection method		
+openEHR-EHR-CLUSTER.specimen.v1	term	at0007	description	CLUSTER > items/ELEMENT	The method of collection used.		
+openEHR-EHR-CLUSTER.specimen.v1	term	at0007	comment	CLUSTER > items/ELEMENT	For example: venepuncture, biopsy, resection. Coding of the collection method with a terminology is preferred, where possible. If the collection method is included in the 'Specimen type' via precoordinated codes, this data element becomes redundant.		
+openEHR-EHR-CLUSTER.specimen.v1	term	at0007	fhir_mapping	CLUSTER > items/ELEMENT	Specimen.collection.method		
+openEHR-EHR-CLUSTER.specimen.v1	term	at0008	text	CLUSTER > items/ELEMENT	Sampling context		
+openEHR-EHR-CLUSTER.specimen.v1	term	at0008	description	CLUSTER > items/ELEMENT	The context in which the specimen is collected.		
+openEHR-EHR-CLUSTER.specimen.v1	term	at0008	comment	CLUSTER > items/ELEMENT	For example: 'fasting'; 'full bladder'; 'sterile field'; or special instructions on the handling or immediate processing of the sample, such as 'centrifuge on receipt'. This data element also be used to document any known deviations from collection or handling instructions, for example that the patient had not fasted, even when this had been originally requested. Coding of the 'Sampling context' with a terminology is preferred, where possible.\n\nIf this archetype is used within an INSTRUCTION archetype, the context will reflect the intended or desired conditions at sample collection. If this archetype is used for representing an ACTION archetype pathway step which correlates with the collection being performed or completed, the context will be reflecting the conditions that existed at sample collection and this may also be copied to the 'Confounding factors' element of the OBSERVATION.laboratory_test_result archetype.		
+openEHR-EHR-CLUSTER.specimen.v1	term	at0013	text	CLUSTER > items/CLUSTER	Structured source site		
+openEHR-EHR-CLUSTER.specimen.v1	term	at0013	description	CLUSTER > items/CLUSTER	A structured description of the area of the body from where the specimen is collected.		
+openEHR-EHR-CLUSTER.specimen.v1	term	at0013	comment	CLUSTER > items/CLUSTER	Utilise the more detailed archetypes to describe structured or more complex anatomical sites, or to support recording the source site at run-time by the application. If the body site has been fully identified in the 'Source site' data element, this SLOT becomes redundant.		
+openEHR-EHR-CLUSTER.specimen.v1	term	at0013	fhir_mapping	CLUSTER > items/CLUSTER	Specimen.collection.sourceSite		
+openEHR-EHR-CLUSTER.specimen.v1	term	at0015	text	CLUSTER > items/ELEMENT	Collection date/time		
+openEHR-EHR-CLUSTER.specimen.v1	term	at0015	description	CLUSTER > items/ELEMENT	The date and time that collection has been ordered to take place or has taken place.		
+openEHR-EHR-CLUSTER.specimen.v1	term	at0015	comment	CLUSTER > items/ELEMENT	This datetime will be captured primarily in the INSTRUCTION timing, ACTION time or OBSERVATION times. However, as this is a critical piece of information, it can be useful to also associate it directly with the specimen itself.		
+openEHR-EHR-CLUSTER.specimen.v1	term	at0027	text	CLUSTER > items/CLUSTER	Physical properties		
+openEHR-EHR-CLUSTER.specimen.v1	term	at0027	description	CLUSTER > items/CLUSTER	Physical dimensions, mass or non-measurable properties of the specimen.		
+openEHR-EHR-CLUSTER.specimen.v1	term	at0027	comment	CLUSTER > items/CLUSTER	For example: Volume, mass, circumference, colour, smell, turbidity. This element can be used to specify the properties of the specimen to be collected, in the context of an INSTRUCTION archetype, or the properties of the specimen which was collected, in the context of an ACTION or OBSERVATION archetype. For example, an INSTRUCTION may request the collection of 20 ml of blood, while the corresponding ACTION records that only 15 ml was collected.		
+openEHR-EHR-CLUSTER.specimen.v1	term	at0027	fhir_mapping	CLUSTER > items/CLUSTER	Specimen.collection.quantity		
+openEHR-EHR-CLUSTER.specimen.v1	term	at0029	text	CLUSTER > items/ELEMENT	Specimen type		
+openEHR-EHR-CLUSTER.specimen.v1	term	at0029	description	CLUSTER > items/ELEMENT	The type of specimen.		
+openEHR-EHR-CLUSTER.specimen.v1	term	at0029	comment	CLUSTER > items/ELEMENT	For example: Venous blood, bacterial culture, cytology, or tissue sample. Coding of the specimen type with a terminology is preferred, where possible.		
+openEHR-EHR-CLUSTER.specimen.v1	term	at0029	fhir_mapping	CLUSTER > items/ELEMENT	Specimen.type		
+openEHR-EHR-CLUSTER.specimen.v1	term	at0034	text	CLUSTER > items/ELEMENT	Date/time received		
+openEHR-EHR-CLUSTER.specimen.v1	term	at0034	description	CLUSTER > items/ELEMENT	The date and time that the sample was received at the laboratory.		
+openEHR-EHR-CLUSTER.specimen.v1	term	at0034	fhir_mapping	CLUSTER > items/ELEMENT	Specimen.receivedTime		
+openEHR-EHR-CLUSTER.specimen.v1	term	at0041	text	CLUSTER > items/ELEMENT	Adequacy for testing		
+openEHR-EHR-CLUSTER.specimen.v1	term	at0041	description	CLUSTER > items/ELEMENT	Information about whether the specimen was adequate for testing.		
+openEHR-EHR-CLUSTER.specimen.v1	term	at0041	comment	CLUSTER > items/ELEMENT	This element is intended to be used to record a judgement about whether or not the specimen quality was good enough for testing, and whether or not testing has been carried out. Coding of the specimen quality issues with a terminology is preferred, where possible.		
+openEHR-EHR-CLUSTER.specimen.v1	term	at0042	text	CLUSTER > items/ELEMENT	Specimen quality issue		
+openEHR-EHR-CLUSTER.specimen.v1	term	at0042	description	CLUSTER > items/ELEMENT	A specific quality issue with a specimen.		
+openEHR-EHR-CLUSTER.specimen.v1	term	at0042	comment	CLUSTER > items/ELEMENT	Coding of the specimen quality issues with a terminology is preferred, where possible.		
+openEHR-EHR-CLUSTER.specimen.v1	term	at0045	text	CLUSTER > items/ELEMENT	Comment		
+openEHR-EHR-CLUSTER.specimen.v1	term	at0045	description	CLUSTER > items/ELEMENT	Additional narrative about the specimen not captured in other fields.		
+openEHR-EHR-CLUSTER.specimen.v1	term	at0045	fhir_mapping	CLUSTER > items/ELEMENT	Specimen.note		
+openEHR-EHR-CLUSTER.specimen.v1	term	at0052	text		Haemolysed		
+openEHR-EHR-CLUSTER.specimen.v1	term	at0052	description		The specimen was haemolysed.		
+openEHR-EHR-CLUSTER.specimen.v1	term	at0053	text		Lipaemic		
+openEHR-EHR-CLUSTER.specimen.v1	term	at0053	description		The specimen was lipaemic.		
+openEHR-EHR-CLUSTER.specimen.v1	term	at0054	text		Incorrect additive		
+openEHR-EHR-CLUSTER.specimen.v1	term	at0054	description		An incorrect additive such as a transport medium or preservative was added to the specimen.		
+openEHR-EHR-CLUSTER.specimen.v1	term	at0055	text		Insufficient amount		
+openEHR-EHR-CLUSTER.specimen.v1	term	at0055	description		The available amount of specimen was insufficient to undertake the examination.		
+openEHR-EHR-CLUSTER.specimen.v1	term	at0062	text		Satisfactory		
+openEHR-EHR-CLUSTER.specimen.v1	term	at0062	description		The specimen is of sufficient quality to allow reporting.		
+openEHR-EHR-CLUSTER.specimen.v1	term	at0063	text		Unsatisfactory - analysed		
+openEHR-EHR-CLUSTER.specimen.v1	term	at0063	description		The specimen is unsatisfactory but has been analysed.		
+openEHR-EHR-CLUSTER.specimen.v1	term	at0064	text		Unsatisfactory - not analysed		
+openEHR-EHR-CLUSTER.specimen.v1	term	at0064	description		The specimen is unsatisfactory and has not been analysed.		
+openEHR-EHR-CLUSTER.specimen.v1	term	at0067	text	CLUSTER > items/ELEMENT	Collection setting		
+openEHR-EHR-CLUSTER.specimen.v1	term	at0067	description	CLUSTER > items/ELEMENT	Identification of the physical setting in which the specimen is collected.		
+openEHR-EHR-CLUSTER.specimen.v1	term	at0067	comment	CLUSTER > items/ELEMENT	For example: laboratory outpatient clinic, at home, or hospital ward. This specifies the type of specimen collection location within the healthcare environment. The specimen collection setting may provide additional information relevant to the analysis of the result.		
+openEHR-EHR-CLUSTER.specimen.v1	term	at0068	text	CLUSTER > items/CLUSTER	Processing details		
+openEHR-EHR-CLUSTER.specimen.v1	term	at0068	description	CLUSTER > items/CLUSTER	Structured details about preparation or processing of the specimen.		
+openEHR-EHR-CLUSTER.specimen.v1	term	at0068	comment	CLUSTER > items/CLUSTER	For example: Staining or fixation.		
+openEHR-EHR-CLUSTER.specimen.v1	term	at0070	text	CLUSTER > items/ELEMENT	Specimen collector identifier		
+openEHR-EHR-CLUSTER.specimen.v1	term	at0070	description	CLUSTER > items/ELEMENT	Identifier of the person or organisation responsible for collecting the specimen.		
+openEHR-EHR-CLUSTER.specimen.v1	term	at0070	comment	CLUSTER > items/ELEMENT	This element is intended to be used where the specimen has already been collected and the actual collector is known.		
+openEHR-EHR-CLUSTER.specimen.v1	term	at0070	fhir_mapping	CLUSTER > items/ELEMENT	Specimen.collection.collector		
+openEHR-EHR-CLUSTER.specimen.v1	term	at0071	text	CLUSTER > items/CLUSTER	Specimen collector details		
+openEHR-EHR-CLUSTER.specimen.v1	term	at0071	description	CLUSTER > items/CLUSTER	The person or organisation responsible for collecting the specimen.		
+openEHR-EHR-CLUSTER.specimen.v1	term	at0071	fhir_mapping	CLUSTER > items/CLUSTER	Specimen.collection.collector		
+openEHR-EHR-CLUSTER.specimen.v1	term	at0079	text	CLUSTER > items/ELEMENT	Collection description		
+openEHR-EHR-CLUSTER.specimen.v1	term	at0079	description	CLUSTER > items/ELEMENT	Narrative description about the collection of the specimen.		
+openEHR-EHR-CLUSTER.specimen.v1	term	at0080	text	CLUSTER > items/ELEMENT	Number of containers		
+openEHR-EHR-CLUSTER.specimen.v1	term	at0080	description	CLUSTER > items/ELEMENT	The total number of physical units holding this specimen.		
+openEHR-EHR-CLUSTER.specimen.v1	term	at0080	comment	CLUSTER > items/ELEMENT	For example: Number of buckets, jars, vials, tubes, blocks, slides or grids.		
+openEHR-EHR-CLUSTER.specimen.v1	term	at0083	text	CLUSTER > items/CLUSTER	Additional details		
+openEHR-EHR-CLUSTER.specimen.v1	term	at0083	description	CLUSTER > items/CLUSTER	Additional structured details about the specimen.		
+openEHR-EHR-CLUSTER.specimen.v1	term	at0083	comment	CLUSTER > items/CLUSTER	For example: details about needle biopsies in prostate cancer, where both the request and reporting about the specimen are detailed and specific.		
+openEHR-EHR-CLUSTER.specimen.v1	term	at0085	text	CLUSTER > items/CLUSTER	Container details		
+openEHR-EHR-CLUSTER.specimen.v1	term	at0085	description	CLUSTER > items/CLUSTER	Details about containers used.		
+openEHR-EHR-CLUSTER.specimen.v1	term	at0087	text	CLUSTER > items/ELEMENT	Source site		
+openEHR-EHR-CLUSTER.specimen.v1	term	at0087	description	CLUSTER > items/ELEMENT	Identification of the body site or other location from where the specimen is collected.		
+openEHR-EHR-CLUSTER.specimen.v1	term	at0087	comment	CLUSTER > items/ELEMENT	For example: 'wound on left calf', 'IV cannula right arm', 'right kidney'.\nCoding of the name of the source site with a terminology is preferred, where possible. Use this data element to record precoordinated source sites. If the requirements for recording the source site are determined at run-time by the application or require more complex modelling such as relative locations then use the 'Structured source site' SLOT in this archetype. If the source site is included in the 'Specimen type' via precoordinated codes, this data element becomes redundant.		
+openEHR-EHR-CLUSTER.specimen.v1	term	at0088	text	CLUSTER > items/ELEMENT	External identifier		
+openEHR-EHR-CLUSTER.specimen.v1	term	at0088	description	CLUSTER > items/ELEMENT	A unique identifier of the specimen, assigned by a party external to the laboratory.		
+openEHR-EHR-CLUSTER.specimen.v1	term	at0088	comment	CLUSTER > items/ELEMENT	For example: 'Requester ID', 'Archive ID, 'Biobank ID'.		
+openEHR-EHR-CLUSTER.specimen.v1	term	at0088	fhir_mapping	CLUSTER > items/ELEMENT	Specimen.identifier		
+openEHR-EHR-CLUSTER.specimen.v1	term	at0089	text		Icteric		
+openEHR-EHR-CLUSTER.specimen.v1	term	at0089	description		The specimen was icteric.		
+openEHR-EHR-CLUSTER.specimen.v1	term	at0090	text		Handling error		
+openEHR-EHR-CLUSTER.specimen.v1	term	at0090	description		An error arose when handling the specimen. For example: Incorrect storage, broken container.		
+openEHR-EHR-CLUSTER.specimen.v1	term	at0091	text		Age		
+openEHR-EHR-CLUSTER.specimen.v1	term	at0091	description		The specimen was too old to analyse or to analyse accurately.		
+openEHR-EHR-CLUSTER.specimen.v1	term	at0092	text		Technical failure		
+openEHR-EHR-CLUSTER.specimen.v1	term	at0092	description		The specimen could not be analysed for technical reasons.		
+openEHR-EHR-CLUSTER.specimen.v1	term	at0093	text	CLUSTER > items/CLUSTER	Transport details		
+openEHR-EHR-CLUSTER.specimen.v1	term	at0093	description	CLUSTER > items/CLUSTER	Structured details about transport of the specimen.		
+openEHR-EHR-CLUSTER.specimen.v1	term	at0094	text		Clotted		
+openEHR-EHR-CLUSTER.specimen.v1	term	at0094	description		The specimen was clotted.		
+openEHR-EHR-CLUSTER.specimen.v1	term	at0095	text		Incorrectly labelled		
+openEHR-EHR-CLUSTER.specimen.v1	term	at0095	description		The specimen was labelled incorrectly.		
+openEHR-EHR-CLUSTER.specimen.v1	term	at0096	text	CLUSTER > items/CLUSTER	Digital representation		
+openEHR-EHR-CLUSTER.specimen.v1	term	at0096	description	CLUSTER > items/CLUSTER	Structured details about a digital representation of the specimen.		
+openEHR-EHR-CLUSTER.specimen.v1	term	at0096	comment	CLUSTER > items/CLUSTER	For example the scanned image of a histopathology slide.		
+openEHR-EHR-CLUSTER.specimen.v1	term	at0097	text	CLUSTER > items/ELEMENT	Specimen description		
+openEHR-EHR-CLUSTER.specimen.v1	term	at0097	description	CLUSTER > items/ELEMENT	Narrative description about the specimen being examined.		
+openEHR-EHR-CLUSTER.specimen.v1	term	at0097	comment	CLUSTER > items/ELEMENT	For example: the color and viscosity of a liquid; the shape of a solid tissue; or a description of tissue fragments.		
+openEHR-EHR-CLUSTER.specimen.v1	term	at0098	text	CLUSTER > items/ELEMENT	Specimen label		
+openEHR-EHR-CLUSTER.specimen.v1	term	at0098	description	CLUSTER > items/ELEMENT	A name or label describing the specimen.		
+openEHR-EHR-CLUSTER.specimen.v1	term	at0098	comment	CLUSTER > items/ELEMENT	Usually only relevant for anatomical pathology samples. For example: 'Sigmoid resection with a piece of bladder wall' or 'Aggregate of multiple skin biopsy fragments'.		
+openEHR-EHR-CLUSTER.specimen.v1	term	at0099	text	CLUSTER > items/ELEMENT	Number of fragments		
+openEHR-EHR-CLUSTER.specimen.v1	term	at0099	description	CLUSTER > items/ELEMENT	The number of tissue fragments comprising the specimen.		
+openEHR-EHR-CLUSTER.specimen.v1	term	at0099	comment	CLUSTER > items/ELEMENT	Usually only relevant when a number of tissue fragments are being examined and reported on as a single specimen.		
+openEHR-EHR-CLUSTER.specimen.v1	term	at0100	text	CLUSTER > items/CLUSTER	Storage details		
+openEHR-EHR-CLUSTER.specimen.v1	term	at0100	description	CLUSTER > items/CLUSTER	Structured details about the storage of the specimen.		
