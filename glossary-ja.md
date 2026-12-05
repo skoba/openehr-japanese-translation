@@ -544,6 +544,36 @@
 | Timing description | 服用タイミングの説明 | timing_daily.v1 at0027。要確認（他候補: タイミングの説明） |
 | On / off cycle / On / Off / Repetitions | 実施・休止サイクル / 実施時間 / 休止時間 / 反復回数 | timing_daily.v1 at0035〜at0038。要確認（他候補: 投与・休薬サイクル）。例がアイスパックで薬剤に限らない |
 | therapeutic or diagnostic activity | 治療や診断のための行為 | timing_daily.v1。薬剤の投与に限らない |
+| Laboratory test result (concept) / laboratory test | 臨床検査結果 / 臨床検査 | laboratory_test_result.v1（1.2.8）at0000。既存行 laboratory test result＝臨床検査結果 に従う。本文の test / investigation は「検査」 |
+| laboratory | 検査室 | laboratory_test_result.v1。要確認（他候補: 検査施設、検査機関）。院内の検査部門と外部の検査会社の両方を含む |
+| specimen | 検体 | sprint-D の事前決定。「標本」は使わない。CLUSTER.specimen.v1（#80）の概念名 |
+| analyte / analyte result | 検査項目 / 検査項目結果 | laboratory_test_result.v1。要確認（他候補: 分析対象物質、分析物）。sprint-D の事前決定案。「分析物」は使わない |
+| panel / group / battery (of analytes) | パネル / グループ / バッテリー | laboratory_test_result.v1 at0005 / at0097 comment。要確認（他候補: 検査セット、検査群） |
+| Test name | 検査名 | laboratory_test_result.v1 at0005 |
+| Receiving laboratory | 受領検査室 | laboratory_test_result.v1 at0017。要確認（他候補: 受付検査室、受託検査機関）。Receiver＝受領者 に合わせる |
+| Overall test status / Overall test status timestamp | 検査全体の状態 / 検査全体の状態の日時 | laboratory_test_result.v1 at0073 / at0075。要確認（他候補: 検査結果の状態、結果状態） |
+| overall test status: registered / partial / preliminary / final / amended / corrected / appended / cancelled / entered in error | 登録済み / 部分的 / 暫定 / 最終 / 修正済み / 訂正済み / 追記済み / 中止 / 誤入力 | laboratory_test_result.v1 at0107 / at0037 / at0120 / at0038 / at0040 / at0115 / at0119 / at0074 / at0116。要確認。FHIR DiagnosticReport.status に対応。Preliminary は診断状況では「予備的」だが、検査報告では「暫定」 |
+| Diagnostic service category | 診断サービス区分 | laboratory_test_result.v1 at0077。要確認（他候補: 検査部門区分、検査分野）。category＝区分 |
+| Conclusion | 結論 | laboratory_test_result.v1 at0057。要確認（他候補: 総合所見、所見の要約） |
+| Test diagnosis / Structured test diagnosis | 検査診断 / 構造化された検査診断 | laboratory_test_result.v1 at0098 / at0122。要確認（他候補: 検査による診断） |
+| Clinical information provided | 提供された臨床情報 | laboratory_test_result.v1 at0100 |
+| Specimen detail (slot) | 検体の詳細情報 | laboratory_test_result.v1 at0065。Details (slot)＝詳細情報 に従う |
+| Test result (slot) | 検査結果 | laboratory_test_result.v1 at0097。要確認（他候補: 検査項目結果）。概念名「臨床検査結果」の中の SLOT |
+| Test request details / Original test requested name | 検査依頼の詳細情報 / 依頼時の検査名 | laboratory_test_result.v1 at0094 / at0106。要確認: 依頼時の検査名（他候補: 当初依頼された検査名） |
+| Requester order identifier / Receiver order identifier | 依頼者オーダー識別子 / 受領者オーダー識別子 | laboratory_test_result.v1 at0062 / at0063。service_request.v1 と同じ |
+| Laboratory internal identifier | 検査室内部識別子 | laboratory_test_result.v1 at0068。要確認（他候補: 検査室内識別子） |
+| Testing details (slot) / Test method | 検査実施の詳細情報 / 検査方法 | laboratory_test_result.v1 at0110 / at0121。要確認（他候補: 検査の詳細情報 / 測定法） |
+| Point-of-care test / point of care | 臨床現場即時検査（POCT） / 診療現場 | laboratory_test_result.v1 at0111。要確認（他候補: POCT、ポイントオブケア検査） |
+| Structured confounding factors (slot) | 構造化された交絡因子 | laboratory_test_result.v1 at0114。confounding factors＝交絡因子 に従う |
+| Laboratory Information System (LIS) | 検査情報システム（LIS） | laboratory_test_result.v1 |
+| reflex test | リフレックス検査 | laboratory_test_result.v1 use。要確認（他候補: 反射検査、追加自動検査） |
+| synoptic report | シノプティックレポート | laboratory_test_result.v1 misuse。要確認（他候補: 定型項目による報告書） |
+| autopsy / forensic report | 剖検報告書 / 法医学報告書 | laboratory_test_result.v1 misuse |
+| biochemistry / haematology / immunology / microbiology / anatomical pathology / transfusion services | 生化学 / 血液学 / 免疫学 / 微生物学 / 解剖病理学 / 輸血部門 | laboratory_test_result.v1 use。要確認: 解剖病理学（他候補: 病理診断、病理学）。pathological diagnosis＝病理診断 とは別 |
+| full blood count / microscopy / immunohistochemistry / electron microscopy | 全血球計算 / 光学顕微鏡検査 / 免疫組織化学 / 電子顕微鏡検査 | laboratory_test_result.v1 use |
+| responsible pathologist | 担当の病理医 | laboratory_test_result.v1 at0040 / at0115。要確認（他候補: 担当の臨床検査医、検査責任者） |
+| Sampling conditions / Specimen quality / Specimen identifier (CLUSTER.specimen) | 採取条件 / 検体の品質 / 検体識別子 | laboratory_test_result.v1 が参照する CLUSTER.specimen.v1 のノード名の仮訳。#80 の翻訳時に確定 |
+| sample haemolysed / prolonged use of tourniquet / fasting | 検体の溶血 / 駆血帯の長時間使用 / 空腹時 | laboratory_test_result.v1 use / at0113 comment |
 
 ## アーキタイプ別の確定訳（概念名）
 
@@ -582,3 +612,4 @@
 | openEHR-EHR-SECTION.soap.v0 (0.0.1-alpha) | SOAP 見出し | Issue #99（対象 #42、2026-11-29 追加）。DRAFT。at0001 主観的情報（S）、at0002 客観的情報（O）、at0003 評価（A）、at0004 計画（P）。要確認 5 行は未校正 |
 | openEHR-EHR-CLUSTER.dosage.v2 (2.0.3) | 用法 | Issue #69。therapeutic_direction.v1 の「用法」SLOT に入る。at0164 用法の順序、at0144 用量、at0176 換算用量、at0178 用量の説明、at0135 用量計算式、at0134 投与速度、at0102 投与時間、at0037 日内の服用タイミング。要確認 6 行は未校正 |
 | openEHR-EHR-CLUSTER.timing_daily.v1 (1.0.2) | 服用タイミング（日内） | Issue #70。dosage.v2 の「日内の服用タイミング」SLOT に入る。at0003 頻度、at0014 間隔、at0004 特定の時刻、at0039 特定のイベント、at0026 イベント名、at0040 時間のずれ、at0023 厳密なタイミングが必須、at0024 頓用、at0025 頓用の基準、at0027 服用タイミングの説明、at0035 実施・休止サイクル。要確認 7 行は未校正 |
+| openEHR-EHR-OBSERVATION.laboratory_test_result.v1 (1.2.8) | 臨床検査結果 | Issue #78。at0005 検査名、at0065 検体の詳細情報、at0097 検査結果、at0073 検査全体の状態、at0075 検査全体の状態の日時、at0077 診断サービス区分、at0057 結論、at0098 検査診断、at0122 構造化された検査診断、at0100 提供された臨床情報、at0118 マルチメディア表現、at0113 交絡因子、at0017 受領検査室、at0094 検査依頼の詳細情報、at0110 検査実施の詳細情報、at0111 臨床現場即時検査（POCT）、at0121 検査方法。要確認 25 行は未校正 |
