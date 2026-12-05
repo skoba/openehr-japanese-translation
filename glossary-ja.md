@@ -572,7 +572,7 @@
 | biochemistry / haematology / immunology / microbiology / anatomical pathology / transfusion services | 生化学 / 血液学 / 免疫学 / 微生物学 / 解剖病理学 / 輸血部門 | laboratory_test_result.v1 use。要確認: 解剖病理学（他候補: 病理診断、病理学）。pathological diagnosis＝病理診断 とは別 |
 | full blood count / microscopy / immunohistochemistry / electron microscopy | 全血球計算 / 光学顕微鏡検査 / 免疫組織化学 / 電子顕微鏡検査 | laboratory_test_result.v1 use |
 | responsible pathologist | 担当の病理医 | laboratory_test_result.v1 at0040 / at0115。要確認（他候補: 担当の臨床検査医、検査責任者） |
-| Sampling conditions / Specimen quality / Specimen identifier (CLUSTER.specimen) | 採取条件 / 検体の品質 / 検体識別子 | laboratory_test_result.v1 が参照する CLUSTER.specimen.v1 のノード名の仮訳。#80 の翻訳時に確定 |
+| Sampling conditions / Specimen quality / Specimen identifier (CLUSTER.specimen) | 採取条件 / 検体の品質 / 検体識別子 | laboratory_test_result.v1 が旧称で参照する CLUSTER.specimen.v1 のノード。specimen.v1（1.1.3）の現行名は Sampling context＝採取条件、Specimen quality issue＝検体の品質の問題、Laboratory specimen identifier＝検査室検体識別子（#80 で対応を確認） |
 | sample haemolysed / prolonged use of tourniquet / fasting | 検体の溶血 / 駆血帯の長時間使用 / 空腹時 | laboratory_test_result.v1 use / at0113 comment |
 | Laboratory analyte result (concept) / Analyte result (element) | 検査項目結果 / 検査項目の結果 | laboratory_test_analyte.v1（1.2.3）at0000 / at0001。要確認（他候補: 結果値）。概念名と区別するため element は「の」を入れる |
 | Analyte name | 検査項目名 | laboratory_test_analyte.v1 at0024 |
@@ -589,6 +589,27 @@
 | macroscopic / microscopic findings / microbiological culture | 肉眼所見 / 顕微鏡所見 / 微生物培養 | laboratory_test_analyte.v1 use / misuse |
 | jurisdiction | 国や地域 | laboratory_test_analyte.v1 at0025 comment。要確認（他候補: 法域） |
 | hl7v2_mapping / fhir_mapping (term fields) | （原文どおり） | 訳さない。source と同じく tools が原文をそのまま ja に写す（2026-12-05） |
+| Specimen (concept) / sample | 検体 / 検体（定義文では 試料） | specimen.v1（1.1.3）at0000。要確認: physical sample＝物理的な試料（他候補: サンプル）。水質試料など個人に由来しないものも「試料」 |
+| collection (specimen) / collector | 採取 / 採取者 | specimen.v1。個人から検体を得る行為。輸送は含まない |
+| Laboratory specimen identifier / Parent specimen identifier / External identifier | 検査室検体識別子 / 親検体識別子 / 外部識別子 | specimen.v1 at0001 / at0003 / at0088。要確認（他候補: 検体番号 / 分割元検体の識別子）。Accession Identifier＝受付番号（Accession Identifier） |
+| Hazard warning | 危険性の警告 | specimen.v1 at0005。要確認（他候補: ハザード警告） |
+| Collection method / Collection date/time / Collection description / Collection setting | 採取方法 / 採取日時 / 採取の説明 / 採取環境 | specimen.v1 at0007 / at0015 / at0079 / at0067。要確認: 採取環境（他候補: 採取場所） |
+| Sampling context | 採取条件 | specimen.v1 at0008。要確認（他候補: 採取時の状況） |
+| Source site / Structured source site | 採取部位 / 構造化された採取部位 | specimen.v1 at0087 / at0013。要確認（他候補: 由来部位） |
+| Physical properties | 物理的特性 | specimen.v1 at0027 |
+| Specimen type | 検体の種類 | specimen.v1 at0029。要確認（他候補: 検体種別、検体材料） |
+| Date/time received | 受領日時 | specimen.v1 at0034。要確認（他候補: 受付日時） |
+| Adequacy for testing: satisfactory / unsatisfactory - analysed / unsatisfactory - not analysed | 検査への適否：適切 / 不適切（分析済み） / 不適切（未分析） | specimen.v1 at0041 / at0062〜at0064。要確認（他候補: 検査適性、良好 / 不良） |
+| Specimen quality issue: haemolysed / lipaemic / icteric / clotted / incorrect additive / insufficient amount / handling error / age / technical failure / incorrectly labelled | 検体の品質の問題：溶血 / 乳び / 黄疸 / 凝固 / 添加剤の誤り / 量不足 / 取り扱いの誤り / 経時劣化 / 技術的な不具合 / ラベルの誤り | specimen.v1 at0042 の値。要確認: 乳び（他候補: 脂血）、黄疸（他候補: ビリルビン血）、経時劣化（他候補: 採取後の時間経過） |
+| Specimen collector identifier / Specimen collector details | 検体採取者識別子 / 検体採取者の詳細情報 | specimen.v1 at0070 / at0071。要確認: 仮訳「検体採取者の詳細」を Details (slot)＝詳細情報 に揃えて変更 |
+| Number of containers / Number of fragments | 容器数 / 組織片の数 | specimen.v1 at0080 / at0099 |
+| Processing details / Container details / Transport details / Storage details (slots) | 処理の詳細情報 / 容器の詳細情報 / 輸送の詳細情報 / 保管の詳細情報 | specimen.v1 at0068 / at0085 / at0093 / at0100。Details (slot)＝詳細情報 に従う。preparation＝前処理 |
+| Digital representation (slot) | デジタル表現 | specimen.v1 at0096。Multimedia representation＝マルチメディア表現 に合わせる |
+| Specimen description / Specimen label | 検体の説明 / 検体ラベル | specimen.v1 at0097 / at0098。要確認: 検体ラベル（他候補: 検体の名称） |
+| Specimen container / Specimen preparation / Specimen transport / Container identifier | 検体容器 / 検体の前処理 / 検体の輸送 / 容器識別子 | specimen.v1 use, at0001 comment。未訳 archetype の概念名・ノード名の仮訳 |
+| venepuncture / resection / needle biopsy / staining / fixation | 静脈穿刺 / 切除 / 針生検 / 染色 / 固定 | specimen.v1 |
+| vacuum vial / tissue cassette / histology slide / paraffin wax block / transport medium / preservative | 真空採血管 / 組織カセット / 組織スライド標本 / パラフィンブロック / 輸送培地 / 保存剤 | specimen.v1 |
+| biohazard / nerve agent | バイオハザード / 神経剤 | specimen.v1 at0005 |
 
 ## アーキタイプ別の確定訳（概念名）
 
@@ -629,3 +650,4 @@
 | openEHR-EHR-CLUSTER.timing_daily.v1 (1.0.2) | 服用タイミング（日内） | Issue #70。dosage.v2 の「日内の服用タイミング」SLOT に入る。at0003 頻度、at0014 間隔、at0004 特定の時刻、at0039 特定のイベント、at0026 イベント名、at0040 時間のずれ、at0023 厳密なタイミングが必須、at0024 頓用、at0025 頓用の基準、at0027 服用タイミングの説明、at0035 実施・休止サイクル。要確認 7 行は未校正 |
 | openEHR-EHR-OBSERVATION.laboratory_test_result.v1 (1.2.8) | 臨床検査結果 | Issue #78。at0005 検査名、at0065 検体の詳細情報、at0097 検査結果、at0073 検査全体の状態、at0075 検査全体の状態の日時、at0077 診断サービス区分、at0057 結論、at0098 検査診断、at0122 構造化された検査診断、at0100 提供された臨床情報、at0118 マルチメディア表現、at0113 交絡因子、at0017 受領検査室、at0094 検査依頼の詳細情報、at0110 検査実施の詳細情報、at0111 臨床現場即時検査（POCT）、at0121 検査方法。要確認 25 行は未校正 |
 | openEHR-EHR-CLUSTER.laboratory_test_analyte.v1 (1.2.3) | 検査項目結果 | Issue #79。laboratory_test_result.v1 の「検査結果」SLOT に入る。at0024 検査項目名、at0001 検査項目の結果、at0004 基準範囲に関する補足、at0005 結果状態、at0006 結果状態の日時、at0025 検証日時、at0026 検体、at0027 検査項目結果の順序、at0028 検査方法、at0031 分析実施日時、at0032 認定の有無、at0014 検査項目結果の詳細情報、at0003 コメント。要確認 12 行は未校正 |
+| openEHR-EHR-CLUSTER.specimen.v1 (1.1.3) | 検体 | Issue #80。laboratory_test_result.v1 の「検体の詳細情報」SLOT に入る。at0029 検体の種類、at0001 検査室検体識別子、at0088 外部識別子、at0003 親検体識別子、at0034 受領日時、at0080 容器数、at0007 採取方法、at0079 採取の説明、at0008 採取条件、at0067 採取環境、at0015 採取日時、at0087 採取部位、at0013 構造化された採取部位、at0070 検体採取者識別子、at0071 検体採取者の詳細情報、at0005 危険性の警告、at0027 物理的特性、at0041 検査への適否、at0042 検体の品質の問題、at0097 検体の説明、at0098 検体ラベル、at0099 組織片の数。要確認 26 行は未校正 |

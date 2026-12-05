@@ -55,3 +55,4 @@
 - 2026-11-29：COMPOSITION.progress_note.v0 と SECTION.soap.v0（どちらも DRAFT 0.0.1-alpha）を対象 #41 / #42 として追加（Issue #98 / #99、小林の指示）。スプリント C に含め、同日翻訳。v0 のため改版時は `make new` し直す。
 - 2026-12-05：スプリント D は検査 3 本（#78 → #79 → #80）から着手（小林の指示。docs/sprint-D.md の順 1〜6 は後に回す）。「用語の事前決定」は sprint-D.md の候補をそのまま採用して訳し、要確認として残す（校正はまとめて後で行う）。同日、検査 3 本の CKM 版を再取得（laboratory_test_result 1.2.8 / laboratory_test_analyte 1.2.3 / specimen 1.1.3、変更なし）し、OBSERVATION.laboratory_test_result.v1 を翻訳。
 - 2026-12-05：CLUSTER.laboratory_test_analyte.v1（1.2.3）を翻訳。term の `hl7v2_mapping` / `fhir_mapping` は訳さず原文どおり ja に写す（`source` と同じ扱い。CKM 上の他言語も原文のまま）。tools/adl_i18n.rb の TERM_FIELDS と tools/scaffold_fill.rb の PREFILL に追加した。
+- 2026-12-05：CLUSTER.specimen.v1（1.1.3）を翻訳。スプリント D の検査 3 本（#78 / #79 / #80、PR #104〜）は訳了。校正は 3 本まとめて行う。順 1〜6（encounter / problem_list / report / report-result / height / body_mass_index）は未着手。
