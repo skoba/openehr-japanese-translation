@@ -111,6 +111,10 @@
 | wellbeing / well-being | ウェルビーイング | OK |
 | injury / disability | 外傷 / 障害 | |
 | Problem List | プロブレムリスト | COMPOSITION.problem_list |
+| persistent and managed list | 継続して管理する一覧 | COMPOSITION.problem_list.v2 purpose / at0000。要確認（他候補: 永続的に管理される一覧）。use 末段の persistent list（永続型の COMPOSITION の文脈）は「永続的な一覧」 |
+| Event / Persistent COMPOSITION | イベント型 / 永続型の COMPOSITION | COMPOSITION.problem_list.v2 use。要確認（他候補: 事象型 / 持続型） |
+| versioning / audit trail | 版管理 / 監査証跡 | COMPOSITION.problem_list.v2 use |
+| medical history (data) | 既往歴 | COMPOSITION.problem_list.v2 use |
 | Discharge Summary | 退院時サマリー | |
 | clinical consultation | 診察 | 紹介の consultation（コンサルテーション）とは区別 |
 | clinical decision support | 臨床意思決定支援 | |
@@ -501,6 +505,7 @@
 | Archetype | at0000 text | 備考 |
 |---|---|---|
 | openEHR-EHR-COMPOSITION.request.v1 | 診療依頼書 | 校正済み（2026-09-20）。候補：依頼書／サービス依頼。国内の「診療情報提供書」とは区別 |
+| openEHR-EHR-COMPOSITION.problem_list.v2 (2.0.2) | プロブレムリスト | Issue #84。未校正。at0008 Extension は request.v1 と同文 |
 | openEHR-EHR-EVALUATION.reason_for_encounter.v1 | 受診理由 | 校正済み（2026-09-20）。at0002 受診区分、at0004 受診時のプロブレム（主訴を同義語として明記） |
 | openEHR-EHR-SECTION.referral_details.v0 | 紹介状の詳細情報 | 校正済み（2026-09-20）。at0001 紹介依頼、at0002 詳細情報 |
 | openEHR-EHR-INSTRUCTION.service_request.v1 (1.1.2) | サービス依頼 | 校正済み（2026-09-20）。緊急度の値：緊急／至急／通常 |
