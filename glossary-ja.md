@@ -495,6 +495,11 @@
 | alias | 別名 | person_name.v0 use。校正 2026-11-28 で確定（他候補: 通称、エイリアス） |
 | demographic service | デモグラフィックサービス | person_name.v0 keywords。Demographic Information Model＝デモグラフィック情報モデル に合わせる |
 | local codesets / character set | ローカルなコードセット / 文字集合 | person_name.v0 at0007 / at0022 |
+| concern / health issue thread | 懸念 / 健康上の問題の経過 | SECTION.problem_list.v0 at0001。要確認: health issue thread（他候補: 健康上の問題の流れ）。health issues＝健康上の問題 に合わせる |
+| positive statement (about presence / exclusion / absence) | 〜があること / ないこと / 情報が得られないことを肯定的に述べる記述 | SECTION.problem_list.v0。problem_diagnosis の「除外する旨を肯定的に記述」に合わせる |
+| Exclusion statement / Absent information (slots) | 除外の記述 / 情報なし | SECTION.problem_list.v0 at0003 / at0004。EVALUATION.exclusion_global / EVALUATION.absence が入る。要確認: 情報なし（他候補: 情報の欠如） |
+| Procedures (slot) | 処置 | SECTION.problem_list.v0 at0002。procedure＝処置 に従う。ACTION.procedure が入る |
+| curated (by a clinician) | （医療従事者が）吟味して管理する | SECTION.problem_list.v0 use。要確認（他候補: 精査して管理） |
 
 ## アーキタイプ別の確定訳（概念名）
 
@@ -526,3 +531,4 @@
 | openEHR-EHR-INSTRUCTION.medication_order.v3 (3.2.1) | 薬剤オーダー | Issue #66。要確認（他候補：処方オーダー）。画面ラベル：at0070 薬剤名、at0009 用法・用量の記述、at0173 用法・用量の個別記述、at0012 オーダー開始日時、at0018 臨床的適応、at0167 コメント。 |
 | openEHR-EHR-EVALUATION.infectious_disease_summary.v0 (0.0.1-alpha) | 感染症要約 | Issue #45。DRAFT・en のみ。校正済み（2026-11-28。at0047 既往感染→感染の既往。at0003 comment の例示と at0050 根拠なし は要確認のまま）。CKM へアップロード済み（2026-11-28、docs/decisions-ja.md。at0047 の変更も同日に再アップロード済み）。at0002 感染症、at0003 免疫状態、at0047 感染の既往、at0046 根拠 |
 | openEHR-DEMOGRAPHIC-PARTY_IDENTITY.person_name.v0 (0.0.1-alpha) | 人名 | Issue #88。校正済み（2026-11-28。at0008 本人が希望する氏名（ニックネームなど）、at0023 届出用の氏名）。初の DEMOGRAPHIC 側 archetype。at0001 氏名、at0002 名、at0003 姓、at0004 敬称、at0005 接尾辞、at0007 氏名の別表記、at0008 本人が希望する氏名（ニックネームなど）、at0010 フルネーム、at0019 使用期間、at0020 用途の識別子 |
+| openEHR-EHR-SECTION.problem_list.v0 (0.0.1-alpha) | プロブレムリスト | Issue #107。未校正。COMPOSITION.problem_list.v2 と同じ概念名。at0001 プロブレム、診断、懸念、健康上の問題の経過、at0002 処置、at0003 除外の記述、at0004 情報なし |

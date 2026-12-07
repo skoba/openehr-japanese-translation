@@ -57,6 +57,7 @@
 | 28 | openEHR-EHR-COMPOSITION.problem_list.v2 | 問題リスト | published | 3 | ProblemList デモ |
 | 29 | openEHR-EHR-OBSERVATION.height.v2 | 身長（立位/臥位） | published | 15 | BMI デモ |
 | 30 | openEHR-EHR-OBSERVATION.body_mass_index.v2 | BMI | published | 15 | BMI デモ |
+| 40 | openEHR-EHR-SECTION.problem_list.v0 | プロブレムリスト | in_development 0.0.1-alpha | 5 | 1 号用紙（病名登録）テンプレート向け。28 の中でプロブレム・診断を並べる SECTION（Issue #107、2026-12-07 追加）。CKM-mirror の 0.0.1-alpha を使用（CKM 本体の最新状態は未確認） |
 
 ## E. バイタルサインの残り
 
