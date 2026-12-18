@@ -636,6 +636,12 @@
 | Birth (event) | 出生時 | OBSERVATION.height.v2 at0021。要確認（他候補: 生下時。body_weight.v2 の既存 ja は「生下時」） |
 | contractures / amputation / uncooperative child | 拘縮 / 切断 / 協力が得られない小児 | OBSERVATION.height.v2 misuse / at0019 comment / use |
 | Narrative description of any issues or factors that may impact on the measurement | 測定に影響する可能性のある問題や要因についての叙述的な説明 | Confounding factors の description の定型（height.v2 at0019、body_mass_index.v2 at0011） |
+| Body Mass Index (BMI) / body mass index | 体格指数（BMI） / BMI | OBSERVATION.body_mass_index.v2（2.1.0）。要確認（他候補: BMI、ボディマス指数）。概念名のみ「体格指数（BMI）」、本文と at0004 は「BMI」 |
+| Method (of entering) / Automatic entry / Direct entry | 入力方法 / 自動入力 / 直接入力 | OBSERVATION.body_mass_index.v2 at0006 / at0007 / at0008。要確認（Method の他候補: 方法） |
+| Formula | 計算式 | OBSERVATION.body_mass_index.v2 at0010。Dose formula＝用量計算式 に合わせる |
+| Clinical interpretation | 臨床的解釈 | OBSERVATION.body_mass_index.v2 at0013。要確認（他候補: 臨床的判定）。underweight / normal / overweight / obese＝低体重 / 正常 / 過体重 / 肥満 |
+| percentiles / age-related reference charts / amputees | パーセンタイル / 年齢別の基準チャート / 切断者 | OBSERVATION.body_mass_index.v2 misuse / use。要確認（他候補: 年齢別の成長曲線） |
+| anorexia / bulimia / malnutrition / failure to thrive / Quetelet | 拒食症 / 過食症 / 栄養不良 / 成長障害 / ケトレー | OBSERVATION.body_mass_index.v2 keywords。要確認（他候補: 神経性やせ症、発育不全） |
 
 ## アーキタイプ別の確定訳（概念名）
 
@@ -681,3 +687,4 @@
 | openEHR-EHR-COMPOSITION.report.v1 (1.3.1) | 報告書 | Issue #82。report (document)＝報告書（用語集どおり）。report-result.v1 の特殊化元。at0002 報告書 ID、at0005 状態、at0007 コメント。要確認 6 行は未校正 |
 | openEHR-EHR-COMPOSITION.report-result.v1 (1.1.0) | 結果報告書 | Issue #81。report.v1 の特殊化（at0000.1）。親から継承したノード（at0000 報告書、at0002 報告書 ID、at0005 状態、at0007 コメント）は report.v1 と同じ訳。要確認 4 行は未校正 |
 | openEHR-EHR-OBSERVATION.height.v2 (2.1.1) | 身長（立位/臥位） | Issue #85。要確認（他候補: 身長/体長、身長）。at0004 身長（立位/臥位）、at0014 体位（at0016 立位、at0020 臥位）、at0019 交絡因子、at0018 コメント、at0011 機器、at0021 出生時。要確認 10 行は未校正 |
+| openEHR-EHR-OBSERVATION.body_mass_index.v2 (2.1.0) | 体格指数（BMI） | Issue #86。要確認（他候補: BMI）。at0004 BMI、at0013 臨床的解釈、at0012 コメント、at0011 交絡因子、at0006 入力方法（at0007 自動入力、at0008 直接入力）、at0010 計算式。要確認 7 行は未校正 |
