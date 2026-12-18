@@ -616,6 +616,12 @@
 | Sections/Content component / Context component | Sections/Content コンポーネント / Context コンポーネント | COMPOSITION の構成要素名として英字のまま。The main Sections/Content component has been deliberately left unconstrained＝主要部である Sections/Content コンポーネントには、意図的に制約を設けていない（COMPOSITION 系の定型） |
 | clinic visit / nursing observation / telemedicine consultation | 外来受診 / 看護観察 / 遠隔医療による診察 | COMPOSITION.encounter.v1 use。要確認（他候補: オンライン診療） |
 | medication summary | 薬剤サマリー | COMPOSITION.encounter.v1 misuse。要確認（他候補: 薬剤要約）。未訳 archetype の概念名の仮訳 |
+| Generic container archetype / carry information | 汎用のコンテナarchetype / 情報を収める | COMPOSITION.report.v1（1.3.1）purpose / use。要確認（他候補: 汎用の入れ物となる archetype）。encounter.v1 の 文書レベルの汎用コンテナ に合わせる |
+| specialised archetype (for a specific report type) | 特殊化したarchetype | COMPOSITION.report.v1 use。要確認（他候補: 専用の archetype） |
+| Report ID | 報告書 ID | COMPOSITION.report.v1 at0002。要確認（他候補: 報告書識別子）。原文が ID なので「ID」 |
+| Status (report) | 状態 | COMPOSITION.report.v1 at0005。status (qualifier slot)＝状態 に合わせる。Multiple instances are allowed＝複数回の出現を許容する |
+| narrative statement / diagnostic report | 叙述的な記載 / 診断報告書 | COMPOSITION.report.v1 at0007。要確認（他候補: 叙述的な記述） |
+| cancellation / recommended time frame for action / repeat the investigation | 中止 / 対応の推奨時期 / 再検査 | COMPOSITION.report.v1 at0007 comment。cancelled＝中止 に合わせる。要確認（他候補: 取消） |
 
 ## アーキタイプ別の確定訳（概念名）
 
@@ -658,3 +664,4 @@
 | openEHR-EHR-CLUSTER.laboratory_test_analyte.v1 (1.2.3) | 検査項目結果 | Issue #79。laboratory_test_result.v1 の「検査結果」SLOT に入る。at0024 検査項目名、at0001 検査項目の結果、at0004 基準範囲に関する補足、at0005 結果状態、at0006 結果状態の日時、at0025 検証日時、at0026 検体、at0027 検査項目結果の順序、at0028 検査方法、at0031 分析実施日時、at0032 認定の有無、at0014 検査項目結果の詳細情報、at0003 コメント。要確認 12 行は未校正 |
 | openEHR-EHR-CLUSTER.specimen.v1 (1.1.3) | 検体 | Issue #80。laboratory_test_result.v1 の「検体の詳細情報」SLOT に入る。at0029 検体の種類、at0001 検査室検体識別子、at0088 外部識別子、at0003 親検体識別子、at0034 受領日時、at0080 容器数、at0007 採取方法、at0079 採取の説明、at0008 採取条件、at0067 採取環境、at0015 採取日時、at0087 採取部位、at0013 構造化された採取部位、at0070 検体採取者識別子、at0071 検体採取者の詳細情報、at0005 危険性の警告、at0027 物理的特性、at0041 検査への適否、at0042 検体の品質の問題、at0097 検体の説明、at0098 検体ラベル、at0099 組織片の数。要確認 26 行は未校正 |
 | openEHR-EHR-COMPOSITION.encounter.v1 (1.0.12) | 診察 | Issue #83。encounter＝診察（用語集どおり）。at0002 Extension。要確認 4 行は未校正 |
+| openEHR-EHR-COMPOSITION.report.v1 (1.3.1) | 報告書 | Issue #82。report (document)＝報告書（用語集どおり）。report-result.v1 の特殊化元。at0002 報告書 ID、at0005 状態、at0007 コメント。要確認 6 行は未校正 |
