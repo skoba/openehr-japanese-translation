@@ -1,0 +1,69 @@
+archetype	section	code	field	context	source	target	note
+openEHR-EHR-CLUSTER.medication.v2	description	-	purpose		To record details about a medication or component of a medication, including strength, form and details of any specific constituents.		
+openEHR-EHR-CLUSTER.medication.v2	description	-	use		Use to record details about a medication or component of a medication, including strength, form and details of any specific constituents.\n\nThis archetype is intended to be used to record details of a medication or component of a medication where the form and detailed ingredients of the medication need to be specified in more detail, for example, infusions and ad hoc mixtures, or where there is no medication terminology available. In the context of an order for administration or dispensing of a medication, nest this archetype within the 'Medication details' SLOT within the INSTRUCTION.medication_order archetype. In the context of recording the actual administration or dispensing or a medication, nest this archetype within the 'Medication details' SLOT within the ACTION.medication archetype.\n\nThis archetype may be redundant in situations where ordering a medication via prescription uses a terminology to identify the medication item. In that case the brand or product name may identify the form and strength of the substance.		
+openEHR-EHR-CLUSTER.medication.v2	description	-	misuse		Not to be used for pharmacy stock-control or within medication catalogues.\n\nNot to be used to record the intended or administered dose of a medication. Use either the INSTRUCTION.medication_order or the CLUSTER.dosage archetypes for this purpose.\n\nNot to be used by itself to populate a medication list. Use a relevant medication-related ENTRY archetype such as INSTRUCTION.medication_order or ACTION.medication for this purpose.		
+openEHR-EHR-CLUSTER.medication.v2	description	-	keywords		medication | order | prescribe | therapy | substance | drug | therapeutic | therapeutic good | ad-hoc | adhoc | ad hoc | extemporaneous | formulation | medicine		
+openEHR-EHR-CLUSTER.medication.v2	description	-	copyright		© openEHR Foundation		
+openEHR-EHR-CLUSTER.medication.v2	term	at0000	text	CLUSTER	Medication details		
+openEHR-EHR-CLUSTER.medication.v2	term	at0000	description	CLUSTER	Details about a medication or component of a medication, including strength, form and details of any specific constituents.		
+openEHR-EHR-CLUSTER.medication.v2	term	at0001	text		Combination product		
+openEHR-EHR-CLUSTER.medication.v2	term	at0001	description		The medication or medication component consists of a number of separate products which are pre-packaged by the manufacturer, for example Canesten Combi.		
+openEHR-EHR-CLUSTER.medication.v2	term	at0003	text	CLUSTER > items/ELEMENT	Expiry		
+openEHR-EHR-CLUSTER.medication.v2	term	at0003	description	CLUSTER > items/ELEMENT	The expiry date and/or time of the medication or medication component, as given by the manufacturer or individual preparing the mixture.		
+openEHR-EHR-CLUSTER.medication.v2	term	at0003	comment	CLUSTER > items/ELEMENT	Any other form of expiry date, such as time from production or depending on storage environment, can be inserted using a specific CLUSTER archetype in the Substance Details slot or added as part of the Description.\n For example: '2017-05-23'.		
+openEHR-EHR-CLUSTER.medication.v2	term	at0071	text	CLUSTER > items/ELEMENT	Form		
+openEHR-EHR-CLUSTER.medication.v2	term	at0071	description	CLUSTER > items/ELEMENT	The formulation or presentation of the medication or medication component.		
+openEHR-EHR-CLUSTER.medication.v2	term	at0071	comment	CLUSTER > items/ELEMENT	For example: 'tablet', 'capsule', 'cream', 'infusion fluid' or 'inhalation powder'. Coding of the form with a terminology is preferred, where possible. Medicines catalogues may differentiate between administrable form 'solution for injection' and product form 'powder for solution for injection'. The recorded form will depend on the exact context of use but administrable form is likely to be used in most instances.		
+openEHR-EHR-CLUSTER.medication.v2	term	at0080	text		Therapeutic		
+openEHR-EHR-CLUSTER.medication.v2	term	at0080	description		Constituent that alone or in combination with one or more other ingredients is considered to fulfil the intended activity of a medicinal product.		
+openEHR-EHR-CLUSTER.medication.v2	term	at0083	text		Adjuvant		
+openEHR-EHR-CLUSTER.medication.v2	term	at0083	description		Constituent whose primary function is to modify the activity of an active constituent. An adjuvant constituent itself may or may not be therapeutically active.		
+openEHR-EHR-CLUSTER.medication.v2	term	at0084	text		Excipient		
+openEHR-EHR-CLUSTER.medication.v2	term	at0084	description		Constituent that is inert in relation to the intended activity of the medicinal product.		
+openEHR-EHR-CLUSTER.medication.v2	term	at0115	text	CLUSTER > items/ELEMENT	Strength (concentration)		
+openEHR-EHR-CLUSTER.medication.v2	term	at0115	description	CLUSTER > items/ELEMENT	The strength of the medication or medication component, as a concentration.		
+openEHR-EHR-CLUSTER.medication.v2	term	at0115	comment	CLUSTER > items/ELEMENT	This element is used for liquid or semisolid medications, or medications intended to be diluted in a liquid before administration. For example: '10 mg/ml', '20 mg/g', '5 %', '10,000 SQ-U/ml'. If the 'Strength (presentation)' cluster is used, this element becomes redundant.		
+openEHR-EHR-CLUSTER.medication.v2	term	at0127	text	CLUSTER > items/ELEMENT	Role		
+openEHR-EHR-CLUSTER.medication.v2	term	at0127	description	CLUSTER > items/ELEMENT	The role of the medication or medication component within a mixture.		
+openEHR-EHR-CLUSTER.medication.v2	term	at0132	text	CLUSTER > items/ELEMENT	Name		
+openEHR-EHR-CLUSTER.medication.v2	term	at0132	description	CLUSTER > items/ELEMENT	The name of the medication or medication component.		
+openEHR-EHR-CLUSTER.medication.v2	term	at0132	comment	CLUSTER > items/ELEMENT	For example: 'Zinacef 750 mg powder' or 'cefuroxim'. This item should be coded if possible, using for example, RxNorm, DM+D, Australian Medicines Terminology or FEST. Usage of this element will vary according to context of use. This element may be omitted where the name of the medication is recorded in the parent INSTRUCTION or ACTION archetype, and this archetype is only used to record that the form must be or was 'liquid'.		
+openEHR-EHR-CLUSTER.medication.v2	term	at0133	text	CLUSTER > items/ELEMENT	Description		
+openEHR-EHR-CLUSTER.medication.v2	term	at0133	description	CLUSTER > items/ELEMENT	Narrative description of the medication or medication component where it is not possible to describe this fully using structured elements.		
+openEHR-EHR-CLUSTER.medication.v2	term	at0138	text	CLUSTER > items/CLUSTER	Constituent		
+openEHR-EHR-CLUSTER.medication.v2	term	at0138	description	CLUSTER > items/CLUSTER	Details of an ingredient or product used to make up a mixed pack, preparation or infusion.		
+openEHR-EHR-CLUSTER.medication.v2	term	at0138	comment	CLUSTER > items/CLUSTER	This slot is intended to be used to add details about constituents of the medication or medication component, using nested instances of this archetype. This is not normally required other than where a mixture is being described.		
+openEHR-EHR-CLUSTER.medication.v2	term	at0139	text	CLUSTER > items/ELEMENT	Amount		
+openEHR-EHR-CLUSTER.medication.v2	term	at0139	description	CLUSTER > items/ELEMENT	The amount of medication or medication component.		
+openEHR-EHR-CLUSTER.medication.v2	term	at0139	comment	CLUSTER > items/ELEMENT	For example: '1 ml', '1.5 mg', '1000 ml'.		
+openEHR-EHR-CLUSTER.medication.v2	term	at0141	text	CLUSTER > items/CLUSTER	Structured details		
+openEHR-EHR-CLUSTER.medication.v2	term	at0141	description	CLUSTER > items/CLUSTER	Additional details about the medication or medication component.		
+openEHR-EHR-CLUSTER.medication.v2	term	at0141	comment	CLUSTER > items/CLUSTER	For example: detailed information about the drug class or intended routes, or additional expiry information.		
+openEHR-EHR-CLUSTER.medication.v2	term	at0142	text	CLUSTER > items/ELEMENT	Category		
+openEHR-EHR-CLUSTER.medication.v2	term	at0142	description	CLUSTER > items/ELEMENT	The category of the medication or medication component, with regard to manufacturing or preparation, and the number of ingredients.		
+openEHR-EHR-CLUSTER.medication.v2	term	at0142	comment	CLUSTER > items/ELEMENT	For example: 'Paracetamol/codeine' is a Multi-ingredient product, while 'Morphine 60 mg + Haloperidol 2 mg + Midazolam 5 mg' is an Ad-hoc mixture, whose composition is fully specified within the order.		
+openEHR-EHR-CLUSTER.medication.v2	term	at0143	text		Ad-hoc mixture		
+openEHR-EHR-CLUSTER.medication.v2	term	at0143	description		The medication or medication component is composed of a mixture of ingredients specified within the order. These are typically prepared by pharmacy or ward personnel to suit individual patients.		
+openEHR-EHR-CLUSTER.medication.v2	term	at0144	text		Multi-ingredient product		
+openEHR-EHR-CLUSTER.medication.v2	term	at0144	description		The medication or medication component consists of a number of active ingredients which are pre-combined into a single form such as a tablet, cream or powder by the manufacturer, for example Paracetamol/codeine.		
+openEHR-EHR-CLUSTER.medication.v2	term	at0145	text		Single-ingredient product		
+openEHR-EHR-CLUSTER.medication.v2	term	at0145	description		The medication or medication component is a manufactured product containing a single active ingredient.		
+openEHR-EHR-CLUSTER.medication.v2	term	at0146	text		Ingredient		
+openEHR-EHR-CLUSTER.medication.v2	term	at0146	description		The medication or medication component is an individual ingredient of the medication. This term is used when the archetype is nested within a parent instance of itself, to describe the individual ingredients of a medication.		
+openEHR-EHR-CLUSTER.medication.v2	term	at0148	text	CLUSTER > items/ELEMENT	Alternate amount		
+openEHR-EHR-CLUSTER.medication.v2	term	at0148	description	CLUSTER > items/ELEMENT	An equivalent representation of the amount of the medication or medication component.		
+openEHR-EHR-CLUSTER.medication.v2	term	at0148	comment	CLUSTER > items/ELEMENT	For example: for a medication with a strength of '5 mg/ml' and where the Amount is '1 ml', and the value recorded in this data element would be '5 mg'.		
+openEHR-EHR-CLUSTER.medication.v2	term	at0150	text	CLUSTER > items/ELEMENT	Batch ID		
+openEHR-EHR-CLUSTER.medication.v2	term	at0150	description	CLUSTER > items/ELEMENT	The identifier assigned to the production batch by the manufacturer during production.		
+openEHR-EHR-CLUSTER.medication.v2	term	at0151	text	CLUSTER > items/ELEMENT	Manufacturer		
+openEHR-EHR-CLUSTER.medication.v2	term	at0151	description	CLUSTER > items/ELEMENT	The manufacturer of the medication or medication component.		
+openEHR-EHR-CLUSTER.medication.v2	term	at0151	comment	CLUSTER > items/ELEMENT	For example: 'Abbott'.		
+openEHR-EHR-CLUSTER.medication.v2	term	at0152	text	CLUSTER > items/CLUSTER	Strength (presentation)		
+openEHR-EHR-CLUSTER.medication.v2	term	at0152	description	CLUSTER > items/CLUSTER	The strength of the medication or medication component, expressed as a ratio.		
+openEHR-EHR-CLUSTER.medication.v2	term	at0152	comment	CLUSTER > items/CLUSTER	In some cases, as for liquid or semisolid medications, the denominator of the strength ratio is a physical quantity, for example 2 mg/5 ml. In some of these cases the denominator also reflects the actual volume of the component: 5 ml in the previous example. In this case the 'Strength (concentration)' would be 0.4 mg/ml. In other cases, where the strength involves a denominator which is not a physical quantity, for example 4 mg/tablet, the denominator is expressed as a unitary value '1' with a unit of 'tablet'. This arrangement was chosen to align with the approach adopted by the ISO IDMP standard for medication catalogues. If the 'Strength (concentration)' element is used, this cluster becomes redundant.		
+openEHR-EHR-CLUSTER.medication.v2	term	at0153	text	CLUSTER > items/CLUSTER > items/ELEMENT	Strength numerator		
+openEHR-EHR-CLUSTER.medication.v2	term	at0153	description	CLUSTER > items/CLUSTER > items/ELEMENT	The numerator of the strength fraction.		
+openEHR-EHR-CLUSTER.medication.v2	term	at0153	comment	CLUSTER > items/CLUSTER > items/ELEMENT	For example: For a presentation strength of '300 µg/0.3 ml', the strength numerator is '300 µg'. For a presentation strength of '100 mg/tablet', the strength numerator value is '100 mg'.		
+openEHR-EHR-CLUSTER.medication.v2	term	at0157	text	CLUSTER > items/CLUSTER > items/ELEMENT	Strength denominator		
+openEHR-EHR-CLUSTER.medication.v2	term	at0157	description	CLUSTER > items/CLUSTER > items/ELEMENT	The denominator of the strength fraction.		
+openEHR-EHR-CLUSTER.medication.v2	term	at0157	comment	CLUSTER > items/CLUSTER > items/ELEMENT	For example: For a presentation strength of '300 µg/0.3 ml', the strength denominator value is '0.3 ml'. For a presentation strength of '100 mg/tablet', the strength denominator value is '1 tablet'.		
