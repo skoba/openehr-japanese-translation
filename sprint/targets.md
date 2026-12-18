@@ -43,6 +43,9 @@
 | 19 | openEHR-EHR-CLUSTER.therapeutic_direction.v1 | 治療指示 | published | 12 | 17 のスロット。dosage / timing を束ねる |
 | 20 | openEHR-EHR-CLUSTER.dosage.v2 | 用法 | published | 9 | 19 のスロット |
 | 21 | openEHR-EHR-CLUSTER.timing_daily.v1 | 服用タイミング（日内） | published | 15 | 20 のスロット。「1日3回毎食後」などの用法 |
+| 40 | openEHR-EHR-OBSERVATION.progress_note.v1 | 経過記録 | published 1.1.2 | 7 | 医療従事者の視点で書く叙述的な経過記録。2026-11-29 追加（Issue #96。対象に入っていなかったので、進行中のスプリント C に含める）。処方系の 4 本とは独立 |
+| 41 | openEHR-EHR-COMPOSITION.progress_note.v0 | 経過記録 | in_development 0.0.1-alpha（DRAFT） | 1 | 経過記録の文書（COMPOSITION）。2026-11-29 追加（Issue #98）。v0 なので改版リスクあり |
+| 42 | openEHR-EHR-SECTION.soap.v0 | SOAP 見出し | in_development 0.0.1-alpha（DRAFT） | 5 | SOAP 形式の節見出し。2026-11-29 追加（Issue #99）。v0 なので改版リスクあり |
 
 ## D. 検査結果報告書と JAMI チュートリアルのデモ帳票
 

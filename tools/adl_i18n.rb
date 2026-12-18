@@ -49,7 +49,9 @@ module AdlI18n
   # `source` (provenance such as "openEHR, FHIR, DAM") is copied into every language
   # block on CKM (de/sv/ca/es/fr do), so it is carried through extract/inject/check
   # like a term field; scaffold_fill.rb pre-fills it verbatim (not translated).
-  TERM_FIELDS = %w[text description comment source].freeze
+  # `hl7v2_mapping` / `fhir_mapping` (e.g. "OBX.5", "Observation.code" in
+  # CLUSTER.laboratory_test_analyte.v1) are handled the same way: copied verbatim.
+  TERM_FIELDS = %w[text description comment source hl7v2_mapping fhir_mapping].freeze
 
   module_function
 

@@ -1,0 +1,19 @@
+archetype	section	code	field	context	source	target	note
+openEHR-EHR-SECTION.soap.v0	description	-	purpose		To provide a framework and design guidance for consistent modelling of SOAP content within a template representing problem-oriented clinical notes.		
+openEHR-EHR-SECTION.soap.v0	description	-	use		Use to provide a framework and design guidance for consistent modelling of SOAP(E) content within a template representing problem-oriented clinical notes.		
+openEHR-EHR-SECTION.soap.v0	description	-	keywords		subjective | objective | assessment | plan | education | problem | oriented		
+openEHR-EHR-SECTION.soap.v0	description	-	copyright		© openEHR Foundation		
+openEHR-EHR-SECTION.soap.v0	term	at0000	text	SECTION	SOAP headings		
+openEHR-EHR-SECTION.soap.v0	term	at0000	description	SECTION	Acronym for a group of headings used to aid recording of consistent, problem-oriented notes in a patient's health record.		
+openEHR-EHR-SECTION.soap.v0	term	at0001	text	SECTION > items/SECTION	Subjective (S)		
+openEHR-EHR-SECTION.soap.v0	term	at0001	description	SECTION > items/SECTION	The subjective component, usually focused on the presenting complaint, history of present illness, relevant medical history and review of system.		
+openEHR-EHR-SECTION.soap.v0	term	at0001	comment	SECTION > items/SECTION	For example: EVALUATION.reason_for_encounter and OBSERVATION.story.		
+openEHR-EHR-SECTION.soap.v0	term	at0002	text	SECTION > items/SECTION	Objective (O)		
+openEHR-EHR-SECTION.soap.v0	term	at0002	description	SECTION > items/SECTION	The objective component, usually focused on observations, measurements, examination findings and diagnostic test results.		
+openEHR-EHR-SECTION.soap.v0	term	at0002	comment	SECTION > items/SECTION	For example: OBSERVATION.exam, OBSERVATION.blood_pressure and OBSERVATION.laboratory_test_result.		
+openEHR-EHR-SECTION.soap.v0	term	at0003	text	SECTION > items/SECTION	Assessment (A)		
+openEHR-EHR-SECTION.soap.v0	term	at0003	description	SECTION > items/SECTION	The assessment component, usually focused on conclusions and synopses about progress or change.		
+openEHR-EHR-SECTION.soap.v0	term	at0003	comment	SECTION > items/SECTION	For example: EVALUATION.differential_diagnoses, EVALUATION.problem_diagnosis, and EVALUATION.clinical_synopsis.		
+openEHR-EHR-SECTION.soap.v0	term	at0004	text	SECTION > items/SECTION	Plan (P)		
+openEHR-EHR-SECTION.soap.v0	term	at0004	description	SECTION > items/SECTION	The plan component, usually focused on future investigations and treatment, goals of therapy and monitoring.		
+openEHR-EHR-SECTION.soap.v0	term	at0004	comment	SECTION > items/SECTION	For example: INSTRUCTION.service_request, INSTRUCTION.medication_order, and INSTRUCTION.health_education_request.		
