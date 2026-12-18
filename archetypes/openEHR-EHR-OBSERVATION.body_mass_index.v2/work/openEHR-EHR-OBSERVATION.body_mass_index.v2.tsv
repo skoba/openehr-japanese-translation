@@ -1,0 +1,40 @@
+archetype	section	code	field	context	source	target	note
+openEHR-EHR-OBSERVATION.body_mass_index.v2	description	-	purpose		To record the Body Mass Index (BMI) of an individual.		
+openEHR-EHR-OBSERVATION.body_mass_index.v2	description	-	use		Use to record the Body Mass Index of both adults and children.\n\nUse to enter the Body Mass Index either manually (ie calculated and directly entered by the clinician), or automatically (ie calculation and entry is done automatically by a software application, based on separate height and weight measurements).\n\nFormulas: Body Mass Index is commonly calculated as weight (kg) / [height (m) squared]. This is the assumed formula unless otherwise specified in the Formula element within Protocol. Alternatively estimate Body Mass Index using pounds and inches: weight (lb) / [height (in) squared] x 703 (with ounces (oz) and fractions changed to decimal values).\n\nIn some situations the Body Mass Index formula is corrected eg for use in amputees - this specific formula can be recorded as part of the protocol. Alternatively the common Body Mass Index calculation can be used with amputees and similar injuries or disabilities if using adjusted height and/or adjusted weight, as appropriate, rather than actual height and weight. See openEHR-EHR-OBSERVATION.height-adjusted and openEHR-EHR-OBSERVATION.body_weight-adjusted.\n\nSee WHO reference re adjusting height/length for Body Mass Index in paediatrics. \n\nIn children and teens, BMI needs to be assessed using age-related reference charts.		
+openEHR-EHR-OBSERVATION.body_mass_index.v2	description	-	misuse		Not intended to record information regarding Body Mass Index percentiles - use the OBSERVATION.child_growth archetype for this purpose.		
+openEHR-EHR-OBSERVATION.body_mass_index.v2	description	-	keywords		obesity | index | body mass | BMI | anorexia | Quetelet | malnutrition | failure to thrive | bulimia		
+openEHR-EHR-OBSERVATION.body_mass_index.v2	description	-	copyright		© openEHR Foundation		
+openEHR-EHR-OBSERVATION.body_mass_index.v2	term	at0000	text	OBSERVATION	Body Mass Index (BMI)		
+openEHR-EHR-OBSERVATION.body_mass_index.v2	term	at0000	description	OBSERVATION	Calculated measurement which compares a person's weight and height.		
+openEHR-EHR-OBSERVATION.body_mass_index.v2	term	at0000	comment	OBSERVATION	Body Mass Index is a calculated ratio describing how an individual's body weight relates to the weight that is regarded as normal, or desirable, for the individual's height.		
+openEHR-EHR-OBSERVATION.body_mass_index.v2	term	at0001	text	OBSERVATION > data/HISTORY	history		
+openEHR-EHR-OBSERVATION.body_mass_index.v2	term	at0001	description	OBSERVATION > data/HISTORY	@ internal @		
+openEHR-EHR-OBSERVATION.body_mass_index.v2	term	at0002	text	OBSERVATION > data/HISTORY > events/EVENT	Any event		
+openEHR-EHR-OBSERVATION.body_mass_index.v2	term	at0002	description	OBSERVATION > data/HISTORY > events/EVENT	Default, unspecified point in time or interval event which may be explicitly defined in a template or at run-time.		
+openEHR-EHR-OBSERVATION.body_mass_index.v2	term	at0003	text	OBSERVATION > data/HISTORY > events/EVENT > data/ITEM_TREE	Single		
+openEHR-EHR-OBSERVATION.body_mass_index.v2	term	at0003	description	OBSERVATION > data/HISTORY > events/EVENT > data/ITEM_TREE	@ internal @		
+openEHR-EHR-OBSERVATION.body_mass_index.v2	term	at0004	text	OBSERVATION > data/HISTORY > events/EVENT > data/ITEM_TREE > items/ELEMENT	Body mass index		
+openEHR-EHR-OBSERVATION.body_mass_index.v2	term	at0004	description	OBSERVATION > data/HISTORY > events/EVENT > data/ITEM_TREE > items/ELEMENT	Index describing ratio of weight to height.		
+openEHR-EHR-OBSERVATION.body_mass_index.v2	term	at0005	text	OBSERVATION > protocol/ITEM_TREE	Tree		
+openEHR-EHR-OBSERVATION.body_mass_index.v2	term	at0005	description	OBSERVATION > protocol/ITEM_TREE	@ internal @		
+openEHR-EHR-OBSERVATION.body_mass_index.v2	term	at0006	text	OBSERVATION > protocol/ITEM_TREE > items/ELEMENT	Method		
+openEHR-EHR-OBSERVATION.body_mass_index.v2	term	at0006	description	OBSERVATION > protocol/ITEM_TREE > items/ELEMENT	The method of entering the body mass index.		
+openEHR-EHR-OBSERVATION.body_mass_index.v2	term	at0007	text		Automatic entry		
+openEHR-EHR-OBSERVATION.body_mass_index.v2	term	at0007	description		Body Mass Index calculated and entered automatically without user intervention.		
+openEHR-EHR-OBSERVATION.body_mass_index.v2	term	at0008	text		Direct entry		
+openEHR-EHR-OBSERVATION.body_mass_index.v2	term	at0008	description		Body Mass Index calculated and entered directly by user.		
+openEHR-EHR-OBSERVATION.body_mass_index.v2	term	at0010	text	OBSERVATION > protocol/ITEM_TREE > items/ELEMENT	Formula		
+openEHR-EHR-OBSERVATION.body_mass_index.v2	term	at0010	description	OBSERVATION > protocol/ITEM_TREE > items/ELEMENT	Formula used to derive the body mass index.		
+openEHR-EHR-OBSERVATION.body_mass_index.v2	term	at0011	text	OBSERVATION > data/HISTORY > events/EVENT > state/ITEM_TREE > items/ELEMENT	Confounding factors		
+openEHR-EHR-OBSERVATION.body_mass_index.v2	term	at0011	description	OBSERVATION > data/HISTORY > events/EVENT > state/ITEM_TREE > items/ELEMENT	Narrative description of any issues or factors that may impact on the calculation.		
+openEHR-EHR-OBSERVATION.body_mass_index.v2	term	at0011	comment	OBSERVATION > data/HISTORY > events/EVENT > state/ITEM_TREE > items/ELEMENT	For example: the calculation was made using adjusted weight or height.		
+openEHR-EHR-OBSERVATION.body_mass_index.v2	term	at0012	text	OBSERVATION > data/HISTORY > events/EVENT > data/ITEM_TREE > items/ELEMENT	Comment		
+openEHR-EHR-OBSERVATION.body_mass_index.v2	term	at0012	description	OBSERVATION > data/HISTORY > events/EVENT > data/ITEM_TREE > items/ELEMENT	Additional narrative about the calculation, not captured in other fields.		
+openEHR-EHR-OBSERVATION.body_mass_index.v2	term	at0013	text	OBSERVATION > data/HISTORY > events/EVENT > data/ITEM_TREE > items/ELEMENT	Clinical interpretation		
+openEHR-EHR-OBSERVATION.body_mass_index.v2	term	at0013	description	OBSERVATION > data/HISTORY > events/EVENT > data/ITEM_TREE > items/ELEMENT	Single word, phrase or brief description that represents the clinical meaning and significance of the body mass index.		
+openEHR-EHR-OBSERVATION.body_mass_index.v2	term	at0013	comment	OBSERVATION > data/HISTORY > events/EVENT > data/ITEM_TREE > items/ELEMENT	For example: underweight, normal, overweight or obese.		
+openEHR-EHR-OBSERVATION.body_mass_index.v2	term	at0014	text	OBSERVATION > data/HISTORY > events/EVENT > state/ITEM_TREE	Tree		
+openEHR-EHR-OBSERVATION.body_mass_index.v2	term	at0014	description	OBSERVATION > data/HISTORY > events/EVENT > state/ITEM_TREE	@ internal @		
+openEHR-EHR-OBSERVATION.body_mass_index.v2	term	at0015	text	OBSERVATION > protocol/ITEM_TREE > items/CLUSTER	Extension		
+openEHR-EHR-OBSERVATION.body_mass_index.v2	term	at0015	description	OBSERVATION > protocol/ITEM_TREE > items/CLUSTER	Additional information required to capture local context or to align with other reference models/formalisms.		
+openEHR-EHR-OBSERVATION.body_mass_index.v2	term	at0015	comment	OBSERVATION > protocol/ITEM_TREE > items/CLUSTER	For example: Local hospital departmental infomation or additional metadata to align with FHIR or CIMI equivalents.		

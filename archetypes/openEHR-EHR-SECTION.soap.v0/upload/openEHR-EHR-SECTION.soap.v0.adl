@@ -1,0 +1,126 @@
+﻿archetype (adl_version=1.4; uid=c4ef831a-deaa-3968-97d9-fb3744e9394e)
+	openEHR-EHR-SECTION.soap.v0
+
+concept
+	[at0000]	-- SOAP headings
+language
+	original_language = <[ISO_639-1::en]>
+	translations = <
+		["ja"] = <
+			language = <[ISO_639-1::ja]>
+			author = <
+				["name"] = <"Shinji KOBAYASHI">
+				["organisation"] = <"NPO openEHR Japan">
+				["email"] = <"skoba@moss.gr.jp">
+			>
+		>
+	>
+description
+	original_author = <
+		["name"] = <"Heather Leslie">
+		["organisation"] = <"Atomica Informatics">
+		["email"] = <"heather.leslie@atomicainformatics.com">
+		["date"] = <"2020-10-28">
+	>
+	details = <
+		["en"] = <
+			language = <[ISO_639-1::en]>
+			purpose = <"To provide a framework and design guidance for consistent modelling of SOAP content within a template representing problem-oriented clinical notes.">
+			use = <"Use to provide a framework and design guidance for consistent modelling of SOAP(E) content within a template representing problem-oriented clinical notes.">
+			keywords = <"subjective", "objective", "assessment", "plan", "education", "problem", "oriented">
+			misuse = <"">
+			copyright = <"© openEHR Foundation">
+		>
+		["ja"] = <
+			language = <[ISO_639-1::ja]>
+			purpose = <"問題指向型の診療記録を表すテンプレート内で、SOAP の内容を一貫してモデル化するための枠組みと設計上の指針を示すため。">
+			use = <"問題指向型の診療記録を表すテンプレート内で、SOAP(E) の内容を一貫してモデル化するための枠組みと設計上の指針を示すために用いる。">
+			keywords = <"主観的", "客観的", "評価", "計画", "教育", "問題", "指向", "SOAP", "問題指向型診療記録", "POMR">
+			copyright = <"© openEHR Foundation">
+		>
+	>
+	lifecycle_state = <"in_development">
+	other_contributors = <"Ian McNicoll, freshEHR Clinical Informatics, United Kingdom", "Sam Heard, Ocean Informatics, Australia">
+	other_details = <
+		["licence"] = <"This work is licensed under the Creative Commons Attribution-ShareAlike 4.0 International License. To view a copy of this license, visit http://creativecommons.org/licenses/by-sa/4.0/.">
+		["custodian_organisation"] = <"openEHR Foundation">
+		["references"] = <"Weed LL. Medical records that guide and teach. N Engl J Med. 1968 Mar 14;278(11):593-600. doi: 10.1056/NEJM196803142781105. PMID: 5637758.
+
+Weed LL. Medical records, medical education and patient care. Press of the Case Western Reserve University, 1970.">
+		["original_namespace"] = <"org.openehr">
+		["original_publisher"] = <"openEHR Foundation">
+		["custodian_namespace"] = <"org.openehr">
+		["MD5-CAM-1.0.1"] = <"784DACCF65D07D9E332C1C016A8BAA80">
+		["build_uid"] = <"8cdebbf5-1edc-408c-93d9-57aca0bfafc1">
+		["revision"] = <"0.0.1-alpha">
+	>
+
+definition
+	SECTION[at0000] matches {    -- SOAP headings
+		items cardinality matches {0..*; unordered} matches {
+			SECTION[at0001] occurrences matches {0..1} matches {*}    -- Subjective (S)
+			SECTION[at0002] occurrences matches {0..1} matches {*}    -- Objective (O)
+			SECTION[at0003] occurrences matches {0..1} matches {*}    -- Assessment (A)
+			SECTION[at0004] occurrences matches {0..1} matches {*}    -- Plan (P)
+		}
+	}
+
+ontology
+	term_definitions = <
+		["en"] = <
+			items = <
+				["at0000"] = <
+					text = <"SOAP headings">
+					description = <"Acronym for a group of headings used to aid recording of consistent, problem-oriented notes in a patient's health record.">
+				>
+				["at0001"] = <
+					text = <"Subjective (S)">
+					description = <"The subjective component, usually focused on the presenting complaint, history of present illness, relevant medical history and review of system.">
+					comment = <"For example: EVALUATION.reason_for_encounter and OBSERVATION.story.">
+				>
+				["at0002"] = <
+					text = <"Objective (O)">
+					description = <"The objective component, usually focused on observations, measurements, examination findings and diagnostic test results.">
+					comment = <"For example: OBSERVATION.exam, OBSERVATION.blood_pressure and OBSERVATION.laboratory_test_result.">
+				>
+				["at0003"] = <
+					text = <"Assessment (A)">
+					description = <"The assessment component, usually focused on conclusions and synopses about progress or change.">
+					comment = <"For example: EVALUATION.differential_diagnoses, EVALUATION.problem_diagnosis, and EVALUATION.clinical_synopsis.">
+				>
+				["at0004"] = <
+					text = <"Plan (P)">
+					description = <"The plan component, usually focused on future investigations and treatment, goals of therapy and monitoring.">
+					comment = <"For example: INSTRUCTION.service_request, INSTRUCTION.medication_order, and INSTRUCTION.health_education_request.">
+				>
+			>
+		>
+		["ja"] = <
+			items = <
+				["at0000"] = <
+					text = <"SOAP 見出し">
+					description = <"患者の健康記録に、一貫した問題指向型の記録を残すための見出し群を表す頭字語。">
+				>
+				["at0001"] = <
+					text = <"主観的情報（S）">
+					description = <"主観的情報の部分。通常は、主訴、現病歴、関連する既往歴、系統別レビューを中心に記録する。">
+					comment = <"例：EVALUATION.reason_for_encounter、OBSERVATION.story。">
+				>
+				["at0002"] = <
+					text = <"客観的情報（O）">
+					description = <"客観的情報の部分。通常は、観察、測定値、診察所見、診断検査の結果を中心に記録する。">
+					comment = <"例：OBSERVATION.exam、OBSERVATION.blood_pressure、OBSERVATION.laboratory_test_result。">
+				>
+				["at0003"] = <
+					text = <"評価（A）">
+					description = <"評価の部分。通常は、経過や変化に関する結論と要約を中心に記録する。">
+					comment = <"例：EVALUATION.differential_diagnoses、EVALUATION.problem_diagnosis、EVALUATION.clinical_synopsis。">
+				>
+				["at0004"] = <
+					text = <"計画（P）">
+					description = <"計画の部分。通常は、今後の検査と治療、治療目標、モニタリングを中心に記録する。">
+					comment = <"例：INSTRUCTION.service_request、INSTRUCTION.medication_order、INSTRUCTION.health_education_request。">
+				>
+			>
+		>
+	>

@@ -1,0 +1,46 @@
+archetype	section	code	field	context	source	target	note
+openEHR-EHR-CLUSTER.timing_daily.v1	description	-	purpose		To record structured information about the intended timing of a therapeutic or diagnostic activity within any 24 hour period.		
+openEHR-EHR-CLUSTER.timing_daily.v1	description	-	use		Use to record structured information about the intended timing of a therapeutic or diagnostic activity within any 24 hour period.\n\nThis archetype is designed to be used within the 'Timing' SLOT within the CLUSTER.dosage archetype, but can also be used in other CLUSTER and ENTRY class archetypes where clinically appropriate.		
+openEHR-EHR-CLUSTER.timing_daily.v1	description	-	misuse		Not to be used for recording timing details over periods longer than a single 24 hour period. Use the CLUSTER.timing_repetition archetype for this purpose.		
+openEHR-EHR-CLUSTER.timing_daily.v1	description	-	keywords		timing | administration | dosing | frequency | interval | order | recommendation | schedule | per day		
+openEHR-EHR-CLUSTER.timing_daily.v1	description	-	copyright		© openEHR Foundation		
+openEHR-EHR-CLUSTER.timing_daily.v1	term	at0000	text	CLUSTER	Timing - daily		
+openEHR-EHR-CLUSTER.timing_daily.v1	term	at0000	description	CLUSTER	Structured information about the intended timing of a therapeutic or diagnostic activity within any 24 hour period.		
+openEHR-EHR-CLUSTER.timing_daily.v1	term	at0003	text	CLUSTER > items/ELEMENT	Frequency		
+openEHR-EHR-CLUSTER.timing_daily.v1	term	at0003	description	CLUSTER > items/ELEMENT	The frequency as number of times per time period that the activity is to take place.		
+openEHR-EHR-CLUSTER.timing_daily.v1	term	at0003	comment	CLUSTER > items/ELEMENT	For example: \"4 times per day\" or \"3 to 4 times per hour\".		
+openEHR-EHR-CLUSTER.timing_daily.v1	term	at0004	text	CLUSTER > items/ELEMENT	Specific time		
+openEHR-EHR-CLUSTER.timing_daily.v1	term	at0004	description	CLUSTER > items/ELEMENT	A specific time or interval of time when the activity should occur.		
+openEHR-EHR-CLUSTER.timing_daily.v1	term	at0004	comment	CLUSTER > items/ELEMENT	For example: \"08:00\" or \"15:00-16:00\".		
+openEHR-EHR-CLUSTER.timing_daily.v1	term	at0014	text	CLUSTER > items/ELEMENT	Interval		
+openEHR-EHR-CLUSTER.timing_daily.v1	term	at0014	description	CLUSTER > items/ELEMENT	The time interval or minimum and maximum range of an interval between each scheduled activity.		
+openEHR-EHR-CLUSTER.timing_daily.v1	term	at0014	comment	CLUSTER > items/ELEMENT	For example: \"Every 4 hours\" or \"Every 4 to 6 hours\".		
+openEHR-EHR-CLUSTER.timing_daily.v1	term	at0023	text	CLUSTER > items/ELEMENT	Exact timing critical?		
+openEHR-EHR-CLUSTER.timing_daily.v1	term	at0023	description	CLUSTER > items/ELEMENT	Is exact timing of the activity critical to effectiveness, or patient safety or wellbeing?		
+openEHR-EHR-CLUSTER.timing_daily.v1	term	at0023	comment	CLUSTER > items/ELEMENT	For example when administering antiparkinson medications.		
+openEHR-EHR-CLUSTER.timing_daily.v1	term	at0024	text	CLUSTER > items/ELEMENT	As required		
+openEHR-EHR-CLUSTER.timing_daily.v1	term	at0024	description	CLUSTER > items/ELEMENT	Record as True if the activity should only occur when the \"'As required' criterion\" is met.		
+openEHR-EHR-CLUSTER.timing_daily.v1	term	at0024	comment	CLUSTER > items/ELEMENT	Termed 'PRN' (\"pro re nata\", latin: \"as the situation arises\") or 'PN' (\"per necessare\", latin: \"when required\") in some cultures.		
+openEHR-EHR-CLUSTER.timing_daily.v1	term	at0025	text	CLUSTER > items/ELEMENT	'As required' criterion		
+openEHR-EHR-CLUSTER.timing_daily.v1	term	at0025	description	CLUSTER > items/ELEMENT	The condition which triggers an 'As required' activity.		
+openEHR-EHR-CLUSTER.timing_daily.v1	term	at0025	comment	CLUSTER > items/ELEMENT	For example: \"for pain\".		
+openEHR-EHR-CLUSTER.timing_daily.v1	term	at0026	text	CLUSTER > items/CLUSTER > items/ELEMENT	Event name		
+openEHR-EHR-CLUSTER.timing_daily.v1	term	at0026	description	CLUSTER > items/CLUSTER > items/ELEMENT	The name of the event that triggers the activity to take place.		
+openEHR-EHR-CLUSTER.timing_daily.v1	term	at0026	comment	CLUSTER > items/CLUSTER > items/ELEMENT	For example: \"Before each meal\", \"at bedtime\", \"in the morning\". It is understood that these event names may not equate to the same exact times in different cultures. Coding with a terminology, for example HL7 FHIR Named events, is recommended where appropriate.		
+openEHR-EHR-CLUSTER.timing_daily.v1	term	at0027	text	CLUSTER > items/ELEMENT	Timing description		
+openEHR-EHR-CLUSTER.timing_daily.v1	term	at0027	description	CLUSTER > items/ELEMENT	Text description of the daily timing. This element is intended to allow implementers to use the structures for different timings without necessarily specifying the timings in a structured way.		
+openEHR-EHR-CLUSTER.timing_daily.v1	term	at0027	comment	CLUSTER > items/ELEMENT	For example: \"Take morning and evening\".		
+openEHR-EHR-CLUSTER.timing_daily.v1	term	at0035	text	CLUSTER > items/CLUSTER	On / off cycle		
+openEHR-EHR-CLUSTER.timing_daily.v1	term	at0035	description	CLUSTER > items/CLUSTER	A cycle of activity where an on-off pattern is required.		
+openEHR-EHR-CLUSTER.timing_daily.v1	term	at0035	comment	CLUSTER > items/CLUSTER	For example: \"Apply an ice pack on for 20 minutes, off for an hour, repeat\".		
+openEHR-EHR-CLUSTER.timing_daily.v1	term	at0036	text	CLUSTER > items/CLUSTER > items/ELEMENT	On		
+openEHR-EHR-CLUSTER.timing_daily.v1	term	at0036	description	CLUSTER > items/CLUSTER > items/ELEMENT	The period of time for which the activity should take place.		
+openEHR-EHR-CLUSTER.timing_daily.v1	term	at0037	text	CLUSTER > items/CLUSTER > items/ELEMENT	Off		
+openEHR-EHR-CLUSTER.timing_daily.v1	term	at0037	description	CLUSTER > items/CLUSTER > items/ELEMENT	The period of time for which the activity should NOT take place.		
+openEHR-EHR-CLUSTER.timing_daily.v1	term	at0038	text	CLUSTER > items/CLUSTER > items/ELEMENT	Repetitions		
+openEHR-EHR-CLUSTER.timing_daily.v1	term	at0038	description	CLUSTER > items/CLUSTER > items/ELEMENT	The number of repetitions of the on/off cycle.		
+openEHR-EHR-CLUSTER.timing_daily.v1	term	at0039	text	CLUSTER > items/CLUSTER	Specific event		
+openEHR-EHR-CLUSTER.timing_daily.v1	term	at0039	description	CLUSTER > items/CLUSTER	A specific, named time event that the activity should occur in relation to.		
+openEHR-EHR-CLUSTER.timing_daily.v1	term	at0040	text	CLUSTER > items/CLUSTER > items/ELEMENT	Time offset		
+openEHR-EHR-CLUSTER.timing_daily.v1	term	at0040	description	CLUSTER > items/CLUSTER > items/ELEMENT	The period of time before or after the named event when the activity should take place. Negative durations can be used to signify that the activity should take place before the event.		
+openEHR-EHR-CLUSTER.timing_daily.v1	term	at0040	comment	CLUSTER > items/CLUSTER > items/ELEMENT	For example: '30 minutes after meal = meal + 30 minutes', '2 hours before bedtime = bedtime -2 hours'.		
