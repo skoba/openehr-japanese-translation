@@ -59,3 +59,4 @@
 - 2026-12-18：スプリント D の順 1〜6 に着手。COMPOSITION.encounter.v1（1.0.12、Issue #83）を翻訳。problem_list.v2（#84）は PR #109 があるので飛ばした。校正はスプリント D の残りを訳し切ってからまとめて行う。
 - 2026-12-18：COMPOSITION.report.v1（1.3.1、Issue #82）を翻訳。
 - 2026-12-18：COMPOSITION.report-result.v1（1.1.0、Issue #81）を翻訳。親 report.v1 から継承したノードは report.v1 と同じ訳にした（report.v1 の校正で訳を変えたら report-result.v1 にも波及させる）。
+- 2026-12-18：OBSERVATION.height.v2（2.1.1、Issue #85）を翻訳。内部ノード名 history / Simple / List は英字のまま。

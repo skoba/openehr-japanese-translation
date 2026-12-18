@@ -626,6 +626,16 @@
 | stand-alone test / group of related results | 単独の検査 / 関連する一群の結果 | COMPOSITION.report-result.v1 use |
 | ECG result / audiogram hearing assessment | 心電図の結果 / オージオグラムによる聴力評価 | COMPOSITION.report-result.v1 use。要確認（他候補: 聴力検査（オージオグラム）） |
 | consultation note / emergency consultation / Glasgow coma scale | 診察記録 / 救急診察 / グラスゴー・コーマ・スケール | COMPOSITION.report-result.v1 misuse。clinical consultation＝診察 に従う。要確認（他候補: GCS） |
+| height / body length (length) | 身長 / 身長（臥位） | OBSERVATION.height.v2（2.1.1）。要確認（他候補: 体長）。height or body length＝身長（立位または臥位）。日本語では乳児の臥位での測定値も「身長」と呼ぶ。birth length＝出生時身長 |
+| crown of head to sole of foot | 頭頂から足底まで | OBSERVATION.height.v2 purpose / at0000 / at0004 |
+| measured / approximated (approximation) | 実測値 / 概算値 | OBSERVATION.height.v2 purpose / use。要確認（他候補: 推定値） |
+| adjusted height / adjusted weight | 補正身長 / 補正体重 | OBSERVATION.height.v2 misuse、body_mass_index.v2 use。要確認（他候補: 調整身長 / 調整体重） |
+| growth or loss of height / growth velocity / shrinkage | 身長の伸びや短縮 / 成長速度 / 身長の縮み | OBSERVATION.height.v2 use / misuse / keywords |
+| interval event / mathematical function | 期間イベント / 数学関数 | OBSERVATION.height.v2 use。Any event の description（時点または期間のイベント）に合わせる |
+| Position (state) / Standing / Lying | 体位 / 立位 / 臥位 | OBSERVATION.height.v2 at0014 / at0016 / at0020。blood_pressure.v2 の既存 ja に合わせる |
+| Birth (event) | 出生時 | OBSERVATION.height.v2 at0021。要確認（他候補: 生下時。body_weight.v2 の既存 ja は「生下時」） |
+| contractures / amputation / uncooperative child | 拘縮 / 切断 / 協力が得られない小児 | OBSERVATION.height.v2 misuse / at0019 comment / use |
+| Narrative description of any issues or factors that may impact on the measurement | 測定に影響する可能性のある問題や要因についての叙述的な説明 | Confounding factors の description の定型（height.v2 at0019、body_mass_index.v2 at0011） |
 
 ## アーキタイプ別の確定訳（概念名）
 
@@ -670,3 +680,4 @@
 | openEHR-EHR-COMPOSITION.encounter.v1 (1.0.12) | 診察 | Issue #83。encounter＝診察（用語集どおり）。at0002 Extension。要確認 4 行は未校正 |
 | openEHR-EHR-COMPOSITION.report.v1 (1.3.1) | 報告書 | Issue #82。report (document)＝報告書（用語集どおり）。report-result.v1 の特殊化元。at0002 報告書 ID、at0005 状態、at0007 コメント。要確認 6 行は未校正 |
 | openEHR-EHR-COMPOSITION.report-result.v1 (1.1.0) | 結果報告書 | Issue #81。report.v1 の特殊化（at0000.1）。親から継承したノード（at0000 報告書、at0002 報告書 ID、at0005 状態、at0007 コメント）は report.v1 と同じ訳。要確認 4 行は未校正 |
+| openEHR-EHR-OBSERVATION.height.v2 (2.1.1) | 身長（立位/臥位） | Issue #85。要確認（他候補: 身長/体長、身長）。at0004 身長（立位/臥位）、at0014 体位（at0016 立位、at0020 臥位）、at0019 交絡因子、at0018 コメント、at0011 機器、at0021 出生時。要確認 10 行は未校正 |
