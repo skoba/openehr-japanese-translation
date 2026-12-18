@@ -18,6 +18,7 @@
 - スプリント B（2026-09-20〜）の着手順は docs/sprint-B.md。差分翻訳 3 本 → social_summary → adverse_reaction_risk → anatomical_location（#38、Issue #59）→ adverse_reaction_event → medication_order（#17、Issue #66。C 群から前倒し）→ infectious_disease_summary（v0）。family_history.v2 は保留のまま。
 - スプリント C（2026-11-28〜）の着手順は docs/sprint-C.md。medication.v2（#67）→ therapeutic_direction.v1（#68）→ dosage.v2（#69）→ timing_daily.v1（#70）。校正は 4 本を訳し切ってから medication_order.v3（要確認 24 行）と合わせてまとめて行う（2026-11-29 決定。細かい差異のたびに校正しない）。
 - スプリント D（2026-10-13〜）の着手順は docs/sprint-D.md。11 月の JAMI チュートリアルのデモ帳票向けに、encounter → problem_list → report → report-result → height → body_mass_index → laboratory_test_result → laboratory_test_analyte → specimen（Issue #78〜#86）。検査 3 本は用語の事前決定を済ませてから。
+- スプリント E（2026-12-18〜）の着手順は docs/sprint-E.md。12 月公開の基本セット向けに、respiration → pulse_oximetry → pulse（Issue #116〜#118）。用語の事前決定は sprint-E.md の候補をそのまま採用し、要確認で残す。
 - jp_referral の「現在の処方」は INSTRUCTION.medication_order.v3 を最小構成（Medication item、Overall directions description、Specific directions description、Order start date/time、Clinical indication、Comment の 6 ノード）で使う。構造化用法（#18〜#21）は後から任意ノードとして足す（2026-09-25）。
 
 ## status.tsv と CKM の審査状態
@@ -62,3 +63,4 @@
 - 2026-12-18：OBSERVATION.height.v2（2.1.1、Issue #85）を翻訳。内部ノード名 history / Simple / List は英字のまま。
 - 2026-12-18：OBSERVATION.body_mass_index.v2（2.1.0、Issue #86）を翻訳。スプリント D の順 1〜6 は、PR #108 / #109 がある problem_list.v2 を除いて訳了（PR #110〜#114、積み上げ）。校正はスプリント D の全 PR（#104〜#106、#108〜#114）をまとめて行う。
 - 2026-12-18：COMPOSITION.encounter.v1 を校正（小林）。interaction＝対話（「やり取り」から変更）、face-to-face or remote interaction＝直接の対話でも、遠隔での対話でもよい、medication summary＝処方要約。ケア対象者・ケアイベントは難しいがそのままとする。要確認 4 行は確定。
+- 2026-12-18：スプリント E 開始（docs/sprint-E.md、Issue #116〜#118）。E 群 3 本（pulse 2.0.9 / respiration 2.0.12 / pulse_oximetry 1.1.6）の CKM 版を再取得、変更なし。着手順は respiration → pulse_oximetry → pulse。今後は 1 日 1 本以上のペースで翻訳を進める（小林の方針）。
