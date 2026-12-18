@@ -610,12 +610,13 @@
 | venepuncture / resection / needle biopsy / staining / fixation | 静脈穿刺 / 切除 / 針生検 / 染色 / 固定 | specimen.v1 |
 | vacuum vial / tissue cassette / histology slide / paraffin wax block / transport medium / preservative | 真空採血管 / 組織カセット / 組織スライド標本 / パラフィンブロック / 輸送培地 / 保存剤 | specimen.v1 |
 | biohazard / nerve agent | バイオハザード / 神経剤 | specimen.v1 at0005 |
-| interaction, contact or care event | やり取り、受診、またはケアイベント | COMPOSITION.encounter.v1（1.0.12）purpose / use / at0000。要確認（他候補: 接触、ケア事象）。contact＝受診 に従う |
-| generic document-level container / document level details | 文書レベルの汎用コンテナ / 文書レベルの詳細情報 | COMPOSITION.encounter.v1 use / purpose。要確認（他候補: 汎用の文書コンテナ） |
-| modality (of contact) | 実施形態 | COMPOSITION.encounter.v1 use。対面・電話・電子的な媒体の別。要確認（他候補: 様式）。media_file の modality＝撮影法 とは別 |
+| interaction, contact or care event | 対話、受診、またはケアイベント | COMPOSITION.encounter.v1（1.0.12）purpose / use / at0000。校正 2026-12-18 で確定（「やり取り」→「対話」。ケアイベントはそのまま）。contact＝受診 に従う |
+| generic document-level container / document level details | 文書レベルの汎用コンテナ / 文書レベルの詳細情報 | COMPOSITION.encounter.v1 use / purpose。校正 2026-12-18 で確定 |
+| modality (of contact) | 実施形態 | COMPOSITION.encounter.v1 use。対面・電話・電子的な媒体の別。校正 2026-12-18 で確定。media_file の modality＝撮影法 とは別 |
 | Sections/Content component / Context component | Sections/Content コンポーネント / Context コンポーネント | COMPOSITION の構成要素名として英字のまま。The main Sections/Content component has been deliberately left unconstrained＝主要部である Sections/Content コンポーネントには、意図的に制約を設けていない（COMPOSITION 系の定型） |
-| clinic visit / nursing observation / telemedicine consultation | 外来受診 / 看護観察 / 遠隔医療による診察 | COMPOSITION.encounter.v1 use。要確認（他候補: オンライン診療） |
-| medication summary | 薬剤サマリー | COMPOSITION.encounter.v1 misuse。要確認（他候補: 薬剤要約）。未訳 archetype の概念名の仮訳 |
+| clinic visit / nursing observation / telemedicine consultation | 外来受診 / 看護観察 / 遠隔医療による診察 | COMPOSITION.encounter.v1 use。校正 2026-12-18 で確定 |
+| medication summary | 処方要約 | COMPOSITION.encounter.v1 misuse。校正 2026-12-18 で「薬剤サマリー」→「処方要約」。未訳 archetype の概念名の仮訳 |
+| face-to-face or remote interaction | 直接の対話でも、遠隔での対話でもよい | COMPOSITION.encounter.v1 purpose。校正 2026-12-18。face-to-face は通常「対面」（受診は、対面のほか…／対面診察）。「対話」と並ぶときは重複を避けて「直接の」 |
 | Generic container archetype / carry information | 汎用のコンテナarchetype / 情報を収める | COMPOSITION.report.v1（1.3.1）purpose / use。要確認（他候補: 汎用の入れ物となる archetype）。encounter.v1 の 文書レベルの汎用コンテナ に合わせる |
 | specialised archetype (for a specific report type) | 特殊化したarchetype | COMPOSITION.report.v1 use。要確認（他候補: 専用の archetype） |
 | Report ID | 報告書 ID | COMPOSITION.report.v1 at0002。要確認（他候補: 報告書識別子）。原文が ID なので「ID」 |
@@ -683,7 +684,7 @@
 | openEHR-EHR-OBSERVATION.laboratory_test_result.v1 (1.2.8) | 臨床検査結果 | Issue #78。at0005 検査名、at0065 検体の詳細情報、at0097 検査結果、at0073 検査全体の状態、at0075 検査全体の状態の日時、at0077 診断サービス区分、at0057 結論、at0098 検査診断、at0122 構造化された検査診断、at0100 提供された臨床情報、at0118 マルチメディア表現、at0113 交絡因子、at0017 受領検査室、at0094 検査依頼の詳細情報、at0110 検査実施の詳細情報、at0111 臨床現場即時検査（POCT）、at0121 検査方法。要確認 25 行は未校正 |
 | openEHR-EHR-CLUSTER.laboratory_test_analyte.v1 (1.2.3) | 検査項目結果 | Issue #79。laboratory_test_result.v1 の「検査結果」SLOT に入る。at0024 検査項目名、at0001 検査項目の結果、at0004 基準範囲に関する補足、at0005 結果状態、at0006 結果状態の日時、at0025 検証日時、at0026 検体、at0027 検査項目結果の順序、at0028 検査方法、at0031 分析実施日時、at0032 認定の有無、at0014 検査項目結果の詳細情報、at0003 コメント。要確認 12 行は未校正 |
 | openEHR-EHR-CLUSTER.specimen.v1 (1.1.3) | 検体 | Issue #80。laboratory_test_result.v1 の「検体の詳細情報」SLOT に入る。at0029 検体の種類、at0001 検査室検体識別子、at0088 外部識別子、at0003 親検体識別子、at0034 受領日時、at0080 容器数、at0007 採取方法、at0079 採取の説明、at0008 採取条件、at0067 採取環境、at0015 採取日時、at0087 採取部位、at0013 構造化された採取部位、at0070 検体採取者識別子、at0071 検体採取者の詳細情報、at0005 危険性の警告、at0027 物理的特性、at0041 検査への適否、at0042 検体の品質の問題、at0097 検体の説明、at0098 検体ラベル、at0099 組織片の数。要確認 26 行は未校正 |
-| openEHR-EHR-COMPOSITION.encounter.v1 (1.0.12) | 診察 | Issue #83。encounter＝診察（用語集どおり）。at0002 Extension。要確認 4 行は未校正 |
+| openEHR-EHR-COMPOSITION.encounter.v1 (1.0.12) | 診察 | Issue #83。校正済み（2026-12-18。interaction＝対話、medication summary＝処方要約、face-to-face interaction＝直接の対話）。encounter＝診察（用語集どおり）。at0002 Extension |
 | openEHR-EHR-COMPOSITION.report.v1 (1.3.1) | 報告書 | Issue #82。report (document)＝報告書（用語集どおり）。report-result.v1 の特殊化元。at0002 報告書 ID、at0005 状態、at0007 コメント。要確認 6 行は未校正 |
 | openEHR-EHR-COMPOSITION.report-result.v1 (1.1.0) | 結果報告書 | Issue #81。report.v1 の特殊化（at0000.1）。親から継承したノード（at0000 報告書、at0002 報告書 ID、at0005 状態、at0007 コメント）は report.v1 と同じ訳。要確認 4 行は未校正 |
 | openEHR-EHR-OBSERVATION.height.v2 (2.1.1) | 身長（立位/臥位） | Issue #85。要確認（他候補: 身長/体長、身長）。at0004 身長（立位/臥位）、at0014 体位（at0016 立位、at0020 臥位）、at0019 交絡因子、at0018 コメント、at0011 機器、at0021 出生時。要確認 10 行は未校正 |

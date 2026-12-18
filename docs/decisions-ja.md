@@ -61,3 +61,4 @@
 - 2026-12-18：COMPOSITION.report-result.v1（1.1.0、Issue #81）を翻訳。親 report.v1 から継承したノードは report.v1 と同じ訳にした（report.v1 の校正で訳を変えたら report-result.v1 にも波及させる）。
 - 2026-12-18：OBSERVATION.height.v2（2.1.1、Issue #85）を翻訳。内部ノード名 history / Simple / List は英字のまま。
 - 2026-12-18：OBSERVATION.body_mass_index.v2（2.1.0、Issue #86）を翻訳。スプリント D の順 1〜6 は、PR #108 / #109 がある problem_list.v2 を除いて訳了（PR #110〜#114、積み上げ）。校正はスプリント D の全 PR（#104〜#106、#108〜#114）をまとめて行う。
+- 2026-12-18：COMPOSITION.encounter.v1 を校正（小林）。interaction＝対話（「やり取り」から変更）、face-to-face or remote interaction＝直接の対話でも、遠隔での対話でもよい、medication summary＝処方要約。ケア対象者・ケアイベントは難しいがそのままとする。要確認 4 行は確定。
