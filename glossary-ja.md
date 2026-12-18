@@ -622,6 +622,10 @@
 | Status (report) | 状態 | COMPOSITION.report.v1 at0005。status (qualifier slot)＝状態 に合わせる。Multiple instances are allowed＝複数回の出現を許容する |
 | narrative statement / diagnostic report | 叙述的な記載 / 診断報告書 | COMPOSITION.report.v1 at0007。要確認（他候補: 叙述的な記述） |
 | cancellation / recommended time frame for action / repeat the investigation | 中止 / 対応の推奨時期 / 再検査 | COMPOSITION.report.v1 at0007 comment。cancelled＝中止 に合わせる。要確認（他候補: 取消） |
+| test or assessment (result report) | 検査または評価 | COMPOSITION.report-result.v1（1.1.0）。要確認（他候補: 検査またはアセスメント）。Assessment (A)＝評価 に合わせる |
+| stand-alone test / group of related results | 単独の検査 / 関連する一群の結果 | COMPOSITION.report-result.v1 use |
+| ECG result / audiogram hearing assessment | 心電図の結果 / オージオグラムによる聴力評価 | COMPOSITION.report-result.v1 use。要確認（他候補: 聴力検査（オージオグラム）） |
+| consultation note / emergency consultation / Glasgow coma scale | 診察記録 / 救急診察 / グラスゴー・コーマ・スケール | COMPOSITION.report-result.v1 misuse。clinical consultation＝診察 に従う。要確認（他候補: GCS） |
 
 ## アーキタイプ別の確定訳（概念名）
 
@@ -665,3 +669,4 @@
 | openEHR-EHR-CLUSTER.specimen.v1 (1.1.3) | 検体 | Issue #80。laboratory_test_result.v1 の「検体の詳細情報」SLOT に入る。at0029 検体の種類、at0001 検査室検体識別子、at0088 外部識別子、at0003 親検体識別子、at0034 受領日時、at0080 容器数、at0007 採取方法、at0079 採取の説明、at0008 採取条件、at0067 採取環境、at0015 採取日時、at0087 採取部位、at0013 構造化された採取部位、at0070 検体採取者識別子、at0071 検体採取者の詳細情報、at0005 危険性の警告、at0027 物理的特性、at0041 検査への適否、at0042 検体の品質の問題、at0097 検体の説明、at0098 検体ラベル、at0099 組織片の数。要確認 26 行は未校正 |
 | openEHR-EHR-COMPOSITION.encounter.v1 (1.0.12) | 診察 | Issue #83。encounter＝診察（用語集どおり）。at0002 Extension。要確認 4 行は未校正 |
 | openEHR-EHR-COMPOSITION.report.v1 (1.3.1) | 報告書 | Issue #82。report (document)＝報告書（用語集どおり）。report-result.v1 の特殊化元。at0002 報告書 ID、at0005 状態、at0007 コメント。要確認 6 行は未校正 |
+| openEHR-EHR-COMPOSITION.report-result.v1 (1.1.0) | 結果報告書 | Issue #81。report.v1 の特殊化（at0000.1）。親から継承したノード（at0000 報告書、at0002 報告書 ID、at0005 状態、at0007 コメント）は report.v1 と同じ訳。要確認 4 行は未校正 |
