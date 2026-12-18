@@ -1,0 +1,46 @@
+archetype	section	code	field	context	source	target	note
+openEHR-EHR-CLUSTER.timing_daily.v1	description	-	purpose		To record structured information about the intended timing of a therapeutic or diagnostic activity within any 24 hour period.	任意の 24 時間の中で、治療や診断のための行為を行う予定のタイミングについて、構造化された情報を記録するため。	
+openEHR-EHR-CLUSTER.timing_daily.v1	description	-	use		Use to record structured information about the intended timing of a therapeutic or diagnostic activity within any 24 hour period.\n\nThis archetype is designed to be used within the 'Timing' SLOT within the CLUSTER.dosage archetype, but can also be used in other CLUSTER and ENTRY class archetypes where clinically appropriate.	任意の 24 時間の中で、治療や診断のための行為を行う予定のタイミングについて、構造化された情報を記録するために用いる。\n\n本archetypeは CLUSTER.dosage archetypeの「タイミング」SLOT の中で用いるよう設計されているが、臨床的に適切であれば、他の CLUSTER や ENTRY クラスの archetypeでも使用できる。	要確認: 「タイミング」SLOT（他候補: 「日内の服用タイミング」SLOT）原文の 'Timing' SLOT は dosage.v2 at0037 Daily timing を指すとみられるが、原文どおりに訳した。
+openEHR-EHR-CLUSTER.timing_daily.v1	description	-	misuse		Not to be used for recording timing details over periods longer than a single 24 hour period. Use the CLUSTER.timing_repetition archetype for this purpose.	24 時間を超える期間にわたるタイミングの詳細情報の記録には、本archetypeではなく CLUSTER.timing_repetition archetypeを用いる。	
+openEHR-EHR-CLUSTER.timing_daily.v1	description	-	keywords		timing | administration | dosing | frequency | interval | order | recommendation | schedule | per day	タイミング | 投与 | 服用 | 頻度 | 間隔 | オーダー | 推奨 | スケジュール | 1 日あたり | 服用タイミング | 用法 | 頓用	
+openEHR-EHR-CLUSTER.timing_daily.v1	description	-	copyright		© openEHR Foundation	© openEHR Foundation	
+openEHR-EHR-CLUSTER.timing_daily.v1	term	at0000	text	CLUSTER	Timing - daily	服用タイミング（日内）	要確認: 服用タイミング（日内）（他候補: タイミング（日内）、実施タイミング（日内））2026-11-28 の決定どおり。ただし本archetypeは薬剤に限らず「治療や診断のための行為」全般のタイミングを表し、アイスパックの例（at0035）もある。description では単に「タイミング」と訳した。
+openEHR-EHR-CLUSTER.timing_daily.v1	term	at0000	description	CLUSTER	Structured information about the intended timing of a therapeutic or diagnostic activity within any 24 hour period.	任意の 24 時間の中で、治療や診断のための行為を行う予定のタイミングに関する構造化された情報。	
+openEHR-EHR-CLUSTER.timing_daily.v1	term	at0003	text	CLUSTER > items/ELEMENT	Frequency	頻度	
+openEHR-EHR-CLUSTER.timing_daily.v1	term	at0003	description	CLUSTER > items/ELEMENT	The frequency as number of times per time period that the activity is to take place.	一定の時間あたりに行為を行う回数で表した頻度。	
+openEHR-EHR-CLUSTER.timing_daily.v1	term	at0003	comment	CLUSTER > items/ELEMENT	For example: \"4 times per day\" or \"3 to 4 times per hour\".	例：「1 日 4 回」、「1 時間に 3〜4 回」。	
+openEHR-EHR-CLUSTER.timing_daily.v1	term	at0004	text	CLUSTER > items/ELEMENT	Specific time	特定の時刻	
+openEHR-EHR-CLUSTER.timing_daily.v1	term	at0004	description	CLUSTER > items/ELEMENT	A specific time or interval of time when the activity should occur.	行為を行う特定の時刻または時間帯。	
+openEHR-EHR-CLUSTER.timing_daily.v1	term	at0004	comment	CLUSTER > items/ELEMENT	For example: \"08:00\" or \"15:00-16:00\".	例：「08:00」、「15:00-16:00」。	
+openEHR-EHR-CLUSTER.timing_daily.v1	term	at0014	text	CLUSTER > items/ELEMENT	Interval	間隔	
+openEHR-EHR-CLUSTER.timing_daily.v1	term	at0014	description	CLUSTER > items/ELEMENT	The time interval or minimum and maximum range of an interval between each scheduled activity.	予定された各行為の間の時間間隔、またはその間隔の最小値と最大値の範囲。	
+openEHR-EHR-CLUSTER.timing_daily.v1	term	at0014	comment	CLUSTER > items/ELEMENT	For example: \"Every 4 hours\" or \"Every 4 to 6 hours\".	例：「4 時間ごと」、「4〜6 時間ごと」。	
+openEHR-EHR-CLUSTER.timing_daily.v1	term	at0023	text	CLUSTER > items/ELEMENT	Exact timing critical?	厳密なタイミングが必須	要確認: 厳密なタイミングが必須（他候補: 時刻厳守）Boolean のラベル。「?」は付けない（infectious_disease_summary at0047 の扱いに合わせる）。
+openEHR-EHR-CLUSTER.timing_daily.v1	term	at0023	description	CLUSTER > items/ELEMENT	Is exact timing of the activity critical to effectiveness, or patient safety or wellbeing?	行為のタイミングを厳密に守ることが、有効性、患者の安全、または患者のウェルビーイングにとって不可欠か。	
+openEHR-EHR-CLUSTER.timing_daily.v1	term	at0023	comment	CLUSTER > items/ELEMENT	For example when administering antiparkinson medications.	例：抗パーキンソン病薬を投与する場合。	
+openEHR-EHR-CLUSTER.timing_daily.v1	term	at0024	text	CLUSTER > items/ELEMENT	As required	頓用	要確認: 頓用（他候補: 必要時）2026-11-28 の決定どおり。薬剤以外の行為にも使われる要素なので、description も「頓用の行為」とした。
+openEHR-EHR-CLUSTER.timing_daily.v1	term	at0024	description	CLUSTER > items/ELEMENT	Record as True if the activity should only occur when the \"'As required' criterion\" is met.	「頓用の基準」を満たした場合にのみ行為を行うときは True と記録する。	
+openEHR-EHR-CLUSTER.timing_daily.v1	term	at0024	comment	CLUSTER > items/ELEMENT	Termed 'PRN' (\"pro re nata\", latin: \"as the situation arises\") or 'PN' (\"per necessare\", latin: \"when required\") in some cultures.	文化圏によっては「PRN」（ラテン語の「pro re nata」、「状況に応じて」）または「PN」（ラテン語の「per necessare」、「必要なときに」）と呼ばれる。	
+openEHR-EHR-CLUSTER.timing_daily.v1	term	at0025	text	CLUSTER > items/ELEMENT	'As required' criterion	頓用の基準	
+openEHR-EHR-CLUSTER.timing_daily.v1	term	at0025	description	CLUSTER > items/ELEMENT	The condition which triggers an 'As required' activity.	頓用の行為を行うきっかけとなる条件。	
+openEHR-EHR-CLUSTER.timing_daily.v1	term	at0025	comment	CLUSTER > items/ELEMENT	For example: \"for pain\".	例：「疼痛時」。	
+openEHR-EHR-CLUSTER.timing_daily.v1	term	at0026	text	CLUSTER > items/CLUSTER > items/ELEMENT	Event name	イベント名	
+openEHR-EHR-CLUSTER.timing_daily.v1	term	at0026	description	CLUSTER > items/CLUSTER > items/ELEMENT	The name of the event that triggers the activity to take place.	行為を行うきっかけとなるイベントの名称。	
+openEHR-EHR-CLUSTER.timing_daily.v1	term	at0026	comment	CLUSTER > items/CLUSTER > items/ELEMENT	For example: \"Before each meal\", \"at bedtime\", \"in the morning\". It is understood that these event names may not equate to the same exact times in different cultures. Coding with a terminology, for example HL7 FHIR Named events, is recommended where appropriate.	例：「毎食前」、「就寝時」、「朝」。これらのイベント名が指す時刻は、文化圏によって必ずしも同じではない。適切な場合は、HL7 FHIR の Named events などの用語集によりコード化することを推奨する。	
+openEHR-EHR-CLUSTER.timing_daily.v1	term	at0027	text	CLUSTER > items/ELEMENT	Timing description	服用タイミングの説明	要確認: 服用タイミングの説明（他候補: タイミングの説明）概念名に合わせた。
+openEHR-EHR-CLUSTER.timing_daily.v1	term	at0027	description	CLUSTER > items/ELEMENT	Text description of the daily timing. This element is intended to allow implementers to use the structures for different timings without necessarily specifying the timings in a structured way.	日内のタイミングについてのテキストによる説明。このデータエレメントは、タイミングを必ずしも構造化して指定しなくても、実装者がさまざまなタイミングの構造を利用できるようにするためのものである。	
+openEHR-EHR-CLUSTER.timing_daily.v1	term	at0027	comment	CLUSTER > items/ELEMENT	For example: \"Take morning and evening\".	例：「朝夕に服用」。	
+openEHR-EHR-CLUSTER.timing_daily.v1	term	at0035	text	CLUSTER > items/CLUSTER	On / off cycle	実施・休止サイクル	要確認: 実施・休止サイクル（他候補: オン・オフサイクル、投与・休薬サイクル）例がアイスパックで薬剤に限らないため「投与・休薬」にしなかった。at0036 / at0037 は 実施時間 / 休止時間。
+openEHR-EHR-CLUSTER.timing_daily.v1	term	at0035	description	CLUSTER > items/CLUSTER	A cycle of activity where an on-off pattern is required.	実施と休止のパターンが必要な場合の、行為のサイクル。	
+openEHR-EHR-CLUSTER.timing_daily.v1	term	at0035	comment	CLUSTER > items/CLUSTER	For example: \"Apply an ice pack on for 20 minutes, off for an hour, repeat\".	例：「アイスパックを 20 分当て、1 時間外す。これを繰り返す」。	
+openEHR-EHR-CLUSTER.timing_daily.v1	term	at0036	text	CLUSTER > items/CLUSTER > items/ELEMENT	On	実施時間	
+openEHR-EHR-CLUSTER.timing_daily.v1	term	at0036	description	CLUSTER > items/CLUSTER > items/ELEMENT	The period of time for which the activity should take place.	行為を行う時間の長さ。	
+openEHR-EHR-CLUSTER.timing_daily.v1	term	at0037	text	CLUSTER > items/CLUSTER > items/ELEMENT	Off	休止時間	
+openEHR-EHR-CLUSTER.timing_daily.v1	term	at0037	description	CLUSTER > items/CLUSTER > items/ELEMENT	The period of time for which the activity should NOT take place.	行為を行わない時間の長さ。	
+openEHR-EHR-CLUSTER.timing_daily.v1	term	at0038	text	CLUSTER > items/CLUSTER > items/ELEMENT	Repetitions	反復回数	
+openEHR-EHR-CLUSTER.timing_daily.v1	term	at0038	description	CLUSTER > items/CLUSTER > items/ELEMENT	The number of repetitions of the on/off cycle.	実施・休止サイクルを繰り返す回数。	
+openEHR-EHR-CLUSTER.timing_daily.v1	term	at0039	text	CLUSTER > items/CLUSTER	Specific event	特定のイベント	
+openEHR-EHR-CLUSTER.timing_daily.v1	term	at0039	description	CLUSTER > items/CLUSTER	A specific, named time event that the activity should occur in relation to.	行為を行うタイミングの基準となる、名前の付いた特定の時間的イベント。	
+openEHR-EHR-CLUSTER.timing_daily.v1	term	at0040	text	CLUSTER > items/CLUSTER > items/ELEMENT	Time offset	時間のずれ	要確認: 時間のずれ（他候補: 時間オフセット、時間差）「食後 30 分」の 30 分。
+openEHR-EHR-CLUSTER.timing_daily.v1	term	at0040	description	CLUSTER > items/CLUSTER > items/ELEMENT	The period of time before or after the named event when the activity should take place. Negative durations can be used to signify that the activity should take place before the event.	名前の付いたイベントの前または後の、行為を行うまでの時間。負の時間を用いて、イベントの前に行為を行うことを示せる。	
+openEHR-EHR-CLUSTER.timing_daily.v1	term	at0040	comment	CLUSTER > items/CLUSTER > items/ELEMENT	For example: '30 minutes after meal = meal + 30 minutes', '2 hours before bedtime = bedtime -2 hours'.	例：「食後 30 分 = 食事 + 30 分」、「就寝 2 時間前 = 就寝 - 2 時間」。	

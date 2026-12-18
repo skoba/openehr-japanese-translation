@@ -1,0 +1,35 @@
+archetype	section	code	field	context	source	target	note
+openEHR-EHR-CLUSTER.therapeutic_direction.v1	description	-	purpose		To record structured details of a single therapeutic direction for an ordered therapeutic/prescribable item.\n\nEach direction generally applies for a given duration, or fixed number of administrations.		
+openEHR-EHR-CLUSTER.therapeutic_direction.v1	description	-	use		A direction describes one or more sequential therapeutic administration patterns, coupled with an overall direction duration and details of any repetitive pattern of intended administration outside a single day.\n\nFor example: '1 tab in the morning, 1 tab at night, for 3 weeks, on Mondays, Wednesdays and Fridays'. This cluster allows multiple occurrences to enable representation of a complete set of dosage directions for a single medication order. The cluster can be renamed in template or at run-time to represent a specific dosing event such as 'loading dose', 'bolus'.\n\nThis archetype will generally be used in the context of a parent INSTRUCTION archetype. It has been specifically designed for use within a complex Medication order including IV medication, or for fluid orders in the context of transfusion or dialysis.		
+openEHR-EHR-CLUSTER.therapeutic_direction.v1	description	-	keywords		medication | order | prescribe | therapy | substance | drug | therapeutic | otc | therapeutic good | pharmaceutical | product | posology | treatment | transfusion		
+openEHR-EHR-CLUSTER.therapeutic_direction.v1	description	-	copyright		© openEHR Foundation		
+openEHR-EHR-CLUSTER.therapeutic_direction.v1	term	at0000	text	CLUSTER	Therapeutic direction		
+openEHR-EHR-CLUSTER.therapeutic_direction.v1	term	at0000	description	CLUSTER	Structured details of a single therapeutic direction for an ordered item, such as a medication or blood transfusion order.		
+openEHR-EHR-CLUSTER.therapeutic_direction.v1	term	at0057	text	CLUSTER > items/ELEMENT	Direction sequence		
+openEHR-EHR-CLUSTER.therapeutic_direction.v1	term	at0057	description	CLUSTER > items/ELEMENT	The intended position of this direction within the overall sequence of directions.		
+openEHR-EHR-CLUSTER.therapeutic_direction.v1	term	at0057	comment	CLUSTER > items/ELEMENT	For example: ''1' '2', '3'.\nWhere multiple dosage directions are expressed, the 'Direction sequence' makes the order in which they should be executed explicit. For example: (1) 1 tab daily for 3 days, (2) 1 tab twice daily for 4 days, (3) 1 tablet for 7 days.  		
+openEHR-EHR-CLUSTER.therapeutic_direction.v1	term	at0066	text	CLUSTER > items/ELEMENT	Direction duration		
+openEHR-EHR-CLUSTER.therapeutic_direction.v1	term	at0066	description	CLUSTER > items/ELEMENT	The length of time for which this direction should be applied.		
+openEHR-EHR-CLUSTER.therapeutic_direction.v1	term	at0066	comment	CLUSTER > items/ELEMENT	For example: 'for 7 days','Indefinite'. An example of a set of multiple directions, with varying durations might be ... '1 tablet daily for 3 days, 2 tablets daily for 4 days, then 3 tablets Indefinite'.		
+openEHR-EHR-CLUSTER.therapeutic_direction.v1	term	at0067	text		Indefinite		
+openEHR-EHR-CLUSTER.therapeutic_direction.v1	term	at0067	description		The direction should be continued indefinitely.		
+openEHR-EHR-CLUSTER.therapeutic_direction.v1	term	at0068	text		Indefinite - not to be discontinued		
+openEHR-EHR-CLUSTER.therapeutic_direction.v1	term	at0068	description		The direction should be continued indefinitely with a strong recommendation that it never be discontinued.		
+openEHR-EHR-CLUSTER.therapeutic_direction.v1	term	at0090	text	CLUSTER > items/CLUSTER	Repetition timing		
+openEHR-EHR-CLUSTER.therapeutic_direction.v1	term	at0090	description	CLUSTER > items/CLUSTER	Structured details about pattern of repetition for each set of daily directions.		
+openEHR-EHR-CLUSTER.therapeutic_direction.v1	term	at0090	comment	CLUSTER > items/CLUSTER	For example: 'every 3 days', 'on Thursdays and Sundays', '3 days after onset of menstruation'.		
+openEHR-EHR-CLUSTER.therapeutic_direction.v1	term	at0156	text	CLUSTER > items/CLUSTER	Additional details		
+openEHR-EHR-CLUSTER.therapeutic_direction.v1	term	at0156	description	CLUSTER > items/CLUSTER	Further details about an ordered item direction.		
+openEHR-EHR-CLUSTER.therapeutic_direction.v1	term	at0156	comment	CLUSTER > items/CLUSTER	For example, conditional instructions such as insulin /glucose infusion rates dependent on blood glucose, or detailed administration instructions for particular preparations.		
+openEHR-EHR-CLUSTER.therapeutic_direction.v1	term	at0172	text	CLUSTER > items/ELEMENT	Number of administrations		
+openEHR-EHR-CLUSTER.therapeutic_direction.v1	term	at0172	description	CLUSTER > items/ELEMENT	The number of administrations to be given for this direction.		
+openEHR-EHR-CLUSTER.therapeutic_direction.v1	term	at0172	comment	CLUSTER > items/ELEMENT	Example: 'Give once only' = 1 or '400mg 12hrly for 3 doses' = 3.		
+openEHR-EHR-CLUSTER.therapeutic_direction.v1	term	at0176	text	CLUSTER > items/CLUSTER	Dosage		
+openEHR-EHR-CLUSTER.therapeutic_direction.v1	term	at0176	description	CLUSTER > items/CLUSTER	The combination of a medication dose and administration timing for a single day.		
+openEHR-EHR-CLUSTER.therapeutic_direction.v1	term	at0177	text	CLUSTER > items/ELEMENT	Review criterion		
+openEHR-EHR-CLUSTER.therapeutic_direction.v1	term	at0177	description	CLUSTER > items/ELEMENT	After a number of administrations for when a review is required.		
+openEHR-EHR-CLUSTER.therapeutic_direction.v1	term	at0177	comment	CLUSTER > items/ELEMENT	For example: '3 administrations' or 'Two weeks'.		
+openEHR-EHR-CLUSTER.therapeutic_direction.v1	term	at0178	text	CLUSTER > items/ELEMENT	Order start date/time		
+openEHR-EHR-CLUSTER.therapeutic_direction.v1	term	at0178	description	CLUSTER > items/ELEMENT	The date and optional time to commence the administration.		
+openEHR-EHR-CLUSTER.therapeutic_direction.v1	term	at0179	text	CLUSTER > items/ELEMENT	Order stop date/time		
+openEHR-EHR-CLUSTER.therapeutic_direction.v1	term	at0179	description	CLUSTER > items/ELEMENT	The date and optional time when it is planned to cease the administration.		
