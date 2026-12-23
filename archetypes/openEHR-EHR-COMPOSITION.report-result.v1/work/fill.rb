@@ -18,12 +18,12 @@ T = {
   # - an audiogram hearing assessment.
   # 
   # The main Sections/Content component has been deliberately left unconstrained. This will allow it to be populated with any SECTION or ENTRY archetypes appropriate for the clinical purpose within a template.
-  ['description', '-', 'use'] => "単独の検査または評価の結果、あるいは関連する一群の結果に関する情報を格納する汎用のarchetypeとして用いる。\n\nCOMPOSITION.report-result archetypeには、検査結果を保持する OBSERVATION archetypeが少なくとも一つ含まれると想定している。ただし、検査や評価の複雑さによっては、臨床的な文脈を漏れなく示すために他のarchetypeを含めてもよい。\n\n一般的なユースケースは次のとおりである。 \n- 検体に関連する 1 件以上の病理検査・臨床検査の結果。 \n- 時間に関連する 1 件以上の画像検査の結果。\n- 心電図の結果。 \n- オージオグラムによる聴力評価。\n\n主要部である Sections/Content コンポーネントには、意図的に制約を設けていない。これにより、テンプレート内で臨床上の目的に合った任意の SECTION archetypeや ENTRY archetypeを組み込める。",
+  ['description', '-', 'use'] => "単独の検査または評価の結果、あるいは関連する一群の結果に関する情報を格納する汎用のarchetypeとして用いる。\n\nCOMPOSITION.report-result archetypeには、検査結果を保持する OBSERVATION archetypeが少なくとも一つ含まれると想定している。ただし、検査や評価の複雑さによっては、臨床的な文脈を漏れなく示すために他のarchetypeを含めてもよい。\n\n一般的なユースケースは次のとおりである。 \n- 検体に関連する 1 件以上の病理検査・臨床検査の結果。 \n- 特定の時点に関連した 1 件以上の画像検査の結果。\n- 心電図の結果。 \n- オージオグラムによる聴力評価。\n\n主要部である Sections/Content コンポーネントには、意図的に制約を設けていない。これにより、テンプレート内で臨床上の目的に合った任意の SECTION archetypeや ENTRY archetypeを組み込める。",
 
   # Not to be used for reports that are not related to a result for a test or assessment. Use the generic COMPOSITION.report or purpose specific COMPOSITIONs as appropriate.
   # 
   # Not to be used for test or assessment results that are recorded as part of a consultation note, for example Glasgow coma scale in the context of an emergency consultation - use the OBSERVATION.glasgow_coma_scale archetype as one component within the COMPOSITION.encouter for this purpose.
-  ['description', '-', 'misuse'] => "検査または評価の結果に関係しない報告書には用いない。汎用の COMPOSITION.report、または目的に特化した COMPOSITION を適宜用いる。\n\n診察記録の一部として記録する検査や評価の結果には用いない。例えば、救急診察でのグラスゴー・コーマ・スケールは、COMPOSITION.encouter の構成要素の一つとして OBSERVATION.glasgow_coma_scale archetypeを用いて記録する。",
+  ['description', '-', 'misuse'] => "検査または評価の結果に関係しない報告書には用いない。汎用の COMPOSITION.report、または目的に特化した COMPOSITION を適宜用いる。\n\n診察記録の一部として記録する検査や評価の結果には用いない。例えば、救急診察でのグラスゴー・コーマ・スケールは、COMPOSITION.encounter の構成要素の一つとして OBSERVATION.glasgow_coma_scale archetypeを用いて記録する。",
 
   # report | test | result | diagnostic
   ['description', '-', 'keywords'] => "報告書 | 検査 | 結果 | 診断 | 結果報告書 | 検査報告書",
@@ -102,10 +102,6 @@ T = {
 # note 列に残すメモ。迷った訳語には '要確認: ...' を付ける。
 NOTES = {
   # ['term', 'at0000', 'text'] => '要確認: ...',
-  ['description', '-', 'purpose'] => "要確認: test or assessment＝検査または評価（他候補: 検査またはアセスメント。SOAP の Assessment＝評価 に合わせた）",
-  ['description', '-', 'use'] => "要確認: stand-alone test＝単独の検査。箇条書きは結果の種類の列挙なので名詞句のままとした（規則 5 の例外）。specimen-related / time-related＝検体に関連する / 時間に関連する（他候補: 検体単位の / 時点ごとの）。pathology/laboratory test＝病理検査・臨床検査。audiogram hearing assessment＝オージオグラムによる聴力評価（他候補: 聴力検査（オージオグラム））。原文の行末の空白は保持",
-  ['description', '-', 'misuse'] => "要確認: consultation note＝診察記録、emergency consultation＝救急診察（clinical consultation＝診察 に従う）。Glasgow coma scale＝グラスゴー・コーマ・スケール（他候補: GCS）。原文の COMPOSITION.encouter（encounter の誤記）は原文どおり",
-  ['term', 'at0000.1', 'text'] => "要確認: Result report＝結果報告書（他候補: 検査結果報告書）targets.tsv の訳語案",
 }.freeze
 
 src, dst = ARGV

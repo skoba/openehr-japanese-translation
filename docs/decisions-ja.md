@@ -65,3 +65,4 @@
 - 2026-12-18：COMPOSITION.encounter.v1 を校正（小林）。interaction＝対話（「やり取り」から変更）、face-to-face or remote interaction＝直接の対話でも、遠隔での対話でもよい、medication summary＝処方要約。ケア対象者・ケアイベントは難しいがそのままとする。要確認 4 行は確定。
 - 2026-12-18：スプリント E 開始（docs/sprint-E.md、Issue #116〜#118）。E 群 3 本（pulse 2.0.9 / respiration 2.0.12 / pulse_oximetry 1.1.6）の CKM 版を再取得、変更なし。着手順は respiration → pulse_oximetry → pulse。今後は 1 日 1 本以上のペースで翻訳を進める（小林の方針）。
 - 2026-12-23：COMPOSITION.report.v1 を校正（小林）。carry information＝情報を格納する、different aspects＝異なる観点、activities＝診療行為。要確認 6 行は確定。継承先の report-result.v1 に「格納する」「観点」を波及（report-result 固有の要確認 4 行は未校正のまま）。
+- 2026-12-23：COMPOSITION.report-result.v1 を校正（小林）。time-related imaging examination test results＝特定の時点に関連した 1 件以上の画像検査の結果。原文の誤記 COMPOSITION.encouter は訳文では COMPOSITION.encounter に直した。要確認 4 行は確定。

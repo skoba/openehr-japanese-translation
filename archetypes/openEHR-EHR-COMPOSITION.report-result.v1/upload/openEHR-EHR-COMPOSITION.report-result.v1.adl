@@ -447,14 +447,14 @@ COMPOSITION.report-result archetypeには、検査結果を保持する OBSERVAT
 
 一般的なユースケースは次のとおりである。 
 - 検体に関連する 1 件以上の病理検査・臨床検査の結果。 
-- 時間に関連する 1 件以上の画像検査の結果。
+- 特定の時点に関連した 1 件以上の画像検査の結果。
 - 心電図の結果。 
 - オージオグラムによる聴力評価。
 
 主要部である Sections/Content コンポーネントには、意図的に制約を設けていない。これにより、テンプレート内で臨床上の目的に合った任意の SECTION archetypeや ENTRY archetypeを組み込める。">
 			misuse = <"検査または評価の結果に関係しない報告書には用いない。汎用の COMPOSITION.report、または目的に特化した COMPOSITION を適宜用いる。
 
-診察記録の一部として記録する検査や評価の結果には用いない。例えば、救急診察でのグラスゴー・コーマ・スケールは、COMPOSITION.encouter の構成要素の一つとして OBSERVATION.glasgow_coma_scale archetypeを用いて記録する。">
+診察記録の一部として記録する検査や評価の結果には用いない。例えば、救急診察でのグラスゴー・コーマ・スケールは、COMPOSITION.encounter の構成要素の一つとして OBSERVATION.glasgow_coma_scale archetypeを用いて記録する。">
 			keywords = <"報告書", "検査", "結果", "診断", "結果報告書", "検査報告書">
 			copyright = <"© openEHR Foundation">
 		>
