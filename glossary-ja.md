@@ -617,12 +617,14 @@
 | clinic visit / nursing observation / telemedicine consultation | 外来受診 / 看護観察 / 遠隔医療による診察 | COMPOSITION.encounter.v1 use。校正 2026-12-18 で確定 |
 | medication summary | 処方要約 | COMPOSITION.encounter.v1 misuse。校正 2026-12-18 で「薬剤サマリー」→「処方要約」。未訳 archetype の概念名の仮訳 |
 | face-to-face or remote interaction | 直接の対話でも、遠隔での対話でもよい | COMPOSITION.encounter.v1 purpose。校正 2026-12-18。face-to-face は通常「対面」（受診は、対面のほか…／対面診察）。「対話」と並ぶときは重複を避けて「直接の」 |
-| Generic container archetype / carry information | 汎用のコンテナarchetype / 情報を収める | COMPOSITION.report.v1（1.3.1）purpose / use。要確認（他候補: 汎用の入れ物となる archetype）。encounter.v1 の 文書レベルの汎用コンテナ に合わせる |
-| specialised archetype (for a specific report type) | 特殊化したarchetype | COMPOSITION.report.v1 use。要確認（他候補: 専用の archetype） |
-| Report ID | 報告書 ID | COMPOSITION.report.v1 at0002。要確認（他候補: 報告書識別子）。原文が ID なので「ID」 |
-| Status (report) | 状態 | COMPOSITION.report.v1 at0005。status (qualifier slot)＝状態 に合わせる。Multiple instances are allowed＝複数回の出現を許容する |
-| narrative statement / diagnostic report | 叙述的な記載 / 診断報告書 | COMPOSITION.report.v1 at0007。要確認（他候補: 叙述的な記述） |
-| cancellation / recommended time frame for action / repeat the investigation | 中止 / 対応の推奨時期 / 再検査 | COMPOSITION.report.v1 at0007 comment。cancelled＝中止 に合わせる。要確認（他候補: 取消） |
+| Generic container archetype / carry information | 汎用のコンテナarchetype / 情報を格納する | COMPOSITION.report.v1（1.3.1）purpose / use。校正 2026-12-23 で確定（carry は「収める」→「格納する」）。report-result.v1 にも波及 |
+| specialised archetype (for a specific report type) | 特殊化したarchetype | COMPOSITION.report.v1 use。校正 2026-12-23 で確定 |
+| response to a request for information / outcome of testing / activities that have been performed | 情報提供依頼への回答 / 検査結果 / 実施した診療行為 | COMPOSITION.report.v1 use。校正 2026-12-23 で確定（「の」を減らし、activities＝診療行為） |
+| Report ID | 報告書 ID | COMPOSITION.report.v1 at0002。校正 2026-12-23 で確定。原文が ID なので「ID」 |
+| Status (report) | 状態 | COMPOSITION.report.v1 at0005。校正 2026-12-23 で確定。status (qualifier slot)＝状態 に合わせる。Multiple instances are allowed＝複数回の出現を許容する |
+| different aspects or categories (of status) | 異なる観点や区分 | COMPOSITION.report.v1 at0005 comment。校正 2026-12-23 で「側面」→「観点」。media_file の aspect＝観察方向 とは別の語義。他 archetype の「側面」（problem_diagnosis、symptom_sign、social_summary、medication_order など校正済みの文）は変えない |
+| narrative statement / diagnostic report | 叙述的な記載 / 診断報告書 | COMPOSITION.report.v1 at0007。校正 2026-12-23 で確定 |
+| cancellation / recommended time frame for action / repeat the investigation | 中止 / 対応の推奨時期 / 再検査 | COMPOSITION.report.v1 at0007 comment。校正 2026-12-23 で確定。cancelled＝中止 に合わせる |
 | test or assessment (result report) | 検査または評価 | COMPOSITION.report-result.v1（1.1.0）。要確認（他候補: 検査またはアセスメント）。Assessment (A)＝評価 に合わせる |
 | stand-alone test / group of related results | 単独の検査 / 関連する一群の結果 | COMPOSITION.report-result.v1 use |
 | ECG result / audiogram hearing assessment | 心電図の結果 / オージオグラムによる聴力評価 | COMPOSITION.report-result.v1 use。要確認（他候補: 聴力検査（オージオグラム）） |
@@ -685,7 +687,7 @@
 | openEHR-EHR-CLUSTER.laboratory_test_analyte.v1 (1.2.3) | 検査項目結果 | Issue #79。laboratory_test_result.v1 の「検査結果」SLOT に入る。at0024 検査項目名、at0001 検査項目の結果、at0004 基準範囲に関する補足、at0005 結果状態、at0006 結果状態の日時、at0025 検証日時、at0026 検体、at0027 検査項目結果の順序、at0028 検査方法、at0031 分析実施日時、at0032 認定の有無、at0014 検査項目結果の詳細情報、at0003 コメント。要確認 12 行は未校正 |
 | openEHR-EHR-CLUSTER.specimen.v1 (1.1.3) | 検体 | Issue #80。laboratory_test_result.v1 の「検体の詳細情報」SLOT に入る。at0029 検体の種類、at0001 検査室検体識別子、at0088 外部識別子、at0003 親検体識別子、at0034 受領日時、at0080 容器数、at0007 採取方法、at0079 採取の説明、at0008 採取条件、at0067 採取環境、at0015 採取日時、at0087 採取部位、at0013 構造化された採取部位、at0070 検体採取者識別子、at0071 検体採取者の詳細情報、at0005 危険性の警告、at0027 物理的特性、at0041 検査への適否、at0042 検体の品質の問題、at0097 検体の説明、at0098 検体ラベル、at0099 組織片の数。要確認 26 行は未校正 |
 | openEHR-EHR-COMPOSITION.encounter.v1 (1.0.12) | 診察 | Issue #83。校正済み（2026-12-18。interaction＝対話、medication summary＝処方要約、face-to-face interaction＝直接の対話）。encounter＝診察（用語集どおり）。at0002 Extension |
-| openEHR-EHR-COMPOSITION.report.v1 (1.3.1) | 報告書 | Issue #82。report (document)＝報告書（用語集どおり）。report-result.v1 の特殊化元。at0002 報告書 ID、at0005 状態、at0007 コメント。要確認 6 行は未校正 |
+| openEHR-EHR-COMPOSITION.report.v1 (1.3.1) | 報告書 | Issue #82。校正済み（2026-12-23。carry＝格納する、aspects＝観点、activities＝診療行為）。report (document)＝報告書（用語集どおり）。report-result.v1 の特殊化元。at0002 報告書 ID、at0005 状態、at0007 コメント |
 | openEHR-EHR-COMPOSITION.report-result.v1 (1.1.0) | 結果報告書 | Issue #81。report.v1 の特殊化（at0000.1）。親から継承したノード（at0000 報告書、at0002 報告書 ID、at0005 状態、at0007 コメント）は report.v1 と同じ訳。要確認 4 行は未校正 |
 | openEHR-EHR-OBSERVATION.height.v2 (2.1.1) | 身長（立位/臥位） | Issue #85。要確認（他候補: 身長/体長、身長）。at0004 身長（立位/臥位）、at0014 体位（at0016 立位、at0020 臥位）、at0019 交絡因子、at0018 コメント、at0011 機器、at0021 出生時。要確認 10 行は未校正 |
 | openEHR-EHR-OBSERVATION.body_mass_index.v2 (2.1.0) | 体格指数（BMI） | Issue #86。要確認（他候補: BMI）。at0004 BMI、at0013 臨床的解釈、at0012 コメント、at0011 交絡因子、at0006 入力方法（at0007 自動入力、at0008 直接入力）、at0010 計算式。要確認 7 行は未校正 |

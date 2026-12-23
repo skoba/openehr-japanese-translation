@@ -440,8 +440,8 @@ No s'ha d'utilitzar per als resultats de proves o avaluacions que es registren c
 		>
 		["ja"] = <
 			language = <[ISO_639-1::ja]>
-			purpose = <"検査または評価の結果に関する情報を収める汎用のコンテナarchetype。">
-			use = <"単独の検査または評価の結果、あるいは関連する一群の結果に関する情報を収める汎用のarchetypeとして用いる。
+			purpose = <"検査または評価の結果に関する情報を格納する汎用のコンテナarchetype。">
+			use = <"単独の検査または評価の結果、あるいは関連する一群の結果に関する情報を格納する汎用のarchetypeとして用いる。
 
 COMPOSITION.report-result archetypeには、検査結果を保持する OBSERVATION archetypeが少なくとも一つ含まれると想定している。ただし、検査や評価の複雑さによっては、臨床的な文脈を漏れなく示すために他のarchetypeを含めてもよい。
 
@@ -1098,7 +1098,7 @@ ontology
 				["at0005"] = <
 					text = <"状態">
 					description = <"報告書全体の状態。注：報告書を構成する個々の要素の状態ではない。">
-					comment = <"状態の異なる側面や区分を表すために、複数回の出現を許容する。">
+					comment = <"異なる観点や区分の状態を表すために、複数回の出現を許容する。">
 				>
 				["at0006"] = <
 					text = <"Extension">

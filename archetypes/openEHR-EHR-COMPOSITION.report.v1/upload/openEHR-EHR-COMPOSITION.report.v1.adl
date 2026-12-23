@@ -337,10 +337,10 @@ El component principal Seccions/Contingut s'ha deixat deliberadament sense restr
 		>
 		["ja"] = <
 			language = <[ISO_639-1::ja]>
-			purpose = <"他者と共有する必要のある情報を収める汎用のコンテナarchetype。">
-			use = <"特定の種類の報告書のために特殊化したarchetypeがない場合に、他者と共有する必要のある情報を収める汎用のarchetypeとして用いる。
+			purpose = <"他者と共有する必要のある情報を格納する汎用のコンテナarchetype。">
+			use = <"特定の種類の報告書のために特殊化したarchetypeがない場合に、他者と共有する必要のある情報を格納する汎用のarchetypeとして用いる。
 
-一般的なユースケースは、情報提供の依頼への回答、検査の結果、実施した行為、発生した出来事を文書化することである。
+一般的なユースケースは、情報提供依頼への回答、検査結果、実施した診療行為、発生した出来事を文書化することである。
 
 主要部である Sections/Content コンポーネントには、意図的に制約を設けていない。これにより、テンプレート内で臨床上の目的に合った任意の SECTION archetypeや ENTRY archetypeを組み込める。">
 			keywords = <"報告書", "レポート", "報告">
@@ -949,7 +949,7 @@ ontology
 				["at0005"] = <
 					text = <"状態">
 					description = <"報告書全体の状態。注：報告書を構成する個々の要素の状態ではない。">
-					comment = <"状態の異なる側面や区分を表すために、複数回の出現を許容する。">
+					comment = <"異なる観点や区分の状態を表すために、複数回の出現を許容する。">
 				>
 				["at0006"] = <
 					text = <"Extension">

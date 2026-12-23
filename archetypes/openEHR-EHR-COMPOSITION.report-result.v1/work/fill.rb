@@ -5,7 +5,7 @@
 
 T = {
   # Generic container archetype to carry information about the result of a test or assessment.
-  ['description', '-', 'purpose'] => "検査または評価の結果に関する情報を収める汎用のコンテナarchetype。",
+  ['description', '-', 'purpose'] => "検査または評価の結果に関する情報を格納する汎用のコンテナarchetype。",
 
   # Use as a generic archetype to carry information about the result of a stand-alone test or assessment, or a group of related results.
   # 
@@ -18,7 +18,7 @@ T = {
   # - an audiogram hearing assessment.
   # 
   # The main Sections/Content component has been deliberately left unconstrained. This will allow it to be populated with any SECTION or ENTRY archetypes appropriate for the clinical purpose within a template.
-  ['description', '-', 'use'] => "単独の検査または評価の結果、あるいは関連する一群の結果に関する情報を収める汎用のarchetypeとして用いる。\n\nCOMPOSITION.report-result archetypeには、検査結果を保持する OBSERVATION archetypeが少なくとも一つ含まれると想定している。ただし、検査や評価の複雑さによっては、臨床的な文脈を漏れなく示すために他のarchetypeを含めてもよい。\n\n一般的なユースケースは次のとおりである。 \n- 検体に関連する 1 件以上の病理検査・臨床検査の結果。 \n- 時間に関連する 1 件以上の画像検査の結果。\n- 心電図の結果。 \n- オージオグラムによる聴力評価。\n\n主要部である Sections/Content コンポーネントには、意図的に制約を設けていない。これにより、テンプレート内で臨床上の目的に合った任意の SECTION archetypeや ENTRY archetypeを組み込める。",
+  ['description', '-', 'use'] => "単独の検査または評価の結果、あるいは関連する一群の結果に関する情報を格納する汎用のarchetypeとして用いる。\n\nCOMPOSITION.report-result archetypeには、検査結果を保持する OBSERVATION archetypeが少なくとも一つ含まれると想定している。ただし、検査や評価の複雑さによっては、臨床的な文脈を漏れなく示すために他のarchetypeを含めてもよい。\n\n一般的なユースケースは次のとおりである。 \n- 検体に関連する 1 件以上の病理検査・臨床検査の結果。 \n- 時間に関連する 1 件以上の画像検査の結果。\n- 心電図の結果。 \n- オージオグラムによる聴力評価。\n\n主要部である Sections/Content コンポーネントには、意図的に制約を設けていない。これにより、テンプレート内で臨床上の目的に合った任意の SECTION archetypeや ENTRY archetypeを組み込める。",
 
   # Not to be used for reports that are not related to a result for a test or assessment. Use the generic COMPOSITION.report or purpose specific COMPOSITIONs as appropriate.
   # 
@@ -71,7 +71,7 @@ T = {
 
   # COMPOSITION > context/EVENT_CONTEXT > other_context/ITEM_TREE > items/ELEMENT
   # Multiple instances are allowed to represent different aspects or categories of status.
-  ['term', 'at0005', 'comment'] => "状態の異なる側面や区分を表すために、複数回の出現を許容する。",
+  ['term', 'at0005', 'comment'] => "異なる観点や区分の状態を表すために、複数回の出現を許容する。",
 
   # COMPOSITION > context/EVENT_CONTEXT > other_context/ITEM_TREE > items/CLUSTER
   # Extension

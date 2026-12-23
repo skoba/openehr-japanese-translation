@@ -5,14 +5,14 @@
 
 T = {
   # Generic container archetype to carry information that needs to be shared with others.
-  ['description', '-', 'purpose'] => "他者と共有する必要のある情報を収める汎用のコンテナarchetype。",
+  ['description', '-', 'purpose'] => "他者と共有する必要のある情報を格納する汎用のコンテナarchetype。",
 
   # Use as a generic archetype to carry information that needs to be shared with others, where no specialised archetype for a specific report type exists.
   # 
   # Common use cases are: documenting a response to a request for information; the outcome of testing; activities that have been performed; or events that have occurred.
   # 
   # The main Sections/Content component has been deliberately left unconstrained. This will allow it to be populated with any SECTION or ENTRY archetypes appropriate for the clinical purpose within a template.
-  ['description', '-', 'use'] => "特定の種類の報告書のために特殊化したarchetypeがない場合に、他者と共有する必要のある情報を収める汎用のarchetypeとして用いる。\n\n一般的なユースケースは、情報提供の依頼への回答、検査の結果、実施した行為、発生した出来事を文書化することである。\n\n主要部である Sections/Content コンポーネントには、意図的に制約を設けていない。これにより、テンプレート内で臨床上の目的に合った任意の SECTION archetypeや ENTRY archetypeを組み込める。",
+  ['description', '-', 'use'] => "特定の種類の報告書のために特殊化したarchetypeがない場合に、他者と共有する必要のある情報を格納する汎用のarchetypeとして用いる。\n\n一般的なユースケースは、情報提供依頼への回答、検査結果、実施した診療行為、発生した出来事を文書化することである。\n\n主要部である Sections/Content コンポーネントには、意図的に制約を設けていない。これにより、テンプレート内で臨床上の目的に合った任意の SECTION archetypeや ENTRY archetypeを組み込める。",
 
   # report
   ['description', '-', 'keywords'] => "報告書 | レポート | 報告",
@@ -54,7 +54,7 @@ T = {
 
   # COMPOSITION > context/EVENT_CONTEXT > other_context/ITEM_TREE > items/ELEMENT
   # Multiple instances are allowed to represent different aspects or categories of status.
-  ['term', 'at0005', 'comment'] => "状態の異なる側面や区分を表すために、複数回の出現を許容する。",
+  ['term', 'at0005', 'comment'] => "異なる観点や区分の状態を表すために、複数回の出現を許容する。",
 
   # COMPOSITION > context/EVENT_CONTEXT > other_context/ITEM_TREE > items/CLUSTER
   # Extension
@@ -85,12 +85,6 @@ T = {
 # note 列に残すメモ。迷った訳語には '要確認: ...' を付ける。
 NOTES = {
   # ['term', 'at0000', 'text'] => '要確認: ...',
-  ['description', '-', 'purpose'] => "要確認: Generic container archetype＝汎用のコンテナarchetype（他候補: 汎用の入れ物となる archetype）。carry＝収める（他候補: 運ぶ、伝達する）",
-  ['description', '-', 'use'] => "要確認: specialised archetype＝特殊化したarchetype（他候補: 専用の archetype。ADL の特殊化を指すとみた）。a response to a request for information＝情報提供の依頼への回答、outcome of testing＝検査の結果、activities＝行為（他候補: 活動）",
-  ['term', 'at0002', 'text'] => "要確認: Report ID＝報告書 ID（他候補: 報告書識別子、報告書番号）原文が identifier でなく ID なので「ID」とした",
-  ['term', 'at0005', 'text'] => "要確認: Status＝状態（他候補: 報告書の状態）status (qualifier slot)＝状態 に合わせた。components＝構成する個々の要素",
-  ['term', 'at0007', 'description'] => "要確認: narrative statement＝叙述的な記載（他候補: 叙述的な記述）。diagnostic report＝診断報告書（原文どおり。報告書全般の archetype だが原文は diagnostic report）",
-  ['term', 'at0007', 'comment'] => "要確認: cancellation＝中止（overall test status の cancelled＝中止 に合わせた。他候補: 取消）。recommended time frame for action＝対応の推奨時期。repeat the investigation＝再検査",
 }.freeze
 
 src, dst = ARGV
