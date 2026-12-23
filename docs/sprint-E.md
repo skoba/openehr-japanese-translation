@@ -51,6 +51,7 @@ CKM の版は 2026-12-18 に再取得（`scripts/fetch_ckm.sh E`）。2026-09-09
 
 ## 状態
 
-- 未着手: 3 本とも（Issue #116〜#118）。
+- 訳了: respiration.v2（#117、2026-12-23、要確認 15 行は未校正）。
+- 未着手: pulse_oximetry.v1（#118）、pulse.v2（#116）。
 - スプリント D の残り: problem_list.v2（PR #109、別セッション）、校正（report / report-result / height / body_mass_index / 検査 3 本）。
 - 保留: family_history.v2（#43）、service_request.v1 の 1.1.3 差分（#51）。

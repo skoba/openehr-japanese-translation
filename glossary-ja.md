@@ -646,6 +646,18 @@
 | Clinical interpretation | 臨床的解釈 | OBSERVATION.body_mass_index.v2 at0013。要確認（他候補: 臨床的判定）。underweight / normal / overweight / obese＝低体重 / 正常 / 過体重 / 肥満 |
 | percentiles / age-related reference charts / amputees | パーセンタイル / 年齢別の基準チャート / 切断者 | OBSERVATION.body_mass_index.v2 misuse / use。要確認（他候補: 年齢別の成長曲線） |
 | anorexia / bulimia / malnutrition / failure to thrive / Quetelet | 拒食症 / 過食症 / 栄養不良 / 成長障害 / ケトレー | OBSERVATION.body_mass_index.v2 keywords。要確認（他候補: 神経性やせ症、発育不全） |
+| Respiration (concept) / spontaneous breathing / respirations | 呼吸 / 自発呼吸 / 呼吸 | OBSERVATION.respiration.v2（2.0.12）。Rate＝呼吸数（要確認。画面ラベルとして概念を補う） |
+| Regularity / Regular / Irregular (breathing) | 規則性 / 規則的 / 不規則 | respiration.v2 at0005〜at0007。要確認（他候補: 整 / 不整。pulse.v2 の翻訳時に揃えるか検討） |
+| Depth: Normal / Shallow / Deep / Variable | 深さ：正常 / 浅い / 深い / 不定 | respiration.v2 at0016〜at0019、at0025。要確認: 不定（他候補: 変動あり） |
+| Presence / Present / Not detected | 有無 / あり / 検出されず | respiration.v2 at0062〜at0064。要確認（他候補: 存在、確認できず） |
+| Body position: Standing/upright / Sitting / Reclining / Lying / Prone | 体位：立位 / 座位 / 半座位 / 仰臥位 / 腹臥位 | respiration.v2 at0065〜at0069、at0071。要確認: Reclining＝半座位（blood_pressure.v2 の既存 ja は斜位）、Lying＝仰臥位（on their back。height.v2 / blood_pressure.v2 は臥位） |
+| Exertion / level of exertion | 労作 / 労作の程度 | respiration.v2 at0037。blood_pressure.v2 の既存 ja に合わせる。要確認（他候補: 運動負荷） |
+| Inspired oxygen | 吸入酸素 | respiration.v2 at0055。要確認（他候補: 吸入酸素濃度）。oxygen flow rate＝酸素流量 |
+| Clinical description | 臨床的記述 | respiration.v2 at0024。要確認（他候補: 臨床的な説明）。Clinical interpretation＝臨床的解釈 と対 |
+| respiratory distress / accessory muscles / apnoea / assisted ventilation | 呼吸窮迫 / 呼吸補助筋 / 無呼吸 / 補助換気 | respiration.v2。要確認: 呼吸窮迫（他候補: 呼吸困難） |
+| stridor / sighing / grunting / groaning / gasping | 吸気性喘鳴（ストライダー） / ため息 / 呻吟 / うめき / あえぎ | respiration.v2 at0024 comment。要確認 |
+| Kussmaul's respiration / Cheyne-Stokes respiration / tracheostomy | クスマウル呼吸 / チェーン・ストークス呼吸 / 気管切開 | respiration.v2 at0009 / at0056 comment |
+| incidental factors (confounding) | 偶発的な要因 | respiration.v2 at0056。要確認（他候補: 付随的な要因） |
 
 ## アーキタイプ別の確定訳（概念名）
 
@@ -692,3 +704,4 @@
 | openEHR-EHR-COMPOSITION.report-result.v1 (1.1.0) | 結果報告書 | Issue #81。校正済み（2026-12-23。time-related＝特定の時点に関連した）。report.v1 の特殊化（at0000.1）。親から継承したノード（at0000 報告書、at0002 報告書 ID、at0005 状態、at0007 コメント）は report.v1 と同じ訳 |
 | openEHR-EHR-OBSERVATION.height.v2 (2.1.1) | 身長（立位/臥位） | Issue #85。要確認（他候補: 身長/体長、身長）。at0004 身長（立位/臥位）、at0014 体位（at0016 立位、at0020 臥位）、at0019 交絡因子、at0018 コメント、at0011 機器、at0021 出生時。要確認 10 行は未校正 |
 | openEHR-EHR-OBSERVATION.body_mass_index.v2 (2.1.0) | 体格指数（BMI） | Issue #86。要確認（他候補: BMI）。at0004 BMI、at0013 臨床的解釈、at0012 コメント、at0011 交絡因子、at0006 入力方法（at0007 自動入力、at0008 直接入力）、at0010 計算式。要確認 7 行は未校正 |
+| openEHR-EHR-OBSERVATION.respiration.v2 (2.0.12) | 呼吸 | Issue #117。at0004 呼吸数、at0005 規則性、at0016 深さ、at0062 有無、at0009 臨床的解釈、at0024 臨床的記述、at0070 コメント、at0065 体位、at0037 労作、at0055 吸入酸素、at0056 交絡因子。要確認 15 行は未校正 |

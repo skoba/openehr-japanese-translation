@@ -1,0 +1,75 @@
+archetype	section	code	field	context	source	target	note
+openEHR-EHR-OBSERVATION.respiration.v2	description	-	purpose		To record the characteristics of spontaneous breathing by an individual.		
+openEHR-EHR-OBSERVATION.respiration.v2	description	-	use		Use to record the observed and measured characteristics of spontaneous breathing by an individual, including respiratory rate, depth and rhythm.\n\nRespirations are commonly recorded as one component of vital signs.		
+openEHR-EHR-OBSERVATION.respiration.v2	description	-	misuse		Not to be used to record the physical examination of the respiratory system - use the physical examination family of archetypes for this purpose, such as CLUSTER.exam-chest or CLUSTER.exam-lung.\n\nNot to be used to record other measurements related to breathing - use specific archetypes for the purpose, for example OBSERVATION.pulse_oximetry. \n\nNot to be used to record functional assessments of breathing - use specific archetypes for the purpose, for example OBSERVATION.pulmonary_function.\n\nNot to be used for recording details about individuals who are undergoing assisted ventilation.		
+openEHR-EHR-OBSERVATION.respiration.v2	description	-	keywords		respirations | breathing | breath | resps | respiration		
+openEHR-EHR-OBSERVATION.respiration.v2	description	-	copyright		© openEHR Foundation		
+openEHR-EHR-OBSERVATION.respiration.v2	term	at0000	text	OBSERVATION	Respiration		
+openEHR-EHR-OBSERVATION.respiration.v2	term	at0000	description	OBSERVATION	The characteristics of spontaneous breathing by an individual.		
+openEHR-EHR-OBSERVATION.respiration.v2	term	at0001	text	OBSERVATION > data/HISTORY	history		
+openEHR-EHR-OBSERVATION.respiration.v2	term	at0001	description	OBSERVATION > data/HISTORY	@ internal @		
+openEHR-EHR-OBSERVATION.respiration.v2	term	at0002	text	OBSERVATION > data/HISTORY > events/EVENT	Any event		
+openEHR-EHR-OBSERVATION.respiration.v2	term	at0002	description	OBSERVATION > data/HISTORY > events/EVENT	Default, unspecified point in time or interval event which may be explicitly defined in a template or at run-time.		
+openEHR-EHR-OBSERVATION.respiration.v2	term	at0003	text	OBSERVATION > data/HISTORY > events/EVENT > data/ITEM_TREE	List		
+openEHR-EHR-OBSERVATION.respiration.v2	term	at0003	description	OBSERVATION > data/HISTORY > events/EVENT > data/ITEM_TREE	@ internal @		
+openEHR-EHR-OBSERVATION.respiration.v2	term	at0004	text	OBSERVATION > data/HISTORY > events/EVENT > data/ITEM_TREE > items/ELEMENT	Rate		
+openEHR-EHR-OBSERVATION.respiration.v2	term	at0004	description	OBSERVATION > data/HISTORY > events/EVENT > data/ITEM_TREE > items/ELEMENT	The frequency of spontaneous breathing.		
+openEHR-EHR-OBSERVATION.respiration.v2	term	at0005	text	OBSERVATION > data/HISTORY > events/EVENT > data/ITEM_TREE > items/ELEMENT	Regularity		
+openEHR-EHR-OBSERVATION.respiration.v2	term	at0005	description	OBSERVATION > data/HISTORY > events/EVENT > data/ITEM_TREE > items/ELEMENT	The regularity of spontaneous breathing.		
+openEHR-EHR-OBSERVATION.respiration.v2	term	at0006	text		Regular		
+openEHR-EHR-OBSERVATION.respiration.v2	term	at0006	description		The breathing pattern is regular.		
+openEHR-EHR-OBSERVATION.respiration.v2	term	at0007	text		Irregular		
+openEHR-EHR-OBSERVATION.respiration.v2	term	at0007	description		The breathing pattern is not regular.		
+openEHR-EHR-OBSERVATION.respiration.v2	term	at0009	text	OBSERVATION > data/HISTORY > events/EVENT > data/ITEM_TREE > items/ELEMENT	Clinical interpretation		
+openEHR-EHR-OBSERVATION.respiration.v2	term	at0009	description	OBSERVATION > data/HISTORY > events/EVENT > data/ITEM_TREE > items/ELEMENT	Single word, phrase or brief description which represents the clinical meaning and significance of the respiration findings.		
+openEHR-EHR-OBSERVATION.respiration.v2	term	at0009	comment	OBSERVATION > data/HISTORY > events/EVENT > data/ITEM_TREE > items/ELEMENT	Coding with a terminology is preferred, where possible. For example: Normal breathing; Evidence of respiratory distress; Kussmaul's respiration; Cheyne-Stokes respiration; or Apnoeic episodes. Multiple statements are allowed. 		
+openEHR-EHR-OBSERVATION.respiration.v2	term	at0016	text	OBSERVATION > data/HISTORY > events/EVENT > data/ITEM_TREE > items/ELEMENT	Depth		
+openEHR-EHR-OBSERVATION.respiration.v2	term	at0016	description	OBSERVATION > data/HISTORY > events/EVENT > data/ITEM_TREE > items/ELEMENT	The depth of spontaneous breathing.		
+openEHR-EHR-OBSERVATION.respiration.v2	term	at0017	text		Normal		
+openEHR-EHR-OBSERVATION.respiration.v2	term	at0017	description		Normal depth of breathing.		
+openEHR-EHR-OBSERVATION.respiration.v2	term	at0018	text		Shallow		
+openEHR-EHR-OBSERVATION.respiration.v2	term	at0018	description		Shallow depth of breathing.		
+openEHR-EHR-OBSERVATION.respiration.v2	term	at0019	text		Deep		
+openEHR-EHR-OBSERVATION.respiration.v2	term	at0019	description		Deep breathing.		
+openEHR-EHR-OBSERVATION.respiration.v2	term	at0022	text	OBSERVATION > data/HISTORY > events/EVENT > state/ITEM_TREE	List		
+openEHR-EHR-OBSERVATION.respiration.v2	term	at0022	description	OBSERVATION > data/HISTORY > events/EVENT > state/ITEM_TREE	@ internal @		
+openEHR-EHR-OBSERVATION.respiration.v2	term	at0024	text	OBSERVATION > data/HISTORY > events/EVENT > data/ITEM_TREE > items/ELEMENT	Clinical description		
+openEHR-EHR-OBSERVATION.respiration.v2	term	at0024	description	OBSERVATION > data/HISTORY > events/EVENT > data/ITEM_TREE > items/ELEMENT	A narrative description about the spontaneous breathing of the individual.		
+openEHR-EHR-OBSERVATION.respiration.v2	term	at0024	comment	OBSERVATION > data/HISTORY > events/EVENT > data/ITEM_TREE > items/ELEMENT	For example: noting respiratory distress, use of accessory muscles or intermittent apnoea; noting characteristics such as stridor, sighing, grunting, groaning, gasping. \nConducting a full respiratory examination, then some of these findings might be more appropriately recorded as part of examination findings.		
+openEHR-EHR-OBSERVATION.respiration.v2	term	at0025	text		Variable		
+openEHR-EHR-OBSERVATION.respiration.v2	term	at0025	description		Variable depth of breathing.		
+openEHR-EHR-OBSERVATION.respiration.v2	term	at0037	text	OBSERVATION > data/HISTORY > events/EVENT > state/ITEM_TREE > items/CLUSTER	Exertion		
+openEHR-EHR-OBSERVATION.respiration.v2	term	at0037	description	OBSERVATION > data/HISTORY > events/EVENT > state/ITEM_TREE > items/CLUSTER	Details about physical exertion being undertaken during the examination.		
+openEHR-EHR-OBSERVATION.respiration.v2	term	at0037	comment	OBSERVATION > data/HISTORY > events/EVENT > state/ITEM_TREE > items/CLUSTER	The individual's level of exertion during, or just prior to, the observation.		
+openEHR-EHR-OBSERVATION.respiration.v2	term	at0055	text	OBSERVATION > data/HISTORY > events/EVENT > state/ITEM_TREE > items/CLUSTER	Inspired oxygen		
+openEHR-EHR-OBSERVATION.respiration.v2	term	at0055	description	OBSERVATION > data/HISTORY > events/EVENT > state/ITEM_TREE > items/CLUSTER	Details of the amount of oxygen being delivered to the individual at the time of observation.		
+openEHR-EHR-OBSERVATION.respiration.v2	term	at0055	comment	OBSERVATION > data/HISTORY > events/EVENT > state/ITEM_TREE > items/CLUSTER	Assumed values of 21% oxygen concentration, Fi02 of 0.21 and oxygen flow rate of 0 l/min or 0 ml/min.		
+openEHR-EHR-OBSERVATION.respiration.v2	term	at0056	text	OBSERVATION > data/HISTORY > events/EVENT > state/ITEM_TREE > items/ELEMENT	Confounding factors		
+openEHR-EHR-OBSERVATION.respiration.v2	term	at0056	description	OBSERVATION > data/HISTORY > events/EVENT > state/ITEM_TREE > items/ELEMENT	Identification of any issues or incidental factors that may impact on interpretation of the observation.		
+openEHR-EHR-OBSERVATION.respiration.v2	term	at0056	comment	OBSERVATION > data/HISTORY > events/EVENT > state/ITEM_TREE > items/ELEMENT	For example: level of anxiety, pain, feeding in infants, tracheostomy.		
+openEHR-EHR-OBSERVATION.respiration.v2	term	at0057	text	OBSERVATION > protocol/ITEM_TREE	Tree		
+openEHR-EHR-OBSERVATION.respiration.v2	term	at0057	description	OBSERVATION > protocol/ITEM_TREE	@ internal @		
+openEHR-EHR-OBSERVATION.respiration.v2	term	at0058	text	OBSERVATION > protocol/ITEM_TREE > items/CLUSTER	Extension		
+openEHR-EHR-OBSERVATION.respiration.v2	term	at0058	description	OBSERVATION > protocol/ITEM_TREE > items/CLUSTER	Additional information required to capture local context or to align with other reference models/formalisms.		
+openEHR-EHR-OBSERVATION.respiration.v2	term	at0058	comment	OBSERVATION > protocol/ITEM_TREE > items/CLUSTER	For example: local information requirements or additional metadata to align with FHIR.		
+openEHR-EHR-OBSERVATION.respiration.v2	term	at0062	text	OBSERVATION > data/HISTORY > events/EVENT > data/ITEM_TREE > items/ELEMENT	Presence		
+openEHR-EHR-OBSERVATION.respiration.v2	term	at0062	description	OBSERVATION > data/HISTORY > events/EVENT > data/ITEM_TREE > items/ELEMENT	Observation of spontaneous respiration.		
+openEHR-EHR-OBSERVATION.respiration.v2	term	at0062	comment	OBSERVATION > data/HISTORY > events/EVENT > data/ITEM_TREE > items/ELEMENT	This data element may be useful in extreme situations where a formal measurement of respiration rate is not possible. For example: a subject is unconscious and distant to the observer, such as trapped in a car or has fallen down a cliff. Presence of respiration can be implied if the 'Rate' >0 breaths/min.		
+openEHR-EHR-OBSERVATION.respiration.v2	term	at0063	text		Present		
+openEHR-EHR-OBSERVATION.respiration.v2	term	at0063	description		Respiratory movements are observed.		
+openEHR-EHR-OBSERVATION.respiration.v2	term	at0064	text		Not detected		
+openEHR-EHR-OBSERVATION.respiration.v2	term	at0064	description		Respiratory movements are not detected on observation.		
+openEHR-EHR-OBSERVATION.respiration.v2	term	at0065	text	OBSERVATION > data/HISTORY > events/EVENT > state/ITEM_TREE > items/ELEMENT	Body position		
+openEHR-EHR-OBSERVATION.respiration.v2	term	at0065	description	OBSERVATION > data/HISTORY > events/EVENT > state/ITEM_TREE > items/ELEMENT	The body position of the individual during the observation.		
+openEHR-EHR-OBSERVATION.respiration.v2	term	at0066	text		Standing/upright		
+openEHR-EHR-OBSERVATION.respiration.v2	term	at0066	description		The individual was standing, walking or running.		
+openEHR-EHR-OBSERVATION.respiration.v2	term	at0067	text		Sitting		
+openEHR-EHR-OBSERVATION.respiration.v2	term	at0067	description		The individual was sitting (for example, on a bed or chair).		
+openEHR-EHR-OBSERVATION.respiration.v2	term	at0068	text		Reclining		
+openEHR-EHR-OBSERVATION.respiration.v2	term	at0068	description		The individual was reclining at an approximate angle of 45 degrees, with the legs elevated to the level of the pelvis.		
+openEHR-EHR-OBSERVATION.respiration.v2	term	at0069	text		Lying		
+openEHR-EHR-OBSERVATION.respiration.v2	term	at0069	description		The individual was lying on their back.		
+openEHR-EHR-OBSERVATION.respiration.v2	term	at0070	text	OBSERVATION > data/HISTORY > events/EVENT > data/ITEM_TREE > items/ELEMENT	Comment		
+openEHR-EHR-OBSERVATION.respiration.v2	term	at0070	description	OBSERVATION > data/HISTORY > events/EVENT > data/ITEM_TREE > items/ELEMENT	Additional narrative about the respirations, not captured in other fields.		
+openEHR-EHR-OBSERVATION.respiration.v2	term	at0071	text		Prone		
+openEHR-EHR-OBSERVATION.respiration.v2	term	at0071	description		The individual was lying on their front.		

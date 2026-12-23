@@ -1,0 +1,75 @@
+archetype	section	code	field	context	source	target	note
+openEHR-EHR-OBSERVATION.respiration.v2	description	-	purpose		To record the characteristics of spontaneous breathing by an individual.	個人の自発呼吸の特徴を記録するため。	要確認: spontaneous breathing＝自発呼吸、characteristics＝特徴（他候補: 性状）
+openEHR-EHR-OBSERVATION.respiration.v2	description	-	use		Use to record the observed and measured characteristics of spontaneous breathing by an individual, including respiratory rate, depth and rhythm.\n\nRespirations are commonly recorded as one component of vital signs.	呼吸数、深さ、リズムなど、観察および測定した個人の自発呼吸の特徴を記録するために用いる。\n\n呼吸は一般に、バイタルサインの一項目として記録する。	
+openEHR-EHR-OBSERVATION.respiration.v2	description	-	misuse		Not to be used to record the physical examination of the respiratory system - use the physical examination family of archetypes for this purpose, such as CLUSTER.exam-chest or CLUSTER.exam-lung.\n\nNot to be used to record other measurements related to breathing - use specific archetypes for the purpose, for example OBSERVATION.pulse_oximetry. \n\nNot to be used to record functional assessments of breathing - use specific archetypes for the purpose, for example OBSERVATION.pulmonary_function.\n\nNot to be used for recording details about individuals who are undergoing assisted ventilation.	呼吸器系の身体診察の記録には、本archetypeではなく CLUSTER.exam-chest や CLUSTER.exam-lung など、身体診察用の一連のarchetypeを用いる。\n\n呼吸に関連する他の測定の記録には、本archetypeではなく OBSERVATION.pulse_oximetry などの専用のarchetypeを用いる。 \n\n呼吸機能の評価の記録には、本archetypeではなく OBSERVATION.pulmonary_function などの専用のarchetypeを用いる。\n\n補助換気を受けている個人に関する詳細情報の記録には用いない。	要確認: physical examination family of archetypes＝身体診察用の一連のarchetype。functional assessments of breathing＝呼吸機能の評価。assisted ventilation＝補助換気（他候補: 人工呼吸）。規則 4 の定型で訳した。原文の行末の空白は保持
+openEHR-EHR-OBSERVATION.respiration.v2	description	-	keywords		respirations | breathing | breath | resps | respiration	呼吸 | 呼吸運動 | 息 | 呼吸数 | 自発呼吸	要確認: respirations / breathing / breath / resps / respiration は日本語ではほぼ「呼吸」に重なるため、呼吸運動・息・呼吸数・自発呼吸に振り分けた
+openEHR-EHR-OBSERVATION.respiration.v2	description	-	copyright		© openEHR Foundation	© openEHR Foundation	
+openEHR-EHR-OBSERVATION.respiration.v2	term	at0000	text	OBSERVATION	Respiration	呼吸	
+openEHR-EHR-OBSERVATION.respiration.v2	term	at0000	description	OBSERVATION	The characteristics of spontaneous breathing by an individual.	個人の自発呼吸の特徴。	
+openEHR-EHR-OBSERVATION.respiration.v2	term	at0001	text	OBSERVATION > data/HISTORY	history	history	
+openEHR-EHR-OBSERVATION.respiration.v2	term	at0001	description	OBSERVATION > data/HISTORY	@ internal @	@ internal @	
+openEHR-EHR-OBSERVATION.respiration.v2	term	at0002	text	OBSERVATION > data/HISTORY > events/EVENT	Any event	任意のイベント	
+openEHR-EHR-OBSERVATION.respiration.v2	term	at0002	description	OBSERVATION > data/HISTORY > events/EVENT	Default, unspecified point in time or interval event which may be explicitly defined in a template or at run-time.	既定の、特定されていない時点または期間のイベント。テンプレートまたは実行時に明示的に定義できる。	
+openEHR-EHR-OBSERVATION.respiration.v2	term	at0003	text	OBSERVATION > data/HISTORY > events/EVENT > data/ITEM_TREE	List	List	
+openEHR-EHR-OBSERVATION.respiration.v2	term	at0003	description	OBSERVATION > data/HISTORY > events/EVENT > data/ITEM_TREE	@ internal @	@ internal @	
+openEHR-EHR-OBSERVATION.respiration.v2	term	at0004	text	OBSERVATION > data/HISTORY > events/EVENT > data/ITEM_TREE > items/ELEMENT	Rate	呼吸数	要確認: Rate＝呼吸数（他候補: 数、回数）画面ラベルとして概念を補った
+openEHR-EHR-OBSERVATION.respiration.v2	term	at0004	description	OBSERVATION > data/HISTORY > events/EVENT > data/ITEM_TREE > items/ELEMENT	The frequency of spontaneous breathing.	自発呼吸の頻度。	
+openEHR-EHR-OBSERVATION.respiration.v2	term	at0005	text	OBSERVATION > data/HISTORY > events/EVENT > data/ITEM_TREE > items/ELEMENT	Regularity	規則性	要確認: Regularity＝規則性、Regular / Irregular＝規則的 / 不規則（他候補: 整 / 不整。脈拍では「整 / 不整」が慣用だが、呼吸では「規則的 / 不規則」とした。pulse.v2 の翻訳時に揃えるか検討）
+openEHR-EHR-OBSERVATION.respiration.v2	term	at0005	description	OBSERVATION > data/HISTORY > events/EVENT > data/ITEM_TREE > items/ELEMENT	The regularity of spontaneous breathing.	自発呼吸の規則性。	
+openEHR-EHR-OBSERVATION.respiration.v2	term	at0006	text		Regular	規則的	
+openEHR-EHR-OBSERVATION.respiration.v2	term	at0006	description		The breathing pattern is regular.	呼吸パターンが規則的である。	
+openEHR-EHR-OBSERVATION.respiration.v2	term	at0007	text		Irregular	不規則	
+openEHR-EHR-OBSERVATION.respiration.v2	term	at0007	description		The breathing pattern is not regular.	呼吸パターンが規則的でない。	
+openEHR-EHR-OBSERVATION.respiration.v2	term	at0009	text	OBSERVATION > data/HISTORY > events/EVENT > data/ITEM_TREE > items/ELEMENT	Clinical interpretation	臨床的解釈	
+openEHR-EHR-OBSERVATION.respiration.v2	term	at0009	description	OBSERVATION > data/HISTORY > events/EVENT > data/ITEM_TREE > items/ELEMENT	Single word, phrase or brief description which represents the clinical meaning and significance of the respiration findings.	呼吸の所見の臨床的な意味と意義を表す、単語、語句、または簡潔な説明。	
+openEHR-EHR-OBSERVATION.respiration.v2	term	at0009	comment	OBSERVATION > data/HISTORY > events/EVENT > data/ITEM_TREE > items/ELEMENT	Coding with a terminology is preferred, where possible. For example: Normal breathing; Evidence of respiratory distress; Kussmaul's respiration; Cheyne-Stokes respiration; or Apnoeic episodes. Multiple statements are allowed. 	可能であれば、用語集によりコード化することが望ましい。例：正常呼吸、呼吸窮迫の所見、クスマウル呼吸、チェーン・ストークス呼吸、無呼吸発作。複数の記述を許容する。 	要確認: respiratory distress＝呼吸窮迫（他候補: 呼吸困難、呼吸促迫）。Apnoeic episodes＝無呼吸発作。Multiple statements are allowed＝複数の記述を許容する
+openEHR-EHR-OBSERVATION.respiration.v2	term	at0016	text	OBSERVATION > data/HISTORY > events/EVENT > data/ITEM_TREE > items/ELEMENT	Depth	深さ	
+openEHR-EHR-OBSERVATION.respiration.v2	term	at0016	description	OBSERVATION > data/HISTORY > events/EVENT > data/ITEM_TREE > items/ELEMENT	The depth of spontaneous breathing.	自発呼吸の深さ。	
+openEHR-EHR-OBSERVATION.respiration.v2	term	at0017	text		Normal	正常	
+openEHR-EHR-OBSERVATION.respiration.v2	term	at0017	description		Normal depth of breathing.	呼吸の深さが正常である。	
+openEHR-EHR-OBSERVATION.respiration.v2	term	at0018	text		Shallow	浅い	
+openEHR-EHR-OBSERVATION.respiration.v2	term	at0018	description		Shallow depth of breathing.	呼吸が浅い。	
+openEHR-EHR-OBSERVATION.respiration.v2	term	at0019	text		Deep	深い	
+openEHR-EHR-OBSERVATION.respiration.v2	term	at0019	description		Deep breathing.	呼吸が深い。	
+openEHR-EHR-OBSERVATION.respiration.v2	term	at0022	text	OBSERVATION > data/HISTORY > events/EVENT > state/ITEM_TREE	List	List	
+openEHR-EHR-OBSERVATION.respiration.v2	term	at0022	description	OBSERVATION > data/HISTORY > events/EVENT > state/ITEM_TREE	@ internal @	@ internal @	
+openEHR-EHR-OBSERVATION.respiration.v2	term	at0024	text	OBSERVATION > data/HISTORY > events/EVENT > data/ITEM_TREE > items/ELEMENT	Clinical description	臨床的記述	要確認: Clinical description＝臨床的記述（他候補: 臨床的な説明、臨床所見の記述）Clinical interpretation＝臨床的解釈 と対にした
+openEHR-EHR-OBSERVATION.respiration.v2	term	at0024	description	OBSERVATION > data/HISTORY > events/EVENT > data/ITEM_TREE > items/ELEMENT	A narrative description about the spontaneous breathing of the individual.	個人の自発呼吸についての叙述的な説明。	
+openEHR-EHR-OBSERVATION.respiration.v2	term	at0024	comment	OBSERVATION > data/HISTORY > events/EVENT > data/ITEM_TREE > items/ELEMENT	For example: noting respiratory distress, use of accessory muscles or intermittent apnoea; noting characteristics such as stridor, sighing, grunting, groaning, gasping. \nConducting a full respiratory examination, then some of these findings might be more appropriately recorded as part of examination findings.	例：呼吸窮迫、呼吸補助筋の使用、間欠的な無呼吸を記載する。吸気性喘鳴（ストライダー）、ため息、呻吟、うめき、あえぎなどの特徴を記載する。 \n呼吸器系の診察を一通り行う場合は、これらの所見の一部は診察所見として記録するほうが適切なことがある。	要確認: accessory muscles＝呼吸補助筋、stridor＝吸気性喘鳴（ストライダー）、sighing＝ため息、grunting＝呻吟、groaning＝うめき、gasping＝あえぎ。full respiratory examination＝呼吸器系の診察を一通り行う
+openEHR-EHR-OBSERVATION.respiration.v2	term	at0025	text		Variable	不定	要確認: Variable＝不定（他候補: 変動あり、一定しない）
+openEHR-EHR-OBSERVATION.respiration.v2	term	at0025	description		Variable depth of breathing.	呼吸の深さが一定しない。	
+openEHR-EHR-OBSERVATION.respiration.v2	term	at0037	text	OBSERVATION > data/HISTORY > events/EVENT > state/ITEM_TREE > items/CLUSTER	Exertion	労作	要確認: Exertion＝労作（blood_pressure.v2 の既存 ja に合わせた。他候補: 運動負荷）。level of exertion＝労作の程度
+openEHR-EHR-OBSERVATION.respiration.v2	term	at0037	description	OBSERVATION > data/HISTORY > events/EVENT > state/ITEM_TREE > items/CLUSTER	Details about physical exertion being undertaken during the examination.	診察中に行っていた身体的な労作に関する詳細情報。	
+openEHR-EHR-OBSERVATION.respiration.v2	term	at0037	comment	OBSERVATION > data/HISTORY > events/EVENT > state/ITEM_TREE > items/CLUSTER	The individual's level of exertion during, or just prior to, the observation.	観察中または観察直前の個人の労作の程度。	
+openEHR-EHR-OBSERVATION.respiration.v2	term	at0055	text	OBSERVATION > data/HISTORY > events/EVENT > state/ITEM_TREE > items/CLUSTER	Inspired oxygen	吸入酸素	要確認: Inspired oxygen＝吸入酸素（他候補: 吸入酸素濃度、酸素投与）。comment の Assumed values＝既定値は…とみなす。原文の「Fi02」（数字の 0）は原文どおり
+openEHR-EHR-OBSERVATION.respiration.v2	term	at0055	description	OBSERVATION > data/HISTORY > events/EVENT > state/ITEM_TREE > items/CLUSTER	Details of the amount of oxygen being delivered to the individual at the time of observation.	観察時に個人に投与していた酸素の量に関する詳細情報。	
+openEHR-EHR-OBSERVATION.respiration.v2	term	at0055	comment	OBSERVATION > data/HISTORY > events/EVENT > state/ITEM_TREE > items/CLUSTER	Assumed values of 21% oxygen concentration, Fi02 of 0.21 and oxygen flow rate of 0 l/min or 0 ml/min.	既定値は、酸素濃度 21%、Fi02 0.21、酸素流量 0 l/min または 0 ml/min とみなす。	
+openEHR-EHR-OBSERVATION.respiration.v2	term	at0056	text	OBSERVATION > data/HISTORY > events/EVENT > state/ITEM_TREE > items/ELEMENT	Confounding factors	交絡因子	
+openEHR-EHR-OBSERVATION.respiration.v2	term	at0056	description	OBSERVATION > data/HISTORY > events/EVENT > state/ITEM_TREE > items/ELEMENT	Identification of any issues or incidental factors that may impact on interpretation of the observation.	観察結果の解釈に影響する可能性のある問題や偶発的な要因。	要確認: incidental factors＝偶発的な要因（他候補: 付随的な要因）。Identification of は名詞止めで訳出しなかった。feeding in infants＝乳児の哺乳
+openEHR-EHR-OBSERVATION.respiration.v2	term	at0056	comment	OBSERVATION > data/HISTORY > events/EVENT > state/ITEM_TREE > items/ELEMENT	For example: level of anxiety, pain, feeding in infants, tracheostomy.	例：不安の程度、疼痛、乳児の哺乳、気管切開。	
+openEHR-EHR-OBSERVATION.respiration.v2	term	at0057	text	OBSERVATION > protocol/ITEM_TREE	Tree	Tree	
+openEHR-EHR-OBSERVATION.respiration.v2	term	at0057	description	OBSERVATION > protocol/ITEM_TREE	@ internal @	@ internal @	
+openEHR-EHR-OBSERVATION.respiration.v2	term	at0058	text	OBSERVATION > protocol/ITEM_TREE > items/CLUSTER	Extension	Extension	
+openEHR-EHR-OBSERVATION.respiration.v2	term	at0058	description	OBSERVATION > protocol/ITEM_TREE > items/CLUSTER	Additional information required to capture local context or to align with other reference models/formalisms.	ローカルな文脈を取り込むため、または他の参照モデルや形式手法と整合させるために必要な追加情報。	
+openEHR-EHR-OBSERVATION.respiration.v2	term	at0058	comment	OBSERVATION > protocol/ITEM_TREE > items/CLUSTER	For example: local information requirements or additional metadata to align with FHIR.	例：ローカルな情報要件や、FHIR に適合させるための追加メタデータ。	
+openEHR-EHR-OBSERVATION.respiration.v2	term	at0062	text	OBSERVATION > data/HISTORY > events/EVENT > data/ITEM_TREE > items/ELEMENT	Presence	有無	要確認: Presence＝有無（他候補: 呼吸の有無、存在）、Present / Not detected＝あり / 検出されず（他候補: 確認できず）。extreme situations＝極限的な状況。breaths/min＝回/分
+openEHR-EHR-OBSERVATION.respiration.v2	term	at0062	description	OBSERVATION > data/HISTORY > events/EVENT > data/ITEM_TREE > items/ELEMENT	Observation of spontaneous respiration.	自発呼吸の観察。	
+openEHR-EHR-OBSERVATION.respiration.v2	term	at0062	comment	OBSERVATION > data/HISTORY > events/EVENT > data/ITEM_TREE > items/ELEMENT	This data element may be useful in extreme situations where a formal measurement of respiration rate is not possible. For example: a subject is unconscious and distant to the observer, such as trapped in a car or has fallen down a cliff. Presence of respiration can be implied if the 'Rate' >0 breaths/min.	このデータエレメントは、呼吸数を正式に測定できない極限的な状況で役立つことがある。例：対象者に意識がなく、車内に閉じ込められている、崖から転落したなど、観察者から離れた場所にいる場合。「呼吸数」が 0 回/分を超えていれば、呼吸があるとみなせる。	
+openEHR-EHR-OBSERVATION.respiration.v2	term	at0063	text		Present	あり	
+openEHR-EHR-OBSERVATION.respiration.v2	term	at0063	description		Respiratory movements are observed.	呼吸運動が観察される。	
+openEHR-EHR-OBSERVATION.respiration.v2	term	at0064	text		Not detected	検出されず	
+openEHR-EHR-OBSERVATION.respiration.v2	term	at0064	description		Respiratory movements are not detected on observation.	観察では呼吸運動が検出されない。	
+openEHR-EHR-OBSERVATION.respiration.v2	term	at0065	text	OBSERVATION > data/HISTORY > events/EVENT > state/ITEM_TREE > items/ELEMENT	Body position	体位	
+openEHR-EHR-OBSERVATION.respiration.v2	term	at0065	description	OBSERVATION > data/HISTORY > events/EVENT > state/ITEM_TREE > items/ELEMENT	The body position of the individual during the observation.	観察中の個人の体位。	
+openEHR-EHR-OBSERVATION.respiration.v2	term	at0066	text		Standing/upright	立位	
+openEHR-EHR-OBSERVATION.respiration.v2	term	at0066	description		The individual was standing, walking or running.	個人は立っていた、歩いていた、または走っていた。	
+openEHR-EHR-OBSERVATION.respiration.v2	term	at0067	text		Sitting	座位	
+openEHR-EHR-OBSERVATION.respiration.v2	term	at0067	description		The individual was sitting (for example, on a bed or chair).	個人は座っていた（例：ベッドや椅子の上）。	
+openEHR-EHR-OBSERVATION.respiration.v2	term	at0068	text		Reclining	半座位	要確認: Reclining＝半座位（他候補: 斜位、リクライニング位、ファウラー位。blood_pressure.v2 の既存 ja は「斜位」）。description が 45 度で下肢挙上なので半座位とした
+openEHR-EHR-OBSERVATION.respiration.v2	term	at0068	description		The individual was reclining at an approximate angle of 45 degrees, with the legs elevated to the level of the pelvis.	個人は約 45 度の角度でもたれ、下肢を骨盤の高さまで挙上していた。	
+openEHR-EHR-OBSERVATION.respiration.v2	term	at0069	text		Lying	仰臥位	要確認: Lying＝仰臥位（他候補: 臥位。height.v2 / blood_pressure.v2 は「臥位」）。description が on their back で、Prone＝腹臥位 と対になるため仰臥位とした。Standing/upright＝立位、Body position＝体位
+openEHR-EHR-OBSERVATION.respiration.v2	term	at0069	description		The individual was lying on their back.	個人は仰向けに寝ていた。	
+openEHR-EHR-OBSERVATION.respiration.v2	term	at0070	text	OBSERVATION > data/HISTORY > events/EVENT > data/ITEM_TREE > items/ELEMENT	Comment	コメント	
+openEHR-EHR-OBSERVATION.respiration.v2	term	at0070	description	OBSERVATION > data/HISTORY > events/EVENT > data/ITEM_TREE > items/ELEMENT	Additional narrative about the respirations, not captured in other fields.	他の項目には収まらない呼吸についての追加の記述。	
+openEHR-EHR-OBSERVATION.respiration.v2	term	at0071	text		Prone	腹臥位	
+openEHR-EHR-OBSERVATION.respiration.v2	term	at0071	description		The individual was lying on their front.	個人はうつ伏せに寝ていた。	
