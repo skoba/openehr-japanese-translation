@@ -665,6 +665,15 @@
 | stridor / sighing / grunting / groaning / gasping | 吸気性喘鳴（ストライダー） / ため息 / 呻吟 / うめき / あえぎ | respiration.v2 at0024 comment。要確認 |
 | Kussmaul's respiration / Cheyne-Stokes respiration / tracheostomy | クスマウル呼吸 / チェーン・ストークス呼吸 / 気管切開 | respiration.v2 at0009 / at0056 comment |
 | incidental factors (confounding) | 偶発的な要因 | respiration.v2 at0056。要確認（他候補: 付随的な要因） |
+| Pulse oximetry (concept) / pulse CO-oximetry / oximeter | パルスオキシメトリ / パルス CO オキシメトリ / オキシメータ | OBSERVATION.pulse_oximetry.v1（1.1.6）。要確認（他候補: 経皮的酸素飽和度測定） |
+| SpO₂ / SpOC / SpCO / SpMet | SpO₂ / SpOC / SpCO / SpMet | pulse_oximetry.v1 at0006 / at0044〜at0046。記号は英字のまま。oxygen saturation＝酸素飽和度、oxygen content＝酸素含量 |
+| oxyhaemoglobin / deoxyhaemoglobin / carboxyhaemoglobin / methaemoglobin | 酸素化ヘモグロビン / 脱酸素化ヘモグロビン / カルボキシヘモグロビン / メトヘモグロビン | pulse_oximetry.v1。要確認（他候補: オキシヘモグロビン / デオキシヘモグロビン） |
+| Sensor site / Oximetry device | センサー装着部位 / オキシメトリ機器 | pulse_oximetry.v1 at0009 / at0018。要確認（他候補: 測定部位 / オキシメータ）。index finger / earlobe＝示指 / 耳朶 |
+| Waveform / Multimedia image (slots) | 波形 / マルチメディア画像 | pulse_oximetry.v1 at0054 / at0060。Multimedia representation＝マルチメディア表現 と区別する。要確認 |
+| Interpretation | 解釈 | pulse_oximetry.v1 at0058。要確認（他候補: 臨床的解釈）。Clinical interpretation＝臨床的解釈 と区別する |
+| Pre/post-ductal / Pre-ductal / Post-ductal / patent ductus arteriosus | 動脈管前・後 / 動脈管前 / 動脈管後 / 動脈管開存症 | pulse_oximetry.v1 at0061〜at0063。要確認（他候補: 管前 / 管後）。Indeterminate＝判定不能 |
+| blood gas / transcutaneous / end-tidal CO₂ / cerebral oximetry / plethysmography | 血液ガス / 経皮 / 呼気終末 CO₂ / 脳オキシメトリ / プレチスモグラフィ | pulse_oximetry.v1 misuse。要確認（他候補: 容積脈波記録）。invasive / non-invasive＝侵襲的 / 非侵襲的 |
+| hypoxaemia / poor perfusion / motion / peripheral hypothermia / sedation | 低酸素血症 / 灌流不良 / 体動 / 末梢の低体温 / 鎮静 | pulse_oximetry.v1 at0016 / at0058 comment。要確認（他候補: 末梢循環不全） |
 | concern / health issue thread | 懸念点 / 健康上の問題の経過 | SECTION.problem_list.v0 at0001。校正 2026-12-25 で確定（旧: 懸念。他候補: 懸念事項、臨床的問題）。リストの項目を指す名詞としては「懸念点」。「臨床的問題」は並列する problem＝プロブレム と紛れるので採らない。patient concerns＝患者の懸念（service_request.v1）、文中の一般的な concerns＝懸念事項（problem_diagnosis.v1 purpose）はそのまま。health issues＝健康上の問題 に合わせる |
 | positive statement (about presence) / positive statement (about exclusion / no information), positive exclusion | 〜があることを肯定的に述べる記述 / 〜が除外されること・情報がないことを明示的に述べる記述 | problem_list.v2 / problem_list.v0、problem_diagnosis.v1 misuse。校正 2026-12-25 で確定。positive の訳は前に来る語で変える。存在は「肯定的に」でよいが、除外や情報なしを「肯定」するのは日本語として矛盾するので「明示的に」（旧: ないことを肯定的に述べる記述、除外する旨を肯定的に記述） |
 | Exclusion statement / Absent information (slots) | 除外の記述 / 欠落情報 | SECTION.problem_list.v0 at0003 / at0004。EVALUATION.exclusion_global / EVALUATION.absence が入る。校正 2026-12-25 で確定（旧: 情報なし）。absence of any information＝情報の欠落 と対応。記録例の "No information available …" は「…に関する情報なし」 |
@@ -718,4 +727,5 @@
 | openEHR-EHR-OBSERVATION.height.v2 (2.1.1) | 身長（立位/臥位） | Issue #85。要確認（他候補: 身長/体長、身長）。at0004 身長（立位/臥位）、at0014 体位（at0016 立位、at0020 臥位）、at0019 交絡因子、at0018 コメント、at0011 機器、at0021 出生時。要確認 10 行は未校正 |
 | openEHR-EHR-OBSERVATION.body_mass_index.v2 (2.1.0) | 体格指数（BMI） | Issue #86。要確認（他候補: BMI）。at0004 BMI、at0013 臨床的解釈、at0012 コメント、at0011 交絡因子、at0006 入力方法（at0007 自動入力、at0008 直接入力）、at0010 計算式。要確認 7 行は未校正 |
 | openEHR-EHR-OBSERVATION.respiration.v2 (2.0.12) | 呼吸 | Issue #117。at0004 呼吸数、at0005 規則性、at0016 深さ、at0062 有無、at0009 臨床的解釈、at0024 臨床的記述、at0070 コメント、at0065 体位、at0037 労作、at0055 吸入酸素、at0056 交絡因子。要確認 15 行は未校正 |
+| openEHR-EHR-OBSERVATION.pulse_oximetry.v1 (1.1.6) | パルスオキシメトリ | Issue #118。at0006 SpO₂、at0044 SpOC、at0045 SpCO、at0046 SpMet、at0054 波形、at0060 マルチメディア画像、at0058 解釈、at0036 コメント、at0015 吸入酸素、at0034 労作、at0016 交絡因子、at0009 センサー装着部位、at0061 動脈管前・後、at0018 オキシメトリ機器。要確認 13 行は未校正 |
 | openEHR-EHR-SECTION.problem_list.v0 (0.0.1-alpha) | プロブレムリスト | Issue #107。校正 2026-12-25。COMPOSITION.problem_list.v2 と同じ概念名。at0001 プロブレム、診断、懸念点、健康上の問題の経過、at0002 処置、at0003 除外の記述、at0004 欠落情報 |
