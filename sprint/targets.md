@@ -57,10 +57,10 @@
 | 25 | openEHR-EHR-COMPOSITION.report-result.v1 | 結果報告書 | published | 7 | LabResultReport / bmi_calculation デモの親 |
 | 26 | openEHR-EHR-COMPOSITION.report.v1 | 報告書 | published | 6 | 25 の親アーキタイプ（特殊化元） |
 | 27 | openEHR-EHR-COMPOSITION.encounter.v1 | 診察 | published | 3 | patient_blood_pressure / CardiologyEncounter デモ |
-| 28 | openEHR-EHR-COMPOSITION.problem_list.v2 | 問題リスト | published | 3 | ProblemList デモ |
+| 28 | openEHR-EHR-COMPOSITION.problem_list.v2 | プロブレムリスト | published | 3 | ProblemList デモ |
 | 29 | openEHR-EHR-OBSERVATION.height.v2 | 身長（立位/臥位） | published | 15 | BMI デモ |
 | 30 | openEHR-EHR-OBSERVATION.body_mass_index.v2 | BMI | published | 15 | BMI デモ |
-| 40 | openEHR-EHR-SECTION.problem_list.v0 | プロブレムリスト | in_development 0.0.1-alpha | 5 | 1 号用紙（病名登録）テンプレート向け。28 の中でプロブレム・診断を並べる SECTION（Issue #107、2026-12-07 追加）。CKM-mirror の 0.0.1-alpha を使用（CKM 本体の最新状態は未確認） |
+| 43 | openEHR-EHR-SECTION.problem_list.v0 | プロブレムリスト | in_development 0.0.1-alpha | 5 | 1 号用紙（病名登録）テンプレート向け。28 の中でプロブレム・診断を並べる SECTION（Issue #107、2026-12-07 追加）。CKM-mirror の 0.0.1-alpha を使用（CKM 本体の最新状態は未確認） |
 
 ## E. バイタルサインの残り
 

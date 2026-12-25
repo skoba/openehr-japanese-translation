@@ -41,4 +41,4 @@ A	39	openEHR-DEMOGRAPHIC-PARTY_IDENTITY.person_name.v0	人名	in_development 0.0
 C	40	openEHR-EHR-OBSERVATION.progress_note.v1	経過記録	published 1.1.2	7	医療従事者の視点で書く叙述的な経過記録（看護の勤務交代時の記録、医師の日々の記録など）。2026-11-29 追加（小林の指示。対象に入っていなかったので、進行中のスプリント C に含める）
 C	41	openEHR-EHR-COMPOSITION.progress_note.v0	経過記録	in_development v0（DRAFT）		経過記録の文書（OBSERVATION.progress_note や SECTION.soap を収める COMPOSITION）。2026-11-29 追加（小林の指示。進行中のスプリント C に含める）。v0 なので改版リスクあり
 C	42	openEHR-EHR-SECTION.soap.v0	SOAP 見出し	in_development v0（DRAFT）		SOAP（主観的情報・客観的情報・評価・計画）形式の節見出し。2026-11-29 追加（小林の指示。進行中のスプリント C に含める）。v0 なので改版リスクあり
-D	40	openEHR-EHR-SECTION.problem_list.v0	プロブレムリスト	in_development 0.0.1-alpha	5	1 号用紙（病名登録）テンプレート向け。COMPOSITION.problem_list.v2（#28）の中でプロブレム・診断を並べる SECTION（Issue #107、2026-12-07 追加）。CKM-mirror の 0.0.1-alpha を使用（CKM 本体の最新状態は未確認）
+D	43	openEHR-EHR-SECTION.problem_list.v0	プロブレムリスト	in_development 0.0.1-alpha	5	1 号用紙（病名登録）テンプレート向け。COMPOSITION.problem_list.v2（#28）の中でプロブレム・診断を並べる SECTION（Issue #107、2026-12-07 追加）。CKM-mirror の 0.0.1-alpha を使用（CKM 本体の最新状態は未確認）

@@ -42,3 +42,4 @@ openEHR-EHR-OBSERVATION.height.v2	review	2.1.1		2026-12-18
 openEHR-EHR-OBSERVATION.body_mass_index.v2	review	2.1.0		2026-12-18
 openEHR-EHR-OBSERVATION.respiration.v2	review	2.0.12		2026-12-23
 openEHR-EHR-SECTION.problem_list.v0	review	0.0.1-alpha		2026-12-07
+openEHR-EHR-COMPOSITION.problem_list.v2	review	2.0.2		2026-12-07
