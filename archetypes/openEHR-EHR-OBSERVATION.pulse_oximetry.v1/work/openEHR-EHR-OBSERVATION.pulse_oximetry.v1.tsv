@@ -1,0 +1,60 @@
+archetype	section	code	field	context	source	target	note
+openEHR-EHR-OBSERVATION.pulse_oximetry.v1	description	-	purpose		To record blood oxygen and related measurements, measured by pulse oximetry or pulse CO-oximetry.		
+openEHR-EHR-OBSERVATION.pulse_oximetry.v1	description	-	use		Use to record blood oxygen and related measurements, measured by pulse oximetry or pulse CO-oximetry.\n\nWaveforms should be recorded here when used to document quality of the blood gas measurement.		
+openEHR-EHR-OBSERVATION.pulse_oximetry.v1	description	-	misuse		Not used for other non-invasive blood gas measurements such as transcutaneous CO₂, lateral end-tidal CO₂ or non-invasive cerebral oximetry.\n\nNot to be used for recording plethysmography. Use another appropriate archetype for this purpose.\n\nNot to be used for recording another type of measurement, such as pulse rate, where the recording device also provides this. This should be recorded in a separate archetype, appropriate for that particular measurement to allow consistent querying. In this example, record the pulse rate in the OBSERVATION.pulse archetype.\n\nNot to be used to record any peripheral blood gas measurement that involves direct contact with blood. For example, PaO₂, PaCO₂ should be recorded using the OBSERVATION.laboratory_test_result archetype.\n\nNot to be used to record invasive blood gas measurement. For example, arterial (SaO₂), venous (SvO₂) oxygen saturation or Oxygen content (CaOC) which are usually determined by invasive methods such as laboratory blood gases or vascular catheter devices. These should also be recorded within the OBSERVATION.laboratory_test_result archetype.		
+openEHR-EHR-OBSERVATION.pulse_oximetry.v1	description	-	keywords		oxygen | oxygenation | saturation | SpO2 | spMet | spCO | spOC | carboxyhaemoglobin | methaemoglobin | pulse | oximeter | oximetry | concentration | partial | pressure | non-invasive | vital | O2 | SaO₂ | SaO2 | sat | sats | hypoxaemia		
+openEHR-EHR-OBSERVATION.pulse_oximetry.v1	description	-	copyright		© openEHR Foundation		
+openEHR-EHR-OBSERVATION.pulse_oximetry.v1	term	at0000	text	OBSERVATION	Pulse oximetry		
+openEHR-EHR-OBSERVATION.pulse_oximetry.v1	term	at0000	description	OBSERVATION	Blood oxygen and related measurements, measured by pulse oximetry or pulse CO-oximetry.		
+openEHR-EHR-OBSERVATION.pulse_oximetry.v1	term	at0001	text	OBSERVATION > data/HISTORY	Event Series		
+openEHR-EHR-OBSERVATION.pulse_oximetry.v1	term	at0001	description	OBSERVATION > data/HISTORY	@ internal @		
+openEHR-EHR-OBSERVATION.pulse_oximetry.v1	term	at0002	text	OBSERVATION > data/HISTORY > events/EVENT	Any event		
+openEHR-EHR-OBSERVATION.pulse_oximetry.v1	term	at0002	description	OBSERVATION > data/HISTORY > events/EVENT	Default, unspecified point in time or interval event which may be explicitly defined in a template or at run-time.		
+openEHR-EHR-OBSERVATION.pulse_oximetry.v1	term	at0003	text	OBSERVATION > data/HISTORY > events/EVENT > data/ITEM_TREE	Tree		
+openEHR-EHR-OBSERVATION.pulse_oximetry.v1	term	at0003	description	OBSERVATION > data/HISTORY > events/EVENT > data/ITEM_TREE	@ internal @		
+openEHR-EHR-OBSERVATION.pulse_oximetry.v1	term	at0006	text	OBSERVATION > data/HISTORY > events/EVENT > data/ITEM_TREE > items/ELEMENT	SpO₂		
+openEHR-EHR-OBSERVATION.pulse_oximetry.v1	term	at0006	description	OBSERVATION > data/HISTORY > events/EVENT > data/ITEM_TREE > items/ELEMENT	The saturation of oxygen in the peripheral blood, measured via pulse oximetry.		
+openEHR-EHR-OBSERVATION.pulse_oximetry.v1	term	at0006	comment	OBSERVATION > data/HISTORY > events/EVENT > data/ITEM_TREE > items/ELEMENT	SpO₂ is defined as the percentage of oxyhaemoglobin (HbO₂) to the total concentration of haemoglobin (HbO₂ + deoxyhaemoglobin) in peripheral blood.		
+openEHR-EHR-OBSERVATION.pulse_oximetry.v1	term	at0007	text	OBSERVATION > protocol/ITEM_TREE	List		
+openEHR-EHR-OBSERVATION.pulse_oximetry.v1	term	at0007	description	OBSERVATION > protocol/ITEM_TREE	@ internal @		
+openEHR-EHR-OBSERVATION.pulse_oximetry.v1	term	at0009	text	OBSERVATION > protocol/ITEM_TREE > items/ELEMENT	Sensor site		
+openEHR-EHR-OBSERVATION.pulse_oximetry.v1	term	at0009	description	OBSERVATION > protocol/ITEM_TREE > items/ELEMENT	The site of the measurement sensor.		
+openEHR-EHR-OBSERVATION.pulse_oximetry.v1	term	at0009	comment	OBSERVATION > protocol/ITEM_TREE > items/ELEMENT	For example: Right index finger, left earlobe. Coding with a terminology is preferred, if possible.		
+openEHR-EHR-OBSERVATION.pulse_oximetry.v1	term	at0014	text	OBSERVATION > data/HISTORY > events/EVENT > state/ITEM_TREE	Tree		
+openEHR-EHR-OBSERVATION.pulse_oximetry.v1	term	at0014	description	OBSERVATION > data/HISTORY > events/EVENT > state/ITEM_TREE	@ internal @		
+openEHR-EHR-OBSERVATION.pulse_oximetry.v1	term	at0015	text	OBSERVATION > data/HISTORY > events/EVENT > state/ITEM_TREE > items/CLUSTER	Inspired oxygen		
+openEHR-EHR-OBSERVATION.pulse_oximetry.v1	term	at0015	description	OBSERVATION > data/HISTORY > events/EVENT > state/ITEM_TREE > items/CLUSTER	Details of the amount of oxygen available to the subject at the time of observation.		
+openEHR-EHR-OBSERVATION.pulse_oximetry.v1	term	at0015	comment	OBSERVATION > data/HISTORY > events/EVENT > state/ITEM_TREE > items/CLUSTER	Assumed values of 21% oxygen concentration, Fi0₂ of 0.21 and oxygen flow rate of 0 l/min or 0 ml/min.		
+openEHR-EHR-OBSERVATION.pulse_oximetry.v1	term	at0016	text	OBSERVATION > data/HISTORY > events/EVENT > state/ITEM_TREE > items/ELEMENT	Confounding factors		
+openEHR-EHR-OBSERVATION.pulse_oximetry.v1	term	at0016	description	OBSERVATION > data/HISTORY > events/EVENT > state/ITEM_TREE > items/ELEMENT	Comment on and record other incidental factors that may be affect interpretation of the observation.		
+openEHR-EHR-OBSERVATION.pulse_oximetry.v1	term	at0016	comment	OBSERVATION > data/HISTORY > events/EVENT > state/ITEM_TREE > items/ELEMENT	For example, motion, pain, poor perfusion, infant feeding, peripheral hypothermia, sedation.		
+openEHR-EHR-OBSERVATION.pulse_oximetry.v1	term	at0018	text	OBSERVATION > protocol/ITEM_TREE > items/CLUSTER	Oximetry device		
+openEHR-EHR-OBSERVATION.pulse_oximetry.v1	term	at0018	description	OBSERVATION > protocol/ITEM_TREE > items/CLUSTER	Details of the non-invasive oximetry device used.		
+openEHR-EHR-OBSERVATION.pulse_oximetry.v1	term	at0034	text	OBSERVATION > data/HISTORY > events/EVENT > state/ITEM_TREE > items/CLUSTER	Exertion		
+openEHR-EHR-OBSERVATION.pulse_oximetry.v1	term	at0034	description	OBSERVATION > data/HISTORY > events/EVENT > state/ITEM_TREE > items/CLUSTER	Details about physical activity undertaken at the time of measurement.		
+openEHR-EHR-OBSERVATION.pulse_oximetry.v1	term	at0036	text	OBSERVATION > data/HISTORY > events/EVENT > data/ITEM_TREE > items/ELEMENT	Comment		
+openEHR-EHR-OBSERVATION.pulse_oximetry.v1	term	at0036	description	OBSERVATION > data/HISTORY > events/EVENT > data/ITEM_TREE > items/ELEMENT	A text comment about the pulse oximetry result.		
+openEHR-EHR-OBSERVATION.pulse_oximetry.v1	term	at0044	text	OBSERVATION > data/HISTORY > events/EVENT > data/ITEM_TREE > items/ELEMENT	SpOC		
+openEHR-EHR-OBSERVATION.pulse_oximetry.v1	term	at0044	description	OBSERVATION > data/HISTORY > events/EVENT > data/ITEM_TREE > items/ELEMENT	The oxygen content of the peripheral blood, calculated based on pulse oximetry and pulse CO-oximetry.		
+openEHR-EHR-OBSERVATION.pulse_oximetry.v1	term	at0045	text	OBSERVATION > data/HISTORY > events/EVENT > data/ITEM_TREE > items/ELEMENT	SpCO		
+openEHR-EHR-OBSERVATION.pulse_oximetry.v1	term	at0045	description	OBSERVATION > data/HISTORY > events/EVENT > data/ITEM_TREE > items/ELEMENT	The saturation of carboxyhaemoglobin in the peripheral blood, measured via pulse CO-oximetry.		
+openEHR-EHR-OBSERVATION.pulse_oximetry.v1	term	at0046	text	OBSERVATION > data/HISTORY > events/EVENT > data/ITEM_TREE > items/ELEMENT	SpMet		
+openEHR-EHR-OBSERVATION.pulse_oximetry.v1	term	at0046	description	OBSERVATION > data/HISTORY > events/EVENT > data/ITEM_TREE > items/ELEMENT	The saturation of methaemoglobin in the peripheral blood, measured via pulse CO-oximetry.		
+openEHR-EHR-OBSERVATION.pulse_oximetry.v1	term	at0054	text	OBSERVATION > data/HISTORY > events/EVENT > data/ITEM_TREE > items/CLUSTER	Waveform		
+openEHR-EHR-OBSERVATION.pulse_oximetry.v1	term	at0054	description	OBSERVATION > data/HISTORY > events/EVENT > data/ITEM_TREE > items/CLUSTER	A waveform reading associated with the oximetry measurement.		
+openEHR-EHR-OBSERVATION.pulse_oximetry.v1	term	at0058	text	OBSERVATION > data/HISTORY > events/EVENT > data/ITEM_TREE > items/ELEMENT	Interpretation		
+openEHR-EHR-OBSERVATION.pulse_oximetry.v1	term	at0058	description	OBSERVATION > data/HISTORY > events/EVENT > data/ITEM_TREE > items/ELEMENT	Single word, phrase or brief description which represents the clinical meaning and significance of the measurements.		
+openEHR-EHR-OBSERVATION.pulse_oximetry.v1	term	at0058	comment	OBSERVATION > data/HISTORY > events/EVENT > data/ITEM_TREE > items/ELEMENT	Coding with a terminology is preferred, if possible. For example, normal oxygen saturation or hypoxaemia.		
+openEHR-EHR-OBSERVATION.pulse_oximetry.v1	term	at0059	text	OBSERVATION > protocol/ITEM_TREE > items/CLUSTER	Extension		
+openEHR-EHR-OBSERVATION.pulse_oximetry.v1	term	at0059	description	OBSERVATION > protocol/ITEM_TREE > items/CLUSTER	Additional information required to capture local context or to align with other reference models/formalisms.		
+openEHR-EHR-OBSERVATION.pulse_oximetry.v1	term	at0059	comment	OBSERVATION > protocol/ITEM_TREE > items/CLUSTER	e.g. Local hospital departmental infomation or additional metadata to align with HL7 or CDISC equivalents.		
+openEHR-EHR-OBSERVATION.pulse_oximetry.v1	term	at0060	text	OBSERVATION > data/HISTORY > events/EVENT > data/ITEM_TREE > items/CLUSTER	Multimedia image		
+openEHR-EHR-OBSERVATION.pulse_oximetry.v1	term	at0060	description	OBSERVATION > data/HISTORY > events/EVENT > data/ITEM_TREE > items/CLUSTER	Details of a series of oximetry readings, other than waveforms, expressed as a multimedia image or series of images. Waveforms should be recorded using the Waveform slot and associated cluster archetype.		
+openEHR-EHR-OBSERVATION.pulse_oximetry.v1	term	at0061	text	OBSERVATION > protocol/ITEM_TREE > items/ELEMENT	Pre/post-ductal		
+openEHR-EHR-OBSERVATION.pulse_oximetry.v1	term	at0061	description	OBSERVATION > protocol/ITEM_TREE > items/ELEMENT	Sensor site relative to the ductus arteriosus in neonates, to determine whether the blood supply to limb of the sensor site is pre- or post-ductal in cases of patent ductus arteriosus.		
+openEHR-EHR-OBSERVATION.pulse_oximetry.v1	term	at0062	text		Pre-ductal		
+openEHR-EHR-OBSERVATION.pulse_oximetry.v1	term	at0062	description		The sensor site is pre-ductal.		
+openEHR-EHR-OBSERVATION.pulse_oximetry.v1	term	at0063	text		Post-ductal		
+openEHR-EHR-OBSERVATION.pulse_oximetry.v1	term	at0063	description		The sensor site is post-ductal.		
+openEHR-EHR-OBSERVATION.pulse_oximetry.v1	term	at0064	text		Indeterminate		
+openEHR-EHR-OBSERVATION.pulse_oximetry.v1	term	at0064	description		Unable to assess whether the sensor site is pre- or post-ductal.		
