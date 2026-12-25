@@ -1,0 +1,39 @@
+archetype	section	code	field	context	source	target	note
+openEHR-EHR-OBSERVATION.height.v2	description	-	purpose		To record the length of the body from crown of head to sole of foot of an individual - either measured or approximated, and either in a standing or recumbent position.		
+openEHR-EHR-OBSERVATION.height.v2	description	-	use		To be used for recording the measured height or body length of an individual at any point in time.  A statement identifying the physical incompleteness of the body can be recorded in the 'Confounding factors' protocol element, if required.  This is the usual archetype to be used for a typical measurement of height or body length, independent of the clinical setting.\n\nCan also be used for recording an approximation of height or body length measurement in a clinical scenario where it is not possible to measure an accurate height or length - for example, measuring an uncooperative child.  This is not modelled explicitly in the archetype as the openEHR Reference model allows approximations  for any Quantity data type by setting the attribute Magnitude_status to the value '~'.  At implementation, for example, an application user interface could allow clinicians to select an appropriately labelled check box adjacent to the Height data field to indicate that the recorded height is an approximation, rather than actual.\n\nIn general, length measurements are recommended for children under 2 years of age and individuals who cannot stand; height measurements for all others.\n\nWhen recording the first length of an infant shortly after birth, \"birth length\", use the event \"Birth\".\n\nUse to record growth or loss of height.  This can currently be modelled by constraining the 'any event' to an interval event within a template, with the associated mathematical function of increase or decrease, as appropriate.		
+openEHR-EHR-OBSERVATION.height.v2	description	-	misuse		Not to be used to record an adjusted height, a calculation of the full height of a person who for example are missing parts or all of the lower limbs, or has contractures. A calculated height may be based on measurements of other body parts, and an algorithm. Use specific archetypes for this purpose.\n\nNot to be used to record growth velocity.\n\nNot to be used to record the length of an object or specific body part.		
+openEHR-EHR-OBSERVATION.height.v2	description	-	keywords		shrinkage | increase | decrease | height loss | height | length | growth		
+openEHR-EHR-OBSERVATION.height.v2	description	-	copyright		© openEHR Foundation		
+openEHR-EHR-OBSERVATION.height.v2	term	at0000	text	OBSERVATION	Height/Length		
+openEHR-EHR-OBSERVATION.height.v2	term	at0000	description	OBSERVATION	Height, or body length, is measured from crown of head to sole of foot.		
+openEHR-EHR-OBSERVATION.height.v2	term	at0000	comment	OBSERVATION	Height is measured with the individual in a standing position and body length in a recumbent position.		
+openEHR-EHR-OBSERVATION.height.v2	term	at0001	text	OBSERVATION > data/HISTORY	history		
+openEHR-EHR-OBSERVATION.height.v2	term	at0001	description	OBSERVATION > data/HISTORY	@ internal @		
+openEHR-EHR-OBSERVATION.height.v2	term	at0002	text	OBSERVATION > data/HISTORY > events/EVENT	Any event		
+openEHR-EHR-OBSERVATION.height.v2	term	at0002	description	OBSERVATION > data/HISTORY > events/EVENT	Default, unspecified point in time or interval event which may be explicitly defined in a template or at run-time.		
+openEHR-EHR-OBSERVATION.height.v2	term	at0003	text	OBSERVATION > data/HISTORY > events/EVENT > data/ITEM_TREE	Simple		
+openEHR-EHR-OBSERVATION.height.v2	term	at0003	description	OBSERVATION > data/HISTORY > events/EVENT > data/ITEM_TREE	@ internal @		
+openEHR-EHR-OBSERVATION.height.v2	term	at0004	text	OBSERVATION > data/HISTORY > events/EVENT > data/ITEM_TREE > items/ELEMENT	Height/Length		
+openEHR-EHR-OBSERVATION.height.v2	term	at0004	description	OBSERVATION > data/HISTORY > events/EVENT > data/ITEM_TREE > items/ELEMENT	The length of the body from crown of head to sole of foot.		
+openEHR-EHR-OBSERVATION.height.v2	term	at0007	text	OBSERVATION > protocol/ITEM_TREE	List		
+openEHR-EHR-OBSERVATION.height.v2	term	at0007	description	OBSERVATION > protocol/ITEM_TREE	@ internal @		
+openEHR-EHR-OBSERVATION.height.v2	term	at0011	text	OBSERVATION > protocol/ITEM_TREE > items/CLUSTER	Device		
+openEHR-EHR-OBSERVATION.height.v2	term	at0011	description	OBSERVATION > protocol/ITEM_TREE > items/CLUSTER	Description of the device used to measure height or body length.		
+openEHR-EHR-OBSERVATION.height.v2	term	at0013	text	OBSERVATION > data/HISTORY > events/EVENT > state/ITEM_TREE	Tree		
+openEHR-EHR-OBSERVATION.height.v2	term	at0013	description	OBSERVATION > data/HISTORY > events/EVENT > state/ITEM_TREE	@ internal @		
+openEHR-EHR-OBSERVATION.height.v2	term	at0014	text	OBSERVATION > data/HISTORY > events/EVENT > state/ITEM_TREE > items/ELEMENT	Position		
+openEHR-EHR-OBSERVATION.height.v2	term	at0014	description	OBSERVATION > data/HISTORY > events/EVENT > state/ITEM_TREE > items/ELEMENT	Position of individual when measured.		
+openEHR-EHR-OBSERVATION.height.v2	term	at0016	text		Standing		
+openEHR-EHR-OBSERVATION.height.v2	term	at0016	description		Height is measured standing on both feet with weight distributed evenly, heels together and both buttocks and heels in contact with a vertical back board.		
+openEHR-EHR-OBSERVATION.height.v2	term	at0018	text	OBSERVATION > data/HISTORY > events/EVENT > data/ITEM_TREE > items/ELEMENT	Comment		
+openEHR-EHR-OBSERVATION.height.v2	term	at0018	description	OBSERVATION > data/HISTORY > events/EVENT > data/ITEM_TREE > items/ELEMENT	Additional narrative about the measurement, not captured in other fields.		
+openEHR-EHR-OBSERVATION.height.v2	term	at0019	text	OBSERVATION > data/HISTORY > events/EVENT > state/ITEM_TREE > items/ELEMENT	Confounding factors		
+openEHR-EHR-OBSERVATION.height.v2	term	at0019	description	OBSERVATION > data/HISTORY > events/EVENT > state/ITEM_TREE > items/ELEMENT	Narrative description of any issues or factors that may impact on the measurement.		
+openEHR-EHR-OBSERVATION.height.v2	term	at0019	comment	OBSERVATION > data/HISTORY > events/EVENT > state/ITEM_TREE > items/ELEMENT	For example: noting of amputation.		
+openEHR-EHR-OBSERVATION.height.v2	term	at0020	text		Lying		
+openEHR-EHR-OBSERVATION.height.v2	term	at0020	description		Length is measured in a fully extended, recumbent position with the pelvis flat, legs extended and feet flexed.		
+openEHR-EHR-OBSERVATION.height.v2	term	at0021	text	OBSERVATION > data/HISTORY > events/POINT_EVENT	Birth		
+openEHR-EHR-OBSERVATION.height.v2	term	at0021	description	OBSERVATION > data/HISTORY > events/POINT_EVENT	Usually the first length measurement, recorded soon after birth. This event will only be used once per health record\n.		
+openEHR-EHR-OBSERVATION.height.v2	term	at0022	text	OBSERVATION > protocol/ITEM_TREE > items/CLUSTER	Extension		
+openEHR-EHR-OBSERVATION.height.v2	term	at0022	description	OBSERVATION > protocol/ITEM_TREE > items/CLUSTER	Additional information required to capture local content or to align with other reference models/formalisms.		
+openEHR-EHR-OBSERVATION.height.v2	term	at0022	comment	OBSERVATION > protocol/ITEM_TREE > items/CLUSTER	For example: local information requirements or additional metadata to align with FHIR or CIMI equivalents.		
