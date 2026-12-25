@@ -4,7 +4,7 @@ openEHR-EHR-COMPOSITION.problem_list.v2	description	-	use		Use to record a persi
 openEHR-EHR-COMPOSITION.problem_list.v2	description	-	keywords		problem | list | diagnosis | diagnoses | procedure | problem list	プロブレム | リスト | 診断 | 診断名 | 処置 | プロブレムリスト | 病名 | 既往歴	
 openEHR-EHR-COMPOSITION.problem_list.v2	description	-	copyright		© openEHR Foundation	© openEHR Foundation	
 openEHR-EHR-COMPOSITION.problem_list.v2	term	at0000	text	COMPOSITION	Problem list	プロブレムリスト	
-openEHR-EHR-COMPOSITION.problem_list.v2	term	at0000	description	COMPOSITION	A persistent and managed list of any combination of diagnoses, problems and/or procedures that may influence clinical decision-making and care provision for the subject of care.	ケア対象者に対する臨床上の意思決定やケアの提供に影響することがある診断、プロブレム、処置を任意に組み合わせ、継続して管理する一覧。	
+openEHR-EHR-COMPOSITION.problem_list.v2	term	at0000	description	COMPOSITION	A persistent and managed list of any combination of diagnoses, problems and/or procedures that may influence clinical decision-making and care provision for the subject of care.	ケア対象者に対する臨床上の意思決定やケアの提供に影響することがある診断、プロブレム、処置を任意に組み合わせ、永続的に管理する一覧。	
 openEHR-EHR-COMPOSITION.problem_list.v2	term	at0006	text	COMPOSITION > context/EVENT_CONTEXT > other_context/ITEM_TREE	Tree	Tree	
 openEHR-EHR-COMPOSITION.problem_list.v2	term	at0006	description	COMPOSITION > context/EVENT_CONTEXT > other_context/ITEM_TREE	@ internal @	@ internal @	
 openEHR-EHR-COMPOSITION.problem_list.v2	term	at0008	text	COMPOSITION > context/EVENT_CONTEXT > other_context/ITEM_TREE > items/CLUSTER	Extension	Extension	

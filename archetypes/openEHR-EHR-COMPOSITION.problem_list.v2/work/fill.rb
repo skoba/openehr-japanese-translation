@@ -37,7 +37,7 @@ T = {
 
   # COMPOSITION
   # A persistent and managed list of any combination of diagnoses, problems and/or procedures that may influence clinical decision-making and care provision for the subject of care.
-  ['term', 'at0000', 'description'] => "ケア対象者に対する臨床上の意思決定やケアの提供に影響することがある診断、プロブレム、処置を任意に組み合わせ、継続して管理する一覧。",
+  ['term', 'at0000', 'description'] => "ケア対象者に対する臨床上の意思決定やケアの提供に影響することがある診断、プロブレム、処置を任意に組み合わせ、永続的に管理する一覧。",
 
   # COMPOSITION > context/EVENT_CONTEXT > other_context/ITEM_TREE
   # Tree

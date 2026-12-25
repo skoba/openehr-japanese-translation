@@ -111,7 +111,10 @@
 | wellbeing / well-being | ウェルビーイング | OK |
 | injury / disability | 外傷 / 障害 | |
 | Problem List | プロブレムリスト | COMPOSITION.problem_list |
-| persistent and managed list | 継続して管理する一覧 | COMPOSITION.problem_list.v2 purpose / at0000。要確認（他候補: 永続的に管理される一覧）。use 末段の persistent list（永続型の COMPOSITION の文脈）は「永続的な一覧」 |
+| persistent and managed list / record a persistent and managed list | 永続的に管理する一覧 / 一覧として管理し、永続的に記録する | COMPOSITION.problem_list.v2 at0000 / purpose・use、SECTION.problem_list.v0 use。校正 2026-12-25 で確定（旧: 継続して管理する一覧）。record を伴う文は record まで含めて動詞句で訳す。use 末段の managed as a persistent list は「一覧として永続的に管理する」 |
+| diagnoses identified / problems experienced by the subject | 判明した診断 / 対象者が抱えたプロブレム | COMPOSITION.problem_list.v2 purpose / use。校正 2026-12-25 で確定（旧: 特定された診断 / 対象者が経験したプロブレム） |
+| specialist surgeon | 外科専門医 | problem_list.v2 / problem_list.v0 use。校正 2026-12-25 で確定（旧: 専門の外科医） |
+| absence of any information (about the medical history) | 情報の欠落 | COMPOSITION.problem_list.v2 use。校正 2026-12-25 で確定 |
 | Event / Persistent COMPOSITION | イベント型 / 永続型の COMPOSITION | COMPOSITION.problem_list.v2 use。要確認（他候補: 事象型 / 持続型） |
 | versioning / audit trail | 版管理 / 監査証跡 | COMPOSITION.problem_list.v2 use |
 | medical history (data) | 既往歴 | COMPOSITION.problem_list.v2 use |
@@ -663,7 +666,7 @@
 | Kussmaul's respiration / Cheyne-Stokes respiration / tracheostomy | クスマウル呼吸 / チェーン・ストークス呼吸 / 気管切開 | respiration.v2 at0009 / at0056 comment |
 | incidental factors (confounding) | 偶発的な要因 | respiration.v2 at0056。要確認（他候補: 付随的な要因） |
 | concern / health issue thread | 懸念 / 健康上の問題の経過 | SECTION.problem_list.v0 at0001。要確認: health issue thread（他候補: 健康上の問題の流れ）。health issues＝健康上の問題 に合わせる |
-| positive statement (about presence / exclusion / absence) | 〜があること / ないこと / 情報が得られないことを肯定的に述べる記述 | SECTION.problem_list.v0。problem_diagnosis の「除外する旨を肯定的に記述」に合わせる |
+| positive statement (about presence) / positive statement (about exclusion / no information), positive exclusion | 〜があることを肯定的に述べる記述 / 〜が除外されること・情報がないことを明示的に述べる記述 | problem_list.v2 / problem_list.v0、problem_diagnosis.v1 misuse。校正 2026-12-25 で確定。positive の訳は前に来る語で変える。存在は「肯定的に」でよいが、除外や情報なしを「肯定」するのは日本語として矛盾するので「明示的に」（旧: ないことを肯定的に述べる記述、除外する旨を肯定的に記述） |
 | Exclusion statement / Absent information (slots) | 除外の記述 / 情報なし | SECTION.problem_list.v0 at0003 / at0004。EVALUATION.exclusion_global / EVALUATION.absence が入る。要確認: 情報なし（他候補: 情報の欠如） |
 | Procedures (slot) | 処置 | SECTION.problem_list.v0 at0002。procedure＝処置 に従う。ACTION.procedure が入る |
 | curated (by a clinician) | （医療従事者が）吟味して管理する | SECTION.problem_list.v0 use。要確認（他候補: 精査して管理） |
@@ -673,7 +676,7 @@
 | Archetype | at0000 text | 備考 |
 |---|---|---|
 | openEHR-EHR-COMPOSITION.request.v1 | 診療依頼書 | 校正済み（2026-09-20）。候補：依頼書／サービス依頼。国内の「診療情報提供書」とは区別 |
-| openEHR-EHR-COMPOSITION.problem_list.v2 (2.0.2) | プロブレムリスト | Issue #84。未校正。at0008 Extension は request.v1 と同文 |
+| openEHR-EHR-COMPOSITION.problem_list.v2 (2.0.2) | プロブレムリスト | Issue #84。校正 2026-12-25。at0008 Extension は request.v1 と同文 |
 | openEHR-EHR-EVALUATION.reason_for_encounter.v1 | 受診理由 | 校正済み（2026-09-20）。at0002 受診区分、at0004 受診時のプロブレム（主訴を同義語として明記） |
 | openEHR-EHR-SECTION.referral_details.v0 | 紹介状の詳細情報 | 校正済み（2026-09-20）。at0001 紹介依頼、at0002 詳細情報 |
 | openEHR-EHR-INSTRUCTION.service_request.v1 (1.1.2) | サービス依頼 | 校正済み（2026-09-20）。緊急度の値：緊急／至急／通常 |
