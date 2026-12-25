@@ -658,6 +658,11 @@
 | stridor / sighing / grunting / groaning / gasping | 吸気性喘鳴（ストライダー） / ため息 / 呻吟 / うめき / あえぎ | respiration.v2 at0024 comment。要確認 |
 | Kussmaul's respiration / Cheyne-Stokes respiration / tracheostomy | クスマウル呼吸 / チェーン・ストークス呼吸 / 気管切開 | respiration.v2 at0009 / at0056 comment |
 | incidental factors (confounding) | 偶発的な要因 | respiration.v2 at0056。要確認（他候補: 付随的な要因） |
+| concern / health issue thread | 懸念 / 健康上の問題の経過 | SECTION.problem_list.v0 at0001。要確認: health issue thread（他候補: 健康上の問題の流れ）。health issues＝健康上の問題 に合わせる |
+| positive statement (about presence / exclusion / absence) | 〜があること / ないこと / 情報が得られないことを肯定的に述べる記述 | SECTION.problem_list.v0。problem_diagnosis の「除外する旨を肯定的に記述」に合わせる |
+| Exclusion statement / Absent information (slots) | 除外の記述 / 情報なし | SECTION.problem_list.v0 at0003 / at0004。EVALUATION.exclusion_global / EVALUATION.absence が入る。要確認: 情報なし（他候補: 情報の欠如） |
+| Procedures (slot) | 処置 | SECTION.problem_list.v0 at0002。procedure＝処置 に従う。ACTION.procedure が入る |
+| curated (by a clinician) | （医療従事者が）吟味して管理する | SECTION.problem_list.v0 use。要確認（他候補: 精査して管理） |
 
 ## アーキタイプ別の確定訳（概念名）
 
@@ -705,3 +710,4 @@
 | openEHR-EHR-OBSERVATION.height.v2 (2.1.1) | 身長（立位/臥位） | Issue #85。要確認（他候補: 身長/体長、身長）。at0004 身長（立位/臥位）、at0014 体位（at0016 立位、at0020 臥位）、at0019 交絡因子、at0018 コメント、at0011 機器、at0021 出生時。要確認 10 行は未校正 |
 | openEHR-EHR-OBSERVATION.body_mass_index.v2 (2.1.0) | 体格指数（BMI） | Issue #86。要確認（他候補: BMI）。at0004 BMI、at0013 臨床的解釈、at0012 コメント、at0011 交絡因子、at0006 入力方法（at0007 自動入力、at0008 直接入力）、at0010 計算式。要確認 7 行は未校正 |
 | openEHR-EHR-OBSERVATION.respiration.v2 (2.0.12) | 呼吸 | Issue #117。at0004 呼吸数、at0005 規則性、at0016 深さ、at0062 有無、at0009 臨床的解釈、at0024 臨床的記述、at0070 コメント、at0065 体位、at0037 労作、at0055 吸入酸素、at0056 交絡因子。要確認 15 行は未校正 |
+| openEHR-EHR-SECTION.problem_list.v0 (0.0.1-alpha) | プロブレムリスト | Issue #107。未校正。COMPOSITION.problem_list.v2 と同じ概念名。at0001 プロブレム、診断、懸念、健康上の問題の経過、at0002 処置、at0003 除外の記述、at0004 情報なし |
