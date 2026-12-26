@@ -5,12 +5,12 @@
 
 T = {
   # To record blood oxygen and related measurements, measured by pulse oximetry or pulse CO-oximetry.
-  ['description', '-', 'purpose'] => "パルスオキシメトリまたはパルス CO オキシメトリで測定した、血中酸素および関連する測定値を記録するため。",
+  ['description', '-', 'purpose'] => "パルスオキシメトリまたはパルスCOオキシメトリで測定した、血中酸素および関連する測定値を記録するため。",
 
   # Use to record blood oxygen and related measurements, measured by pulse oximetry or pulse CO-oximetry.
   # 
   # Waveforms should be recorded here when used to document quality of the blood gas measurement.
-  ['description', '-', 'use'] => "パルスオキシメトリまたはパルス CO オキシメトリで測定した、血中酸素および関連する測定値を記録するために用いる。\n\n血液ガス測定の品質を示すために波形を用いる場合は、その波形を本archetypeに記録する。",
+  ['description', '-', 'use'] => "パルスオキシメトリまたはパルスCOオキシメトリで測定した、血中酸素および関連する測定値を記録するために用いる。\n\n血液ガス測定の品質を示すために波形を用いる場合は、その波形を本archetypeに記録する。",
 
   # Not used for other non-invasive blood gas measurements such as transcutaneous CO₂, lateral end-tidal CO₂ or non-invasive cerebral oximetry.
   # 
@@ -21,10 +21,10 @@ T = {
   # Not to be used to record any peripheral blood gas measurement that involves direct contact with blood. For example, PaO₂, PaCO₂ should be recorded using the OBSERVATION.laboratory_test_result archetype.
   # 
   # Not to be used to record invasive blood gas measurement. For example, arterial (SaO₂), venous (SvO₂) oxygen saturation or Oxygen content (CaOC) which are usually determined by invasive methods such as laboratory blood gases or vascular catheter devices. These should also be recorded within the OBSERVATION.laboratory_test_result archetype.
-  ['description', '-', 'misuse'] => "経皮 CO₂、呼気終末 CO₂（lateral end-tidal CO₂）、非侵襲的脳オキシメトリなど、他の非侵襲的な血液ガス測定には用いない。\n\nプレチスモグラフィの記録には、本archetypeではなく他の適切なarchetypeを用いる。\n\n脈拍数など、記録機器が同時に提供する別の種類の測定値の記録には用いない。一貫したクエリを可能にするため、それぞれの測定に適した別のarchetypeに記録する。この例では、脈拍数は OBSERVATION.pulse archetypeに記録する。\n\n血液に直接触れて行う末梢血液ガス測定の記録には用いない。例えば、PaO₂ や PaCO₂ は OBSERVATION.laboratory_test_result archetypeを用いて記録する。\n\n侵襲的な血液ガス測定の記録には用いない。例えば、動脈血酸素飽和度（SaO₂）、静脈血酸素飽和度（SvO₂）、酸素含量（CaOC）は、通常、検査室での血液ガス分析や血管内カテーテル機器などの侵襲的な方法で測定する。これらも OBSERVATION.laboratory_test_result archetypeに記録する。",
+  ['description', '-', 'misuse'] => "経皮CO₂、呼気終末CO₂（lateral end-tidal CO₂）、非侵襲的脳オキシメトリなど、他の非侵襲的な血液ガス測定には用いない。\n\nプレチスモグラフィの記録には、本archetypeではなく他の適切なarchetypeを用いる。\n\n脈拍数など、記録機器が同時に提供する別の種類の測定値の記録には用いない。一貫したクエリを可能にするため、それぞれの測定に適した別のarchetypeに記録する。この例では、脈拍数は OBSERVATION.pulse archetypeに記録する。\n\n血液に直接触れて行う末梢血液ガス測定の記録には用いない。例えば、PaO₂ や PaCO₂ は OBSERVATION.laboratory_test_result archetypeを用いて記録する。\n\n侵襲的な血液ガス測定の記録には用いない。例えば、動脈血酸素飽和度（SaO₂）、静脈血酸素飽和度（SvO₂）、酸素含量（CaOC）は、通常、検査室での血液ガス分析や血管内カテーテル機器などの侵襲的な方法で測定する。これらも OBSERVATION.laboratory_test_result archetypeに記録する。",
 
   # oxygen | oxygenation | saturation | SpO2 | spMet | spCO | spOC | carboxyhaemoglobin | methaemoglobin | pulse | oximeter | oximetry | concentration | partial | pressure | non-invasive | vital | O2 | SaO₂ | SaO2 | sat | sats | hypoxaemia
-  ['description', '-', 'keywords'] => "酸素 | 酸素化 | 飽和度 | SpO2 | spMet | spCO | spOC | カルボキシヘモグロビン | メトヘモグロビン | 脈拍 | オキシメータ | オキシメトリ | 濃度 | 分圧 | 圧 | 非侵襲的 | バイタル | O2 | SaO₂ | SaO2 | サチュレーション | サット | 低酸素血症 | 酸素飽和度 | パルスオキシメータ",
+  ['description', '-', 'keywords'] => "酸素 | 酸素化 | 飽和度 | SpO2 | spMet | spCO | spOC | カルボキシヘモグロビン | 一酸化炭素ヘモグロビン | メトヘモグロビン | 脈拍 | オキシメータ | オキシメトリ | 濃度 | 分圧 | 圧 | 非侵襲的 | バイタル | O2 | SaO₂ | SaO2 | サチュレーション | サット | 低酸素血症 | 酸素飽和度 | パルスオキシメータ",
 
   # © openEHR Foundation
   ['description', '-', 'copyright'] => "© openEHR Foundation",
@@ -35,7 +35,7 @@ T = {
 
   # OBSERVATION
   # Blood oxygen and related measurements, measured by pulse oximetry or pulse CO-oximetry.
-  ['term', 'at0000', 'description'] => "パルスオキシメトリまたはパルス CO オキシメトリで測定した、血中酸素および関連する測定値。",
+  ['term', 'at0000', 'description'] => "パルスオキシメトリまたはパルスCOオキシメトリで測定した、血中酸素および関連する測定値。",
 
   # OBSERVATION > data/HISTORY
   # Event Series
@@ -67,11 +67,11 @@ T = {
 
   # OBSERVATION > data/HISTORY > events/EVENT > data/ITEM_TREE > items/ELEMENT
   # The saturation of oxygen in the peripheral blood, measured via pulse oximetry.
-  ['term', 'at0006', 'description'] => "パルスオキシメトリで測定した、末梢血の酸素飽和度。",
+  ['term', 'at0006', 'description'] => "パルスオキシメトリで測定した、末梢血酸素飽和度。",
 
   # OBSERVATION > data/HISTORY > events/EVENT > data/ITEM_TREE > items/ELEMENT
   # SpO₂ is defined as the percentage of oxyhaemoglobin (HbO₂) to the total concentration of haemoglobin (HbO₂ + deoxyhaemoglobin) in peripheral blood.
-  ['term', 'at0006', 'comment'] => "SpO₂ は、末梢血中の総ヘモグロビン濃度（HbO₂ + 脱酸素化ヘモグロビン）に対する酸素化ヘモグロビン（HbO₂）の割合（パーセント）と定義される。",
+  ['term', 'at0006', 'comment'] => "SpO₂ は、末梢血中の総ヘモグロビン（HbO₂ + 脱酸素化ヘモグロビン）に対する酸素化ヘモグロビン（HbO₂）の割合（パーセント）と定義される。",
 
   # OBSERVATION > protocol/ITEM_TREE
   # List
@@ -107,7 +107,7 @@ T = {
 
   # OBSERVATION > data/HISTORY > events/EVENT > state/ITEM_TREE > items/CLUSTER
   # Details of the amount of oxygen available to the subject at the time of observation.
-  ['term', 'at0015', 'description'] => "観察時に対象者が吸入できた酸素の量に関する詳細情報。",
+  ['term', 'at0015', 'description'] => "観察時に対象者が利用できた酸素の量に関する詳細情報。",
 
   # OBSERVATION > data/HISTORY > events/EVENT > state/ITEM_TREE > items/CLUSTER
   # Assumed values of 21% oxygen concentration, Fi0₂ of 0.21 and oxygen flow rate of 0 l/min or 0 ml/min.
@@ -123,15 +123,15 @@ T = {
 
   # OBSERVATION > data/HISTORY > events/EVENT > state/ITEM_TREE > items/ELEMENT
   # For example, motion, pain, poor perfusion, infant feeding, peripheral hypothermia, sedation.
-  ['term', 'at0016', 'comment'] => "例：体動、疼痛、灌流不良、乳児の哺乳、末梢の低体温、鎮静。",
+  ['term', 'at0016', 'comment'] => "例：体動、疼痛、灌流不全、乳児の哺乳、末梢の低体温、鎮静。",
 
   # OBSERVATION > protocol/ITEM_TREE > items/CLUSTER
   # Oximetry device
-  ['term', 'at0018', 'text'] => "オキシメトリ機器",
+  ['term', 'at0018', 'text'] => "オキシメータ",
 
   # OBSERVATION > protocol/ITEM_TREE > items/CLUSTER
   # Details of the non-invasive oximetry device used.
-  ['term', 'at0018', 'description'] => "使用した非侵襲的オキシメトリ機器に関する詳細情報。",
+  ['term', 'at0018', 'description'] => "使用した非侵襲的オキシメータに関する詳細情報。",
 
   # OBSERVATION > data/HISTORY > events/EVENT > state/ITEM_TREE > items/CLUSTER
   # Exertion
@@ -155,7 +155,7 @@ T = {
 
   # OBSERVATION > data/HISTORY > events/EVENT > data/ITEM_TREE > items/ELEMENT
   # The oxygen content of the peripheral blood, calculated based on pulse oximetry and pulse CO-oximetry.
-  ['term', 'at0044', 'description'] => "パルスオキシメトリおよびパルス CO オキシメトリに基づいて算出した、末梢血の酸素含量。",
+  ['term', 'at0044', 'description'] => "パルスオキシメトリおよびパルスCOオキシメトリに基づいて算出した、末梢血の酸素含量。",
 
   # OBSERVATION > data/HISTORY > events/EVENT > data/ITEM_TREE > items/ELEMENT
   # SpCO
@@ -163,7 +163,7 @@ T = {
 
   # OBSERVATION > data/HISTORY > events/EVENT > data/ITEM_TREE > items/ELEMENT
   # The saturation of carboxyhaemoglobin in the peripheral blood, measured via pulse CO-oximetry.
-  ['term', 'at0045', 'description'] => "パルス CO オキシメトリで測定した、末梢血のカルボキシヘモグロビン飽和度。",
+  ['term', 'at0045', 'description'] => "パルスCOオキシメトリで測定した、末梢血の一酸化炭素ヘモグロビン飽和度。",
 
   # OBSERVATION > data/HISTORY > events/EVENT > data/ITEM_TREE > items/ELEMENT
   # SpMet
@@ -171,7 +171,7 @@ T = {
 
   # OBSERVATION > data/HISTORY > events/EVENT > data/ITEM_TREE > items/ELEMENT
   # The saturation of methaemoglobin in the peripheral blood, measured via pulse CO-oximetry.
-  ['term', 'at0046', 'description'] => "パルス CO オキシメトリで測定した、末梢血のメトヘモグロビン飽和度。",
+  ['term', 'at0046', 'description'] => "パルスCOオキシメトリで測定した、末梢血のメトヘモグロビン飽和度。",
 
   # OBSERVATION > data/HISTORY > events/EVENT > data/ITEM_TREE > items/CLUSTER
   # Waveform
@@ -203,7 +203,7 @@ T = {
 
   # OBSERVATION > protocol/ITEM_TREE > items/CLUSTER
   # e.g. Local hospital departmental infomation or additional metadata to align with HL7 or CDISC equivalents.
-  ['term', 'at0059', 'comment'] => "例：病院の部門ごとのローカルな情報や、HL7 または CDISC の相当する項目に適合させるための追加メタデータ。",
+  ['term', 'at0059', 'comment'] => "例：病院の部門ごとのローカルな情報や、HL7またはCDISCの相当する項目に適合させるための追加メタデータ。",
 
   # OBSERVATION > data/HISTORY > events/EVENT > data/ITEM_TREE > items/CLUSTER
   # Multimedia image
@@ -215,7 +215,7 @@ T = {
 
   # OBSERVATION > protocol/ITEM_TREE > items/ELEMENT
   # Pre/post-ductal
-  ['term', 'at0061', 'text'] => "動脈管前・後",
+  ['term', 'at0061', 'text'] => "動脈管前後",
 
   # OBSERVATION > protocol/ITEM_TREE > items/ELEMENT
   # Sensor site relative to the ductus arteriosus in neonates, to determine whether the blood supply to limb of the sensor site is pre- or post-ductal in cases of patent ductus arteriosus.
@@ -243,19 +243,7 @@ T = {
 
 # note 列に残すメモ。迷った訳語には '要確認: ...' を付ける。
 NOTES = {
-  ['description', '-', 'purpose'] => "要確認: pulse CO-oximetry＝パルス CO オキシメトリ（他候補: パルス CO-オキシメトリ）。blood oxygen＝血中酸素",
-  ['description', '-', 'misuse'] => "要確認: lateral end-tidal CO₂＝呼気終末 CO₂（lateral の意図が不明なため原語を併記）。transcutaneous＝経皮、plethysmography＝プレチスモグラフィ（他候補: 容積脈波記録）、oxygen content＝酸素含量。原文の CaOC は原文どおり",
-  ['description', '-', 'keywords'] => "要確認: partial / pressure は分圧 / 圧、sat / sats はサチュレーション / サット（臨床での略称）とした。検索用に「酸素飽和度」「パルスオキシメータ」を追加",
-  ['term', 'at0000', 'text'] => "要確認: Pulse oximetry＝パルスオキシメトリ（targets の訳語案。他候補: 経皮的酸素飽和度測定）",
-  ['term', 'at0006', 'comment'] => "要確認: oxyhaemoglobin / deoxyhaemoglobin＝酸素化ヘモグロビン / 脱酸素化ヘモグロビン（他候補: オキシヘモグロビン / デオキシヘモグロビン、還元ヘモグロビン）",
-  ['term', 'at0009', 'text'] => "要確認: Sensor site＝センサー装着部位（他候補: 測定部位）。index finger＝示指、earlobe＝耳朶",
-  ['term', 'at0015', 'description'] => "要確認: available to the subject＝対象者が吸入できた（respiration.v2 は being delivered＝投与していた）。comment の「Fi0₂」（数字の 0）は原文どおり",
-  ['term', 'at0016', 'comment'] => "要確認: poor perfusion＝灌流不良（他候補: 末梢循環不全）、motion＝体動、peripheral hypothermia＝末梢の低体温（他候補: 末梢冷感）",
-  ['term', 'at0018', 'text'] => "要確認: Oximetry device＝オキシメトリ機器（他候補: オキシメータ）device＝機器 に合わせた",
-  ['term', 'at0045', 'description'] => "要確認: carboxyhaemoglobin＝カルボキシヘモグロビン（他候補: 一酸化炭素ヘモグロビン）、methaemoglobin＝メトヘモグロビン",
-  ['term', 'at0058', 'text'] => "要確認: Interpretation＝解釈（他候補: 臨床的解釈。respiration.v2 / body_mass_index.v2 の Clinical interpretation＝臨床的解釈 と区別した）",
-  ['term', 'at0060', 'text'] => "要確認: Multimedia image＝マルチメディア画像（Multimedia representation＝マルチメディア表現 と区別した）",
-  ['term', 'at0061', 'text'] => "要確認: Pre/post-ductal＝動脈管前・後、Pre-ductal / Post-ductal＝動脈管前 / 動脈管後（他候補: 管前 / 管後）",
+  # ['term', 'at0000', 'text'] => '要確認: ...',
 }.freeze
 
 src, dst = ARGV
