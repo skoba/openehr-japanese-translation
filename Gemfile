@@ -10,3 +10,4 @@ gem 'activesupport'
 gem 'builder'
 gem 'nokogiri'
 gem 'xml-simple'
+gem 'csv' # Ruby 3.4 から標準の gem ではない。tools/adl_i18n.rb が使う
