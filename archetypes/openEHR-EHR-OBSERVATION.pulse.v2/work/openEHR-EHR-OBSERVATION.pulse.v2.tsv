@@ -1,0 +1,113 @@
+archetype	section	code	field	context	source	target	note
+openEHR-EHR-OBSERVATION.pulse.v2	description	-	purpose		To record details about the rate and associated attributes for a pulse or heart beat.		
+openEHR-EHR-OBSERVATION.pulse.v2	description	-	use		Use to record the presence or absence of a pulse or heart beat.\n\nIn practice, the terms 'heart rate' and 'pulse rate' are often used interchangeably, although they may be measured at different body sites. This archetype is intended to be used for either term and the measurement site element is used to differentiate them.\n\nUse to record the measurement of the pulse rate, or heart rate, observations about the associated pattern and character, and clinical interpretation of the findings.\n\nMeasurements such as the maximum pulse or heart rate over an interval of time can be recorded using 'Maximum' event. Others point-in-time or interval events may be specified within a template or at run-time.\n\nIn development of this archetype, there has been some tension around representation of the regularity of the pulse or heart beat. This archetype represents the relevant data points separately: firstly establishing 'Regular' vs 'Irregular' and then, if 'Irregular', further options of 'Regularly irregular' and 'Irregularly irregular'. In practice, clinical systems could offer users a combination of the values from the 'Regularity' and 'Irregular type' - for example, 'Regular', 'Regularly irregular' and 'Irregularly irregular' drawn from these two data elements. Data could be recorded against both data elements with the assumption that if one of the irregular types are selected, then the 'Irregular' value in the 'Regularity' data element is also automatically selected.\n\nIn certain situations it is important to be very specific so that a rate observed at a peripheral body site, such as the radial artery, can be differentiated from the rate of the heart. To record a pulse deficit, record the measurements of the mechanical heart rate and a peripheral pulse rate in two instances of this archetype - the difference between these measurments is the pulse deficit. The actual pulse deficit will be recorded in a separate OBSERVATION archetype.		
+openEHR-EHR-OBSERVATION.pulse.v2	description	-	misuse		Not to be used to record the R-R rate in the context of an Electrocardiograph report - use the OBSERVATION.ecg archetype for this purpose.\n\nNot to be used to record other details of the full cardiovascular examination or assessment. Other specific CLUSTER archetypes will be used to record characteristics such as apex beat, murmurs and bruits, or auscultatory findings.\n\nIn particular, this archetype is not intended to record the assessment of peripheral vascular disease, which requires documentation of the presence and strength of each peripheral pulse. A specific CLUSTER archetype will be used to record the general findings on examination of peripheral pulses. \n\nNot to be used to record fetal heart rate - use the OBSERVATION.fetal_heart archetype for this purpose.\n\nNot to be used to record the pulse deficit - use a specific OBSERVATION archetype for this purpose.\n\nConcepts such as Target Heart Rate should be recorded in separate EVALUATION archetypes related to goals and exercise assessment.		
+openEHR-EHR-OBSERVATION.pulse.v2	description	-	keywords		rate | rhythm | beat | pulse | heart | vital | sign		
+openEHR-EHR-OBSERVATION.pulse.v2	description	-	copyright		© openEHR Foundation		
+openEHR-EHR-OBSERVATION.pulse.v2	term	at0000	text	OBSERVATION	Pulse/Heart beat		
+openEHR-EHR-OBSERVATION.pulse.v2	term	at0000	description	OBSERVATION	The rate and associated attributes for a pulse or heart beat.		
+openEHR-EHR-OBSERVATION.pulse.v2	term	at0001	text	OBSERVATION > data/HISTORY > events/EVENT > data/ITEM_TREE	structure		
+openEHR-EHR-OBSERVATION.pulse.v2	term	at0001	description	OBSERVATION > data/HISTORY > events/EVENT > data/ITEM_TREE	@ internal @		
+openEHR-EHR-OBSERVATION.pulse.v2	term	at0002	text	OBSERVATION > data/HISTORY	history		
+openEHR-EHR-OBSERVATION.pulse.v2	term	at0002	description	OBSERVATION > data/HISTORY	@ internal @		
+openEHR-EHR-OBSERVATION.pulse.v2	term	at0003	text	OBSERVATION > data/HISTORY > events/EVENT	Any event		
+openEHR-EHR-OBSERVATION.pulse.v2	term	at0003	description	OBSERVATION > data/HISTORY > events/EVENT	Default, unspecified point in time or interval event which may be explicitly defined in a template or at run-time.		
+openEHR-EHR-OBSERVATION.pulse.v2	term	at0004	text	OBSERVATION > data/HISTORY > events/EVENT > data/ITEM_TREE > items/ELEMENT	Rate		
+openEHR-EHR-OBSERVATION.pulse.v2	term	at0004	description	OBSERVATION > data/HISTORY > events/EVENT > data/ITEM_TREE > items/ELEMENT	The rate of the pulse or heart beat, measured in beats per minute.		
+openEHR-EHR-OBSERVATION.pulse.v2	term	at0005	text	OBSERVATION > data/HISTORY > events/EVENT > data/ITEM_TREE > items/ELEMENT	Regularity		
+openEHR-EHR-OBSERVATION.pulse.v2	term	at0005	description	OBSERVATION > data/HISTORY > events/EVENT > data/ITEM_TREE > items/ELEMENT	Regularity of the pulse or heart beat.		
+openEHR-EHR-OBSERVATION.pulse.v2	term	at0006	text		Regular		
+openEHR-EHR-OBSERVATION.pulse.v2	term	at0006	description		The pattern is regular.		
+openEHR-EHR-OBSERVATION.pulse.v2	term	at0007	text		Regularly Irregular		
+openEHR-EHR-OBSERVATION.pulse.v2	term	at0007	description		The pattern is irregular in a regular pattern,. For example, a dropped beat once every 'n' beats.		
+openEHR-EHR-OBSERVATION.pulse.v2	term	at0008	text		Irregularly Irregular		
+openEHR-EHR-OBSERVATION.pulse.v2	term	at0008	description		The pattern is irregular in a chaotic and unpredictable manner. For example, atrial fibrillation.		
+openEHR-EHR-OBSERVATION.pulse.v2	term	at0010	text	OBSERVATION > protocol/ITEM_TREE	List		
+openEHR-EHR-OBSERVATION.pulse.v2	term	at0010	description	OBSERVATION > protocol/ITEM_TREE	@ internal @		
+openEHR-EHR-OBSERVATION.pulse.v2	term	at0012	text	OBSERVATION > data/HISTORY > events/EVENT > state/ITEM_TREE	List		
+openEHR-EHR-OBSERVATION.pulse.v2	term	at0012	description	OBSERVATION > data/HISTORY > events/EVENT > state/ITEM_TREE	@ internal @		
+openEHR-EHR-OBSERVATION.pulse.v2	term	at0013	text	OBSERVATION > data/HISTORY > events/EVENT > state/ITEM_TREE > items/ELEMENT	Position		
+openEHR-EHR-OBSERVATION.pulse.v2	term	at0013	description	OBSERVATION > data/HISTORY > events/EVENT > state/ITEM_TREE > items/ELEMENT	The body position of the subject during the observation.		
+openEHR-EHR-OBSERVATION.pulse.v2	term	at1000	text		Lying		
+openEHR-EHR-OBSERVATION.pulse.v2	term	at1000	description		The subject was lying flat.		
+openEHR-EHR-OBSERVATION.pulse.v2	term	at1001	text		Sitting		
+openEHR-EHR-OBSERVATION.pulse.v2	term	at1001	description		The subject was sitting (for example on bed or chair).		
+openEHR-EHR-OBSERVATION.pulse.v2	term	at1002	text		Reclining		
+openEHR-EHR-OBSERVATION.pulse.v2	term	at1002	description		The subject was reclining at an approximate angle of 45 degrees, with the legs elevated to the level of the pelvis.		
+openEHR-EHR-OBSERVATION.pulse.v2	term	at1003	text		Standing/upright		
+openEHR-EHR-OBSERVATION.pulse.v2	term	at1003	description		The subject was standing, walking or running.		
+openEHR-EHR-OBSERVATION.pulse.v2	term	at1005	text	OBSERVATION > data/HISTORY > events/EVENT > data/ITEM_TREE > items/ELEMENT	Presence		
+openEHR-EHR-OBSERVATION.pulse.v2	term	at1005	description	OBSERVATION > data/HISTORY > events/EVENT > data/ITEM_TREE > items/ELEMENT	Presence of a pulse or heart beat.		
+openEHR-EHR-OBSERVATION.pulse.v2	term	at1005	comment	OBSERVATION > data/HISTORY > events/EVENT > data/ITEM_TREE > items/ELEMENT	It can be implied that the pulse or heart beat is present if Rate >0 /min.		
+openEHR-EHR-OBSERVATION.pulse.v2	term	at1013	text	OBSERVATION > protocol/ITEM_TREE > items/CLUSTER	Device		
+openEHR-EHR-OBSERVATION.pulse.v2	term	at1013	description	OBSERVATION > protocol/ITEM_TREE > items/CLUSTER	Details about the device used to measure the pulse rate or heart rate.		
+openEHR-EHR-OBSERVATION.pulse.v2	term	at1017	text	OBSERVATION > data/HISTORY > events/EVENT > state/ITEM_TREE > items/CLUSTER	Exertion		
+openEHR-EHR-OBSERVATION.pulse.v2	term	at1017	description	OBSERVATION > data/HISTORY > events/EVENT > state/ITEM_TREE > items/CLUSTER	Details about physical exertion being undertaken during the examination.		
+openEHR-EHR-OBSERVATION.pulse.v2	term	at1018	text	OBSERVATION > data/HISTORY > events/EVENT > state/ITEM_TREE > items/ELEMENT	Confounding factors		
+openEHR-EHR-OBSERVATION.pulse.v2	term	at1018	description	OBSERVATION > data/HISTORY > events/EVENT > state/ITEM_TREE > items/ELEMENT	Narrative description about any incidental factors that may affect interpretation of the physical findings.		
+openEHR-EHR-OBSERVATION.pulse.v2	term	at1018	comment	OBSERVATION > data/HISTORY > events/EVENT > state/ITEM_TREE > items/ELEMENT	For example, presence of a pacemaker, level of anxiety; pain or fever etc.		
+openEHR-EHR-OBSERVATION.pulse.v2	term	at1019	text	OBSERVATION > protocol/ITEM_TREE > items/ELEMENT	Method		
+openEHR-EHR-OBSERVATION.pulse.v2	term	at1019	description	OBSERVATION > protocol/ITEM_TREE > items/ELEMENT	Method used to observe the pulse or heart beat.		
+openEHR-EHR-OBSERVATION.pulse.v2	term	at1019	comment	OBSERVATION > protocol/ITEM_TREE > items/ELEMENT	For example, auscultation or electronic monitoring.		
+openEHR-EHR-OBSERVATION.pulse.v2	term	at1022	text	OBSERVATION > data/HISTORY > events/EVENT > data/ITEM_TREE > items/ELEMENT	Clinical description		
+openEHR-EHR-OBSERVATION.pulse.v2	term	at1022	description	OBSERVATION > data/HISTORY > events/EVENT > data/ITEM_TREE > items/ELEMENT	Narrative description about the pulse or heart beat.		
+openEHR-EHR-OBSERVATION.pulse.v2	term	at1023	text	OBSERVATION > data/HISTORY > events/EVENT > data/ITEM_TREE > items/ELEMENT	Clinical interpretation		
+openEHR-EHR-OBSERVATION.pulse.v2	term	at1023	description	OBSERVATION > data/HISTORY > events/EVENT > data/ITEM_TREE > items/ELEMENT	Single word, phrase or brief description that represents the clinical meaning and significance of the pulse or heart beat findings, including the rhythm.		
+openEHR-EHR-OBSERVATION.pulse.v2	term	at1023	comment	OBSERVATION > data/HISTORY > events/EVENT > data/ITEM_TREE > items/ELEMENT	Coding with a terminology is preferred, where possible. For example: Bradycardia, Extrasystoles or Sinus rhythm. Multiple statements are allowed.		
+openEHR-EHR-OBSERVATION.pulse.v2	term	at1024	text		Present		
+openEHR-EHR-OBSERVATION.pulse.v2	term	at1024	description		A pulse or heart beat can be detected.		
+openEHR-EHR-OBSERVATION.pulse.v2	term	at1025	text		Not detected		
+openEHR-EHR-OBSERVATION.pulse.v2	term	at1025	description		A pulse or heart beat cannot be detected.		
+openEHR-EHR-OBSERVATION.pulse.v2	term	at1028	text		Irregular		
+openEHR-EHR-OBSERVATION.pulse.v2	term	at1028	description		The pattern is irregular.		
+openEHR-EHR-OBSERVATION.pulse.v2	term	at1030	text	OBSERVATION > data/HISTORY > events/EVENT > data/ITEM_TREE > items/ELEMENT	Character		
+openEHR-EHR-OBSERVATION.pulse.v2	term	at1030	description	OBSERVATION > data/HISTORY > events/EVENT > data/ITEM_TREE > items/ELEMENT	Description of the character of the pulse or heart beat.		
+openEHR-EHR-OBSERVATION.pulse.v2	term	at1030	comment	OBSERVATION > data/HISTORY > events/EVENT > data/ITEM_TREE > items/ELEMENT	Coding with a terminology is desired, where possible. For example: full, thready, bounding, slow rising, or collapsing. Multiple terms may be recorded.		
+openEHR-EHR-OBSERVATION.pulse.v2	term	at1032	text		Palpation		
+openEHR-EHR-OBSERVATION.pulse.v2	term	at1032	description		The findings are observed by physical touch of the observer on the subject.		
+openEHR-EHR-OBSERVATION.pulse.v2	term	at1033	text		Auscultation		
+openEHR-EHR-OBSERVATION.pulse.v2	term	at1033	description		The findings are observed with the assistance of a device, such as a stethoscope.		
+openEHR-EHR-OBSERVATION.pulse.v2	term	at1034	text		Automatic, non-invasive		
+openEHR-EHR-OBSERVATION.pulse.v2	term	at1034	description		The findings are observed non-invasively using a device such as a pulse oximeter or a stethoscope.		
+openEHR-EHR-OBSERVATION.pulse.v2	term	at1036	text	OBSERVATION > data/HISTORY > events/INTERVAL_EVENT	Maximum		
+openEHR-EHR-OBSERVATION.pulse.v2	term	at1036	description	OBSERVATION > data/HISTORY > events/INTERVAL_EVENT	Maximum pulse rate or heart rate observed during a period of exertion.		
+openEHR-EHR-OBSERVATION.pulse.v2	term	at1037	text	OBSERVATION > protocol/ITEM_TREE > items/ELEMENT	Body site		
+openEHR-EHR-OBSERVATION.pulse.v2	term	at1037	description	OBSERVATION > protocol/ITEM_TREE > items/ELEMENT	Body site where the pulse or heart beat were observed.		
+openEHR-EHR-OBSERVATION.pulse.v2	term	at1038	text		Radial Artery - Left		
+openEHR-EHR-OBSERVATION.pulse.v2	term	at1038	description		The left radial artery.		
+openEHR-EHR-OBSERVATION.pulse.v2	term	at1039	text		Radial Artery - Right		
+openEHR-EHR-OBSERVATION.pulse.v2	term	at1039	description		The right radial artery.		
+openEHR-EHR-OBSERVATION.pulse.v2	term	at1040	text		Heart		
+openEHR-EHR-OBSERVATION.pulse.v2	term	at1040	description		The region of the heart.		
+openEHR-EHR-OBSERVATION.pulse.v2	term	at1041	text		Carotid Artery - Left		
+openEHR-EHR-OBSERVATION.pulse.v2	term	at1041	description		The left carotid artery.		
+openEHR-EHR-OBSERVATION.pulse.v2	term	at1042	text		Carotid Artery - Right		
+openEHR-EHR-OBSERVATION.pulse.v2	term	at1042	description		The right carotid artery.		
+openEHR-EHR-OBSERVATION.pulse.v2	term	at1043	text		Femoral Artery - Left		
+openEHR-EHR-OBSERVATION.pulse.v2	term	at1043	description		The left femoral artery.		
+openEHR-EHR-OBSERVATION.pulse.v2	term	at1044	text		Femoral Artery - Right		
+openEHR-EHR-OBSERVATION.pulse.v2	term	at1044	description		The right femoral artery.		
+openEHR-EHR-OBSERVATION.pulse.v2	term	at1047	text		Finger		
+openEHR-EHR-OBSERVATION.pulse.v2	term	at1047	description		An unspecified finger.		
+openEHR-EHR-OBSERVATION.pulse.v2	term	at1048	text		Brachial artery - Left		
+openEHR-EHR-OBSERVATION.pulse.v2	term	at1048	description		The left brachial artery.		
+openEHR-EHR-OBSERVATION.pulse.v2	term	at1049	text		Brachial artery - Right		
+openEHR-EHR-OBSERVATION.pulse.v2	term	at1049	description		The right brachial artery.		
+openEHR-EHR-OBSERVATION.pulse.v2	term	at1050	text		Automatic, invasive		
+openEHR-EHR-OBSERVATION.pulse.v2	term	at1050	description		The findings are observed invasively using a device such as an arterial catheter.		
+openEHR-EHR-OBSERVATION.pulse.v2	term	at1051	text		Ear lobe		
+openEHR-EHR-OBSERVATION.pulse.v2	term	at1051	description		The lobe of an unspecified ear.		
+openEHR-EHR-OBSERVATION.pulse.v2	term	at1054	text		Toe		
+openEHR-EHR-OBSERVATION.pulse.v2	term	at1054	description		An unspecified toe.		
+openEHR-EHR-OBSERVATION.pulse.v2	term	at1055	text	OBSERVATION > data/HISTORY > events/EVENT > data/ITEM_TREE > items/ELEMENT	Irregular type		
+openEHR-EHR-OBSERVATION.pulse.v2	term	at1055	description	OBSERVATION > data/HISTORY > events/EVENT > data/ITEM_TREE > items/ELEMENT	More specific pattern of an irregular pulse or heart beat.		
+openEHR-EHR-OBSERVATION.pulse.v2	term	at1055	comment	OBSERVATION > data/HISTORY > events/EVENT > data/ITEM_TREE > items/ELEMENT	Selection of a value from this value set is only valid if 'Irregular' is selected from the 'Regularity' data element.		
+openEHR-EHR-OBSERVATION.pulse.v2	term	at1056	text	OBSERVATION > protocol/ITEM_TREE > items/CLUSTER	Extension		
+openEHR-EHR-OBSERVATION.pulse.v2	term	at1056	description	OBSERVATION > protocol/ITEM_TREE > items/CLUSTER	Additional information required to capture local content or to align with other reference models/formalisms.		
+openEHR-EHR-OBSERVATION.pulse.v2	term	at1056	comment	OBSERVATION > protocol/ITEM_TREE > items/CLUSTER	For example: local information requirements or additional metadata to align with FHIR or CIMI equivalents.		
+openEHR-EHR-OBSERVATION.pulse.v2	term	at1057	text		Clinical interpretation		
+openEHR-EHR-OBSERVATION.pulse.v2	term	at1057	description		Generic label to allow for any or all statements about the pulse or heart beat.		
+openEHR-EHR-OBSERVATION.pulse.v2	term	at1058	text		Rhythm		
+openEHR-EHR-OBSERVATION.pulse.v2	term	at1058	description		Specific conclusion about the rhythm of the pulse or heartbeat, drawn from a combination of the heart rate, pattern and other characteristics observed on examination.		
+openEHR-EHR-OBSERVATION.pulse.v2	term	at1059	text	OBSERVATION > data/HISTORY > events/EVENT > data/ITEM_TREE > items/ELEMENT	Comment		
+openEHR-EHR-OBSERVATION.pulse.v2	term	at1059	description	OBSERVATION > data/HISTORY > events/EVENT > data/ITEM_TREE > items/ELEMENT	Additional narrative about the pulse or heart beat findings not captured in other fields.		
