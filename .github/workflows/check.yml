@@ -6,8 +6,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - uses: ruby/setup-ruby@v1
-        with:
-          ruby-version: '3.3'
+        with:                      # Ruby の版は .ruby-version（4.1.0）を使う
           bundler-cache: true
       - run: tools/setup_openehr.sh
       - run: source .env && bundle exec make check
