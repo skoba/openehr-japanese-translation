@@ -674,6 +674,15 @@
 | Pre/post-ductal / Pre-ductal / Post-ductal / patent ductus arteriosus | 動脈管前後 / 動脈管前 / 動脈管後 / 動脈管開存症 | pulse_oximetry.v1 at0061〜at0063。校正 2026-12-26 で確定（旧: 動脈管前・後）。Indeterminate＝判定不能 |
 | blood gas / transcutaneous / end-tidal CO₂ / cerebral oximetry / plethysmography | 血液ガス / 経皮 / 呼気終末 CO₂ / 脳オキシメトリ / プレチスモグラフィ | pulse_oximetry.v1 misuse。要確認（他候補: 容積脈波記録）。invasive / non-invasive＝侵襲的 / 非侵襲的 |
 | hypoxaemia / poor perfusion / motion / peripheral hypothermia / sedation | 低酸素血症 / 灌流不全 / 体動 / 末梢の低体温 / 鎮静 | pulse_oximetry.v1 at0016 / at0058 comment。校正 2026-12-26 で確定（旧: 灌流不良） |
+| Pulse/Heart beat (concept) / pulse rate / heart rate | 脈拍/心拍 / 脈拍数 / 心拍数 | OBSERVATION.pulse.v2（2.0.9）。Rate＝脈拍数/心拍数（要確認。画面ラベルとして概念を補う） |
+| Regular / Irregular / Regularly irregular / Irregularly irregular / Irregular type (pulse) | 整 / 不整 / 規則的な不整 / 不規則な不整 / 不整の種類 | pulse.v2 at0005〜at0008、at1028、at1055。要確認（他候補: 規則的 / 不規則）。脈拍の慣用に合わせ、respiration.v2 とは訳し分ける |
+| pulse deficit / target heart rate / fetal heart rate | 脈拍欠損 / 目標心拍数 / 胎児心拍数 | pulse.v2 use / misuse。脈拍欠損は要確認（他候補: 脈拍欠落） |
+| apex beat / murmurs and bruits / auscultatory findings | 心尖拍動 / 心雑音や血管雑音 / 聴診所見 | pulse.v2 misuse。要確認 |
+| full / thready / bounding / slow rising / collapsing (pulse) | 充実した脈 / 糸様脈 / 反跳脈 / 遅脈 / 虚脱脈 | pulse.v2 at1030 comment。要確認。遅脈（立ち上がりが遅い）は徐脈（bradycardia）と区別する |
+| bradycardia / extrasystoles / sinus rhythm / atrial fibrillation | 徐脈 / 期外収縮 / 洞調律 / 心房細動 | pulse.v2 at0008 / at1023 |
+| Method: Palpation / Auscultation / Automatic, non-invasive / Automatic, invasive | 方法：触診 / 聴診 / 自動（非侵襲） / 自動（侵襲） | pulse.v2 at1019、at1032〜at1034、at1050。自動の 2 つは要確認 |
+| radial / carotid / femoral / brachial artery - left / right | 橈骨動脈 / 頸動脈 / 大腿動脈 / 上腕動脈（左 / 右） | pulse.v2 at1038〜at1049 |
+| Body site (pulse) / Finger / Toe | 測定部位 / 手指 / 足趾 | pulse.v2 at1037 / at1047 / at1054。要確認（他候補: 身体部位 / 指 / 足指） |
 | concern / health issue thread | 懸念点 / 健康上の問題の経過 | SECTION.problem_list.v0 at0001。校正 2026-12-25 で確定（旧: 懸念。他候補: 懸念事項、臨床的問題）。リストの項目を指す名詞としては「懸念点」。「臨床的問題」は並列する problem＝プロブレム と紛れるので採らない。patient concerns＝患者の懸念（service_request.v1）、文中の一般的な concerns＝懸念事項（problem_diagnosis.v1 purpose）はそのまま。health issues＝健康上の問題 に合わせる |
 | positive statement (about presence) / positive statement (about exclusion / no information), positive exclusion | 〜があることを肯定的に述べる記述 / 〜が除外されること・情報がないことを明示的に述べる記述 | problem_list.v2 / problem_list.v0、problem_diagnosis.v1 misuse。校正 2026-12-25 で確定。positive の訳は前に来る語で変える。存在は「肯定的に」でよいが、除外や情報なしを「肯定」するのは日本語として矛盾するので「明示的に」（旧: ないことを肯定的に述べる記述、除外する旨を肯定的に記述） |
 | Exclusion statement / Absent information (slots) | 除外の記述 / 欠落情報 | SECTION.problem_list.v0 at0003 / at0004。EVALUATION.exclusion_global / EVALUATION.absence が入る。校正 2026-12-25 で確定（旧: 情報なし）。absence of any information＝情報の欠落 と対応。記録例の "No information available …" は「…に関する情報なし」 |
@@ -728,4 +737,5 @@
 | openEHR-EHR-OBSERVATION.body_mass_index.v2 (2.1.0) | 体格指数（BMI） | Issue #86。要確認（他候補: BMI）。at0004 BMI、at0013 臨床的解釈、at0012 コメント、at0011 交絡因子、at0006 入力方法（at0007 自動入力、at0008 直接入力）、at0010 計算式。要確認 7 行は未校正 |
 | openEHR-EHR-OBSERVATION.respiration.v2 (2.0.12) | 呼吸 | Issue #117。at0004 呼吸数、at0005 規則性、at0016 深さ、at0062 有無、at0009 臨床的解釈、at0024 臨床的記述、at0070 コメント、at0065 体位、at0037 労作、at0055 吸入酸素、at0056 交絡因子。要確認 15 行は未校正 |
 | openEHR-EHR-OBSERVATION.pulse_oximetry.v1 (1.1.6) | パルスオキシメトリ | Issue #118。at0006 SpO₂、at0044 SpOC、at0045 SpCO、at0046 SpMet、at0054 波形、at0060 マルチメディア画像、at0058 解釈、at0036 コメント、at0015 吸入酸素、at0034 労作、at0016 交絡因子、at0009 センサー装着部位、at0061 動脈管前後、at0018 オキシメータ。校正 2026-12-26 |
+| openEHR-EHR-OBSERVATION.pulse.v2 (2.0.9) | 脈拍/心拍 | Issue #116。at0004 脈拍数/心拍数、at0005 規則性、at1055 不整の種類、at1005 有無、at1030 性状、at1022 臨床的記述、at1023 臨床的解釈、at1058 リズム、at1059 コメント、at1036 最大、at0013 体位、at1017 労作、at1018 交絡因子、at1019 方法、at1037 測定部位、at1013 機器。要確認 18 行は未校正 |
 | openEHR-EHR-SECTION.problem_list.v0 (0.0.1-alpha) | プロブレムリスト | Issue #107。校正 2026-12-25。COMPOSITION.problem_list.v2 と同じ概念名。at0001 プロブレム、診断、懸念点、健康上の問題の経過、at0002 処置、at0003 除外の記述、at0004 欠落情報 |

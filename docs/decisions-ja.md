@@ -68,3 +68,4 @@
 - 2026-12-23：COMPOSITION.report-result.v1 を校正（小林）。time-related imaging examination test results＝特定の時点に関連した 1 件以上の画像検査の結果。原文の誤記 COMPOSITION.encouter は訳文では COMPOSITION.encounter に直した。要確認 4 行は確定。
 - 2026-12-23：OBSERVATION.respiration.v2（2.0.12、Issue #117）を翻訳（スプリント E の順 1）。用語の事前決定は sprint-E.md の候補を採用したが、Regular / Irregular は呼吸の文脈に合わせて「規則的 / 不規則」、Lying は description（on their back）に合わせて「仰臥位」とした（要確認）。小林の校正中は並行作業をしない（校正を取り込んでから次の翻訳に着手する）。
 - 2026-12-25：OBSERVATION.pulse_oximetry.v1（1.1.6、Issue #118）を翻訳（スプリント E の順 2）。用語の事前決定は sprint-E.md の候補を採用し、吸入酸素・労作は respiration.v2 に合わせた（要確認）。
+- 2026-12-26：OBSERVATION.pulse.v2（2.0.9、Issue #116）を翻訳（スプリント E の順 3。E 群 3 本は訳了）。用語の事前決定は sprint-E.md の候補を採用した。Regular / Irregular は脈拍の慣用に合わせて「整 / 不整」とし、respiration.v2 の「規則的 / 不規則」とは揃えていない（要確認）。

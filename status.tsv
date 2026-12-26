@@ -44,3 +44,4 @@ openEHR-EHR-OBSERVATION.respiration.v2	review	2.0.12		2026-12-23
 openEHR-EHR-SECTION.problem_list.v0	uploaded	0.0.1-alpha	https://ckm.openehr.org/ckm/archetypes/1013.1.8566	2026-12-26
 openEHR-EHR-COMPOSITION.problem_list.v2	uploaded	2.0.2	https://ckm.openehr.org/ckm/archetypes/1013.1.8451	2026-12-26
 openEHR-EHR-OBSERVATION.pulse_oximetry.v1	uploaded	1.1.6	https://ckm.openehr.org/ckm/archetypes/1013.1.3084	2026-12-26
+openEHR-EHR-OBSERVATION.pulse.v2	review	2.0.9		2026-12-26
